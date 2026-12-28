@@ -1,0 +1,58 @@
+# Bloop: Poop Tracker & IBS Log
+
+> Bloop is a private poop tracker and bowel movement log for iPhone and iPad. You log a bowel movement in one tap, Bloop learns your usual gap between movements, and you can add Bristol stool type, color and symptoms, then share a PDF report with your doctor. No ads, no account, and the log stays on the phone.
+
+- App Store: https://apps.apple.com/app/bloop-poop-tracker-ibs-log/id6826648632
+- Platform: iPhone and iPad (iOS), English
+- Developer: 1213 Studios, a one-person studio. Support: japanjoshi1234@gmail.com
+- Price: free download with a free week, then a weekly plan or a one-time Lifetime unlock ($4.99 a week or $14.99 once in the US; local prices are lower in many countries).
+- Privacy: no account or sign-in; what you log is stored on the iPhone and is shared only when the user exports it or sends a report. Anonymous usage stats only.
+- Milo, the in-app gut buddy, is rules-based and runs on the phone. There is no AI chat.
+- Bloop keeps a record; it does not diagnose or give medical advice.
+
+Features:
+- One-tap bowel movement logging
+- Bristol stool scale types
+- Stool color and symptom flags
+- Your usual gap between movements
+- Daily check-in: water, food, sleep, stress, medicines
+- Insights and food patterns
+- Doctor report PDF
+- Home Screen and Lock Screen widgets
+- No account, data stays on iPhone
+
+## Pages
+
+- [Bloop home](https://japanjoshi.github.io/app-legal/poop_logger/): what the app does, how it works, the Bristol chart, pricing and FAQ
+- [Gut guides](https://japanjoshi.github.io/app-legal/poop_logger/guides/): plain-English guides on poop, sourced from the NHS, NIDDK, MedlinePlus and others
+- [Full text of every guide](https://japanjoshi.github.io/app-legal/poop_logger/llms-full.txt): this file plus each guide in Markdown
+
+## Guides
+
+- [Bristol Stool Chart: The 7 Types of Poop Explained](https://japanjoshi.github.io/app-legal/poop_logger/guides/bristol-stool-chart.html): The Bristol stool chart sorts poop into 7 types, from hard lumps to watery. See what each type means, which ones are healthy, and when to talk to a doctor.
+- [How Often Should You Poop? What's Normal and When to Worry](https://japanjoshi.github.io/app-legal/poop_logger/guides/how-often-should-you-poop.html): How often should you poop? Anywhere from three times a day to three times a week can be normal. Learn what counts, what changes it, and when to worry.
+- [Poop Color Chart: What Your Stool Color Means](https://japanjoshi.github.io/app-legal/poop_logger/guides/poop-color-chart.html): A poop color chart for adults: what brown, green, yellow, black, red and pale stool color means, which causes are harmless, and when to call a doctor.
+- [Blood in Stool: When to See a Doctor About Your Poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html): Blood in stool, black poop or a change lasting 3 weeks: the poop red flags worth a doctor's visit, which need same-day help, and what to tell them.
+- [Constipation Relief: 8 Ways to Get Things Moving](https://japanjoshi.github.io/app-legal/poop_logger/guides/constipation-relief.html): Constipation relief that works: fiber, water, movement, toilet timing and posture, plus when to ask a pharmacist about laxatives and when to see a doctor.
+- [Diarrhea: What to Do and How Long It Lasts](https://japanjoshi.github.io/app-legal/poop_logger/guides/diarrhea-what-to-do.html): Diarrhea: what to do at home, how long diarrhea lasts in adults (usually 5 to 7 days), what to drink and eat, and the signs that need a doctor.
+- [IBS Food Diary: How to Find Your Trigger Foods](https://japanjoshi.github.io/app-legal/poop_logger/guides/ibs-food-diary.html): How to keep an IBS food diary and symptom tracker: what to write down, common IBS trigger foods, how low FODMAP works, and how to spot patterns.
+- [Stress and IBS: How the Gut-Brain Connection Works](https://japanjoshi.github.io/app-legal/poop_logger/guides/stress-and-your-gut.html): Stress and IBS are closely linked through the gut-brain connection. Learn why nerves send you running, how stress affects digestion, and what helps.
+- [Preparing for a Gastroenterologist Appointment](https://japanjoshi.github.io/app-legal/poop_logger/guides/gastroenterologist-appointment.html): Preparing for a gastroenterologist appointment: the questions a GI doctor will ask, what to track for two weeks before, what to bring and ask.
+- [Constipation While Traveling: Holiday Tips That Help](https://japanjoshi.github.io/app-legal/poop_logger/guides/holiday-constipation.html): Constipation while traveling or over the holidays is common. Why rich food, flights and late nights slow your gut, and simple tips that help.
+
+## FAQ
+
+- What is the best app to track bowel movements? Look for one that's quick enough to use every time, records the Bristol type, and keeps your data private. Bloop logs in one tap, learns your usual gap, adds Bristol type, color and symptoms if you want them, and makes a PDF for your doctor. It has no ads and no account.
+- How much does Bloop cost? Bloop starts with a free week. After that it's a weekly plan, or a one-time Lifetime unlock you pay for once. In the US that's $4.99 a week or $14.99 once. Prices are shown in your own currency before you buy and are lower in many countries. Cancel any time in Settings → your name → Subscriptions.
+- Is my poop log private? Yes. There's no account and no sign-in, and your log is stored on your iPhone, not on our servers. Nothing is shared unless you export a CSV or send a doctor report yourself. Reminder texts never mention bowel movements.
+- Can Bloop help with IBS or constipation? Many people use Bloop to track IBS, IBD, constipation, diarrhea or a new medicine. The daily check-in records food, water, sleep and stress next to your logs, and Insights shows what tends to go with your good and bad days. Bloop keeps the record; it doesn't diagnose or give medical advice.
+- Does Bloop use the Bristol stool chart? Yes. After each log you can pick a Bristol type from 1 to 7 (up to two per visit), with simple pictures and names, plus color, amount, time on the toilet and flags such as blood, mucus, pain or urgency.
+- What happens to my log if I stop paying? It stays on your phone. You can always export it as a backup file or a spreadsheet, or delete it.
+- Who is Milo? Milo is Bloop's gut buddy. He explains what's normal when you start, reads your log back to you in plain words and offers short gut guides. He runs entirely on your phone; there's no AI chat and nothing you log leaves your iPhone.
+
+## Optional
+
+- [Help and support](https://japanjoshi.github.io/app-legal/poop_logger/support.html): logging, reminders, widgets, backups, restoring purchases
+- [Privacy policy](https://japanjoshi.github.io/app-legal/poop_logger/privacy.html)
+- [Terms of use](https://japanjoshi.github.io/app-legal/poop_logger/terms.html)
+- [Sitemap](https://japanjoshi.github.io/app-legal/poop_logger/sitemap.xml)

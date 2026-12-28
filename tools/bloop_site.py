@@ -561,6 +561,89 @@ def sitemap(guides) -> str:
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}</urlset>\n'
 
 
+def md(html: str) -> str:
+    """Rough HTML -> Markdown for the guide bodies in llms-full.txt."""
+    t = re.sub(r'<a [^>]*href="([^"]+)"[^>]*>(.*?)</a>',
+               lambda m: f"[{m[2]}]({m[1] if m[1].startswith('http') else BASE + 'guides/' + m[1]})", html, flags=re.S)
+    t = re.sub(r"</?(strong|b)>", "**", t)
+    t = re.sub(r"</?(em|i)>", "_", t)
+    t = re.sub(r"<li[^>]*>", "\n- ", t)
+    t = re.sub(r"<h3[^>]*>", "\n\n### ", t)
+    t = re.sub(r"</(p|ul|ol|h3)>", "\n", t)
+    t = re.sub(r"</?(table|thead|tbody)[^>]*>", "\n", t)
+    t = t.replace("{{bristol_chart}}", "\n".join(f"- Type {n} ({name}): {looks}. {means}" for n, name, looks, means, *_ in BRISTOL))
+    t = t.replace("{{color_chart}}", "\n".join(f"- {c}: {label}. {why}" for c, _h, _z, label, why in COLORS))
+    t = re.sub(r"<tr[^>]*>\s*", "| ", t)
+    t = re.sub(r"</t[dh]>\s*", " | ", t)
+    t = re.sub(r"\|\s*</tr>\s*", "|\n", t)
+    t = re.sub(r"(\| [^\n]*\|\n)(?=\| )", lambda m: m[1] + ("|" + " --- |" * (m[1].count("|") - 1) + "\n" if "<th" in html and "SEP" not in t else ""), t, count=1)
+    t = re.sub(r"<[^>]+>", "", t)
+    t = t.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">").replace("&nbsp;", " ").replace("&rsquo;", "’")
+    t = re.sub(r"[ \t]+\n", "\n", t)
+    return re.sub(r"\n{3,}", "\n\n", t).strip()
+
+
+def llms_intro() -> str:
+    feats = "\n".join(f"- {f}" for f in APP_LD["featureList"])
+    return f"""# Bloop: Poop Tracker & IBS Log
+
+> Bloop is a private poop tracker and bowel movement log for iPhone and iPad. You log a bowel movement in one tap, Bloop learns your usual gap between movements, and you can add Bristol stool type, color and symptoms, then share a PDF report with your doctor. No ads, no account, and the log stays on the phone.
+
+- App Store: {APP}
+- Platform: iPhone and iPad (iOS), English
+- Developer: 1213 Studios, a one-person studio. Support: {EMAIL}
+- Price: free download with a free week, then a weekly plan or a one-time Lifetime unlock ($4.99 a week or $14.99 once in the US; local prices are lower in many countries).
+- Privacy: no account or sign-in; what you log is stored on the iPhone and is shared only when the user exports it or sends a report. Anonymous usage stats only.
+- Milo, the in-app gut buddy, is rules-based and runs on the phone. There is no AI chat.
+- Bloop keeps a record; it does not diagnose or give medical advice.
+
+Features:
+{feats}
+"""
+
+
+def llms_txt(guides) -> str:
+    g = "\n".join(f"- [{x['title']}]({BASE}guides/{x['slug']}.html): {x['description']}" for x in guides)
+    faq = "\n".join(f"- {q} {re.sub('<[^>]+>', '', a)}" for q, a in HOME_FAQ)
+    return f"""{llms_intro()}
+## Pages
+
+- [Bloop home]({BASE}): what the app does, how it works, the Bristol chart, pricing and FAQ
+- [Gut guides]({BASE}guides/): plain-English guides on poop, sourced from the NHS, NIDDK, MedlinePlus and others
+- [Full text of every guide]({BASE}llms-full.txt): this file plus each guide in Markdown
+
+## Guides
+
+{g}
+
+## FAQ
+
+{faq}
+
+## Optional
+
+- [Help and support]({BASE}support.html): logging, reminders, widgets, backups, restoring purchases
+- [Privacy policy]({BASE}privacy.html)
+- [Terms of use]({BASE}terms.html)
+- [Sitemap]({BASE}sitemap.xml)
+"""
+
+
+def llms_full(guides) -> str:
+    out = [llms_intro()]
+    for x in guides:
+        body = [f"\n---\n\n# {x['h1']}\n\nSource page: {BASE}guides/{x['slug']}.html\n\n**Short answer:** {md(x['answer'])}"]
+        for sec in x["sections"]:
+            body.append(f"## {sec['h2']}\n\n{md(sec['html'])}")
+        if x.get("faqs"):
+            body.append("## FAQ\n\n" + "\n\n".join(f"**{f['q']}** {md(f['a'])}" for f in x["faqs"]))
+        if x.get("sources"):
+            body.append("## Sources\n\n" + "\n".join(f"- [{s['name']}]({s['url']})" for s in x["sources"]))
+        body.append("_This guide is general information, not medical advice. See a doctor about anything that worries you._")
+        out.append("\n\n".join(body))
+    return "\n".join(out) + "\n"
+
+
 def main():
     sys.path.insert(0, str(Path(__file__).parent))
     from bloop_guides import GUIDES
@@ -578,6 +661,8 @@ def main():
          "including purchases, the free week and cancelling.")]:
         (ROOT / f"{name}.html").write_text(legal(name, title, desc, GUIDES))
     (ROOT / "sitemap.xml").write_text(sitemap(GUIDES))
+    (ROOT / "llms.txt").write_text(llms_txt(GUIDES))
+    (ROOT / "llms-full.txt").write_text(llms_full(GUIDES))
     print("built", 3 + len(GUIDES) + 2, "pages into", ROOT)
 
 
