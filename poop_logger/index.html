@@ -3,379 +3,210 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bloop: Poop Tracker &amp; IBS Log</title>
-<meta name="description" content="A private poop tracker and bowel movement log. Log in one tap and see how long it's been against your own usual. Bristol type, daily check-ins and a doctor report. No ads, no account. Free to log.">
-<meta name="theme-color" content="#1B4D24">
-<meta property="og:title" content="Bloop: Poop Tracker &amp; IBS Log">
-<meta property="og:description" content="Know what's normal for you. One tap logs it. Free to use, with no ads and no account.">
-<meta property="og:image" content="https://japanjoshi.github.io/app-legal/poop_logger/img/screen-1-today.jpg">
+<title>Bloop: Poop Tracker App &amp; Bowel Movement Log for iPhone</title>
+<meta name="description" content="Log a poop in one tap and see what&#x27;s normal for you. Track Bristol type, color and IBS symptoms, then share a report with your doctor. Private, no ads.">
+<link rel="canonical" href="https://japanjoshi.github.io/app-legal/poop_logger/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#F4FAF2">
 <meta name="apple-itunes-app" content="app-id=6826648632">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bloop">
+<meta property="og:title" content="Bloop: Poop Tracker App &amp; Bowel Movement Log for iPhone">
+<meta property="og:description" content="Log a poop in one tap and see what&#x27;s normal for you. Track Bristol type, color and IBS symptoms, then share a report with your doctor. Private, no ads.">
+<meta property="og:url" content="https://japanjoshi.github.io/app-legal/poop_logger/">
+<meta property="og:image" content="https://japanjoshi.github.io/app-legal/poop_logger/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bloop: Poop Tracker App &amp; Bowel Movement Log for iPhone">
+<meta name="twitter:description" content="Log a poop in one tap and see what&#x27;s normal for you. Track Bristol type, color and IBS symptoms, then share a report with your doctor. Private, no ads.">
+<meta name="twitter:image" content="https://japanjoshi.github.io/app-legal/poop_logger/img/og.png">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    color-scheme: light;
-    --green: #2F7D3A;
-    --deep: #1B4D24;
-    --night: #12351A;
-    --cream: #F7FBF5;
-    --mint: #D4F3DA;
-    --mint-soft: #EAF7EC;
-    --gold: #FFD166;
-    --ink: #17231A;
-    --muted: #4E5F52;
-    --line: #DCE8DE;
-    --device: #111318;
-    --radius: 24px;
-    --page: min(1120px, 100% - 32px);
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--cream);
-    color: var(--ink);
-    font: 400 18px/1.55 "Figtree", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-  a { color: var(--green); }
-  img { max-width: 100%; height: auto; display: block; }
-  .wrap { width: var(--page); margin: 0 auto; }
-
-  /* Top bar */
-  header.bar {
-    position: sticky; top: 0; z-index: 10;
-    background: color-mix(in srgb, var(--deep) 88%, transparent);
-    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
-  }
-  .bar .wrap { display: flex; align-items: center; gap: 12px; height: 64px; }
-  .bar .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--cream); font-weight: 800; font-size: 20px; }
-  .bar .brand img { width: 34px; height: 34px; border-radius: 9px; }
-  .bar nav { margin-left: auto; display: flex; gap: 22px; align-items: center; }
-  .bar nav a { color: var(--mint); text-decoration: none; font-size: 16px; font-weight: 600; }
-  .bar nav a:hover { color: #fff; }
-  .bar nav .cta { color: var(--deep); background: var(--gold); padding: 8px 16px; border-radius: 999px; font-weight: 800; }
-  .bar nav .cta:hover { color: var(--deep); filter: brightness(1.05); }
-  @media (max-width: 720px) { .bar nav a:not(.cta) { display: none; } }
-
-  /* Hero */
-  .hero {
-    position: relative; overflow: hidden; color: var(--cream);
-    background: linear-gradient(180deg, var(--deep) 0%, var(--green) 100%);
-    padding: 64px 0 0;
-  }
-  .hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: end; }
-  .hero .copy { padding-bottom: 72px; }
-  .overline { color: var(--green); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: 14px; margin: 0 0 14px; }
-  .hero .overline { color: var(--gold); }
-  h1 { font-size: clamp(42px, 6.4vw, 72px); line-height: 1.02; margin: 0 0 20px; font-weight: 800; letter-spacing: -.025em; }
-  .lead { font-size: clamp(18px, 2.1vw, 21px); color: var(--mint); max-width: 32em; margin: 0 0 32px; }
-  .store-row { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: center; }
-  .appstore {
-    display: inline-flex; align-items: center; gap: 12px; text-decoration: none;
-    background: #000; color: #fff; border-radius: 14px; padding: 11px 20px 11px 16px;
-    border: 1px solid rgba(255,255,255,.25);
-    transition: transform .15s ease;
-  }
-  .appstore:hover { transform: translateY(-1px); }
-  .appstore svg { width: 26px; height: 26px; }
-  .appstore small { display: block; font-size: 12px; line-height: 1.1; }
-  .appstore b { display: block; font-size: 20px; line-height: 1.1; }
-  .price-note { color: var(--mint); font-size: 15px; }
-  .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; padding: 0; list-style: none; }
-  .pills li { background: rgba(255,255,255,.1); border: 1px solid rgba(212,243,218,.3); border-radius: 999px; padding: 6px 14px; font-size: 15px; font-weight: 600; }
-  .pills li::before { content: "✓"; color: var(--gold); margin-right: 8px; font-weight: 800; }
-
-  .hero .stage { position: relative; justify-self: center; width: min(340px, 82vw); }
-  .hero .stage .milo { position: absolute; width: 46%; left: -30%; bottom: 18%; filter: drop-shadow(0 18px 30px rgba(0,0,0,.25)); }
-  .phone {
-    border-radius: 48px 48px 0 0; padding: 11px 11px 0; background: var(--device);
-    box-shadow: 0 -10px 80px rgba(0,0,0,.25);
-  }
-  .phone img { border-radius: 38px 38px 0 0; aspect-ratio: 860 / 1500; object-fit: cover; object-position: top; }
-  @media (max-width: 880px) {
-    .hero .wrap { grid-template-columns: 1fr; }
-    .hero .copy { padding-bottom: 8px; }
-    .hero .stage .milo { display: none; }
-  }
-
-  /* Sections */
-  section { padding: 88px 0; }
-  h2 { font-size: clamp(32px, 4.2vw, 48px); line-height: 1.06; margin: 0 0 16px; letter-spacing: -.02em; font-weight: 800; color: var(--deep); }
-  .section-lead { color: var(--muted); max-width: 40em; margin: 0 0 40px; font-size: 19px; }
-  .tag { display: inline-block; background: var(--gold); color: var(--deep); font-weight: 800; font-size: 14px; border-radius: 999px; padding: 4px 12px; margin: 0 0 16px; }
-
-  /* Feature rows */
-  .rows { display: grid; gap: 96px; }
-  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
-  .row.flip .text { order: 2; }
-  .row .text p { color: var(--muted); font-size: 19px; margin: 0 0 18px; }
-  .row ul { margin: 0; padding: 0; list-style: none; color: var(--muted); }
-  .row li { padding: 6px 0 6px 30px; position: relative; }
-  .row li::before { content: ""; position: absolute; left: 0; top: 11px; width: 18px; height: 18px; border-radius: 50%; background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232F7D3A' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 12px no-repeat; }
-  .shot {
-    justify-self: center; width: min(320px, 78vw); position: relative;
-    border-radius: 46px; padding: 10px; background: var(--device);
-    box-shadow: 0 30px 80px rgba(27,77,36,.22), 0 10px 24px rgba(0,0,0,.12);
-  }
-  .shot img { border-radius: 36px; }
-  .shot .milo { position: absolute; width: 42%; left: -34%; bottom: 6%; filter: drop-shadow(0 14px 24px rgba(0,0,0,.18)); }
-  @media (max-width: 880px) {
-    .rows { gap: 72px; }
-    .row { grid-template-columns: 1fr; gap: 32px; }
-    .row.flip .text { order: 0; }
-    .shot .milo { display: none; }
-  }
-
-  /* Privacy band */
-  .private { background: var(--deep); color: var(--cream); }
-  .private h2 { color: var(--cream); }
-  .private .overline { color: var(--gold); }
-  .private .wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: center; }
-  .private .milo { width: min(340px, 70vw); justify-self: center; filter: drop-shadow(0 24px 40px rgba(0,0,0,.3)); }
-  .private p { color: var(--mint); font-size: 19px; margin: 0 0 28px; }
-  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .fact { background: rgba(255,255,255,.07); border: 1px solid rgba(212,243,218,.18); border-radius: 18px; padding: 18px 20px; }
-  .fact b { display: block; font-size: 18px; margin-bottom: 4px; }
-  .fact span { color: var(--mint); font-size: 16px; }
-  @media (max-width: 880px) { .private .wrap { grid-template-columns: 1fr; } .private .milo { width: min(220px, 56vw); } }
-  @media (max-width: 560px) { .facts { grid-template-columns: 1fr; } }
-
-  /* Pricing */
-  .price { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-  .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; }
-  .card h3 { margin: 0; font-size: 22px; color: var(--deep); }
-  .card.main { background: linear-gradient(160deg, var(--mint-soft), #fff 70%); border: 2px solid var(--green); }
-  .big { font-size: 56px; font-weight: 800; line-height: 1; margin: 12px 0 18px; color: var(--deep); letter-spacing: -.02em; }
-  .big small { font-size: 20px; color: var(--muted); font-weight: 600; letter-spacing: 0; }
-  .card ul { margin: 0; padding: 0; list-style: none; color: var(--muted); }
-  .card li { padding: 6px 0 6px 22px; position: relative; }
-  .card li::before { content: ""; position: absolute; left: 0; top: 15px; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
-  @media (max-width: 760px) { .price { grid-template-columns: 1fr; } }
-
-  /* FAQ */
-  #faq { background: #fff; border-top: 1px solid var(--line); }
-  details { border-bottom: 1px solid var(--line); padding: 18px 0; }
-  details summary { cursor: pointer; font-weight: 700; font-size: 19px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
-  details summary::-webkit-details-marker { display: none; }
-  details summary::after { content: "+"; color: var(--green); font-weight: 600; font-size: 26px; line-height: 1; }
-  details[open] summary::after { content: "–"; }
-  details p { color: var(--muted); margin: 12px 0 0; }
-
-  /* Closing */
-  .closing { text-align: center; background: linear-gradient(180deg, var(--green), var(--deep)); color: var(--cream); }
-  .closing .milo { width: 180px; margin: 0 auto 16px; filter: drop-shadow(0 18px 30px rgba(0,0,0,.25)); }
-  .closing h2 { color: var(--cream); }
-  .closing p { color: var(--mint); margin: 0; }
-  .closing .store-row { justify-content: center; margin-top: 28px; }
-
-  footer { background: var(--night); color: var(--mint); padding: 32px 0 48px; font-size: 15px; }
-  footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; }
-  footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
-  footer a { color: var(--mint); }
-  footer .note { flex-basis: 100%; font-size: 14px; opacity: .8; margin: 0; }
-
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .appstore { transition: none; } }
-</style>
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://japanjoshi.github.io/app-legal/poop_logger/#app","name":"Bloop: Poop Tracker & IBS Log","alternateName":"Bloop","operatingSystem":"iOS","applicationCategory":"HealthApplication","applicationSubCategory":"Poop tracker","url":"https://japanjoshi.github.io/app-legal/poop_logger/","downloadUrl":"https://apps.apple.com/app/bloop-poop-tracker-ibs-log/id6826648632","installUrl":"https://apps.apple.com/app/bloop-poop-tracker-ibs-log/id6826648632","image":"https://japanjoshi.github.io/app-legal/poop_logger/img/icon.png","screenshot":["https://japanjoshi.github.io/app-legal/poop_logger/img/screens/01-today.webp","https://japanjoshi.github.io/app-legal/poop_logger/img/screens/02-your-normal.webp","https://japanjoshi.github.io/app-legal/poop_logger/img/screens/03-log-details.webp","https://japanjoshi.github.io/app-legal/poop_logger/img/screens/05-insights.webp","https://japanjoshi.github.io/app-legal/poop_logger/img/screens/08-doctor-report.webp"],"description":"A private poop tracker and bowel movement log. Log in one tap, see how long it's been against your own usual, track Bristol stool type, color, food, water, sleep and stress, and share a PDF report with your doctor. No ads, no account.","featureList":["One-tap bowel movement logging","Bristol stool scale types","Stool color and symptom flags","Your usual gap between movements","Daily check-in: water, food, sleep, stress, medicines","Insights and food patterns","Doctor report PDF","Home Screen and Lock Screen widgets","No account, data stays on iPhone"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free download with a free week; in-app purchases"},"publisher":{"@type":"Organization","@id":"https://japanjoshi.github.io/app-legal/poop_logger/#org","name":"1213 Studios","url":"https://japanjoshi.github.io/app-legal/poop_logger/","logo":"https://japanjoshi.github.io/app-legal/poop_logger/img/icon.png","email":"japanjoshi1234@gmail.com"},"inLanguage":"en"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://japanjoshi.github.io/app-legal/poop_logger/#site","name":"Bloop","url":"https://japanjoshi.github.io/app-legal/poop_logger/","publisher":{"@type":"Organization","@id":"https://japanjoshi.github.io/app-legal/poop_logger/#org","name":"1213 Studios","url":"https://japanjoshi.github.io/app-legal/poop_logger/","logo":"https://japanjoshi.github.io/app-legal/poop_logger/img/icon.png","email":"japanjoshi1234@gmail.com"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best app to track bowel movements?","acceptedAnswer":{"@type":"Answer","text":"Look for one that's quick enough to use every time, records the Bristol type, and keeps your data private. Bloop logs in one tap, learns your usual gap, adds Bristol type, color and symptoms if you want them, and makes a PDF for your doctor. It has no ads and no account."}},{"@type":"Question","name":"How much does Bloop cost?","acceptedAnswer":{"@type":"Answer","text":"Bloop starts with a free week. After that it's a weekly plan, or a one-time Lifetime unlock you pay for once. In the US that's $4.99 a week or $14.99 once. Prices are shown in your own currency before you buy and are lower in many countries. Cancel any time in Settings → your name → Subscriptions."}},{"@type":"Question","name":"Is my poop log private?","acceptedAnswer":{"@type":"Answer","text":"Yes. There's no account and no sign-in, and your log is stored on your iPhone, not on our servers. Nothing is shared unless you export a CSV or send a doctor report yourself. Reminder texts never mention bowel movements."}},{"@type":"Question","name":"Can Bloop help with IBS or constipation?","acceptedAnswer":{"@type":"Answer","text":"Many people use Bloop to track IBS, IBD, constipation, diarrhea or a new medicine. The daily check-in records food, water, sleep and stress next to your logs, and Insights shows what tends to go with your good and bad days. Bloop keeps the record; it doesn't diagnose or give medical advice."}},{"@type":"Question","name":"Does Bloop use the Bristol stool chart?","acceptedAnswer":{"@type":"Answer","text":"Yes. After each log you can pick a Bristol type from 1 to 7 (up to two per visit), with simple pictures and names, plus color, amount, time on the toilet and flags such as blood, mucus, pain or urgency."}},{"@type":"Question","name":"What happens to my log if I stop paying?","acceptedAnswer":{"@type":"Answer","text":"It stays on your phone. You can always export it as a backup file or a spreadsheet, or delete it."}},{"@type":"Question","name":"Who is Milo?","acceptedAnswer":{"@type":"Answer","text":"Milo is Bloop's gut buddy. He explains what's normal when you start, reads your log back to you in plain words and offers short gut guides. He runs entirely on your phone; there's no AI chat and nothing you log leaves your iPhone."}}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="brand" href="./"><img src="img/icon.png" alt="" width="36" height="36">Bloop</a>
+<nav aria-label="Main"><a href="./#features">Features</a><a href="guides/">Gut guides</a><a href="./#pricing">Pricing</a><a href="support.html">Help</a>
+<a class="btn gold" href="https://apps.apple.com/app/bloop-poop-tracker-ibs-log/id6826648632">Get the app</a></nav>
+</div></header>
 
-<header class="bar">
+<main id="main">
+<section class="hero">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="img/icon.png" alt="">Bloop</a>
-    <nav>
-      <a href="#features">Features</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">Questions</a>
-      <a class="cta" href="https://apps.apple.com/app/id6826648632">Get Bloop</a>
-    </nav>
+    <div>
+      <p class="kicker">Poop tracker and bowel movement log for iPhone</p>
+      <h1>Know what's normal <span>for you.</span></h1>
+      <p class="lead">Tap once when you go. Bloop learns your usual rhythm and shows, at a glance, whether today is on track.
+      Add the Bristol type, color and symptoms when they matter, and bring your doctor a clear report.</p>
+      <div class="cta-row"><a class="appstore" href="https://apps.apple.com/app/bloop-poop-tracker-ibs-log/id6826648632" data-where="hero" aria-label="Download Bloop on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.65-.39 6.57 1.1 8.72.73 1.05 1.6 2.23 2.73 2.19 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.49zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.56-1.23z"/></svg><span><small>Download on the</small><b>App Store</b></span></a><span class="cta-note">Try every feature free for a week. No ads, no account.</span></div>
+      <ul class="trust">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="M7.5 12.5l3 3 6-7"/></svg>No account</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="M7.5 12.5l3 3 6-7"/></svg>Stays on your iPhone</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="M7.5 12.5l3 3 6-7"/></svg>No ads, ever</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="M7.5 12.5l3 3 6-7"/></svg>Doctor-ready PDF</li>
+      </ul>
+    </div>
+    <div class="stage">
+      <div class="phone"><img src="img/screens/01-today.webp" width="720" height="1564" fetchpriority="high"
+        alt="Bloop's Today screen: 10 hours 48 minutes since the last movement, you usually go about once a day, and a Log a movement button."></div>
+      <img class="milo" src="img/milo/happy.webp" alt="" width="480" height="480">
+      <div class="bubble"><small>Milo</small>Right on your usual. Nice and regular.</div>
+    </div>
   </div>
-</header>
+</section>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap">
-      <div class="copy">
-        <p class="overline">Poop tracker &amp; bowel movement log</p>
-        <h1>Know what's normal for you.</h1>
-        <p class="lead">Tap once to log. Bloop shows how long it's been next to your own usual gap, worked out from your logs. Add the Bristol type, colour and notes only if you want to.</p>
-        <div class="store-row">
-          <a class="appstore" href="https://apps.apple.com/app/id6826648632" aria-label="Download Bloop on the App Store">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.65-.39 6.57 1.1 8.72.73 1.05 1.6 2.23 2.73 2.19 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.49zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.56-1.23z"/></svg>
-            <span><small>Download on the</small><b>App Store</b></span>
-          </a>
-          <span class="price-note">Free to log. Bloop Plus: 7 days free, then $24.99 a year, or $49.99 once.</span>
-        </div>
-        <ul class="pills">
-          <li>No ads</li><li>No account</li><li>Free to log</li><li>Stays on your phone</li>
-        </ul>
-      </div>
-      <div class="stage">
-        <img class="milo" src="img/milo-happy.png" alt="" width="640" height="640">
-        <div class="phone"><img src="img/screen-1-today.jpg" alt="Today in Bloop: 10 h 48 min since the last movement, You usually go about once a day, and a large Log a movement button." width="860" height="1864"></div>
-      </div>
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">How it works</p><h2>Three taps to a record your doctor can use.</h2></div>
+    <div class="steps">
+      <div class="step"><h3>Tap when you go</h3><p>One button saves the time. That's a complete log, done in a second.</p>
+        <div class="crop"><img src="img/screens/01-today.webp" alt="The Log a movement button on Today." width="720" height="1564" loading="lazy"></div></div>
+      <div class="step"><h3>Add detail if you like</h3><p>Bristol type, color, amount and flags like blood or pain. Every part is optional.</p>
+        <div class="crop"><img src="img/screens/03-log-details.webp" alt="Picking Bristol type 4, smooth log, after logging." width="720" height="1564" loading="lazy"></div></div>
+      <div class="step"><h3>See your normal</h3><p>After a few logs Bloop knows your usual gap, time of day and type, in one sentence.</p>
+        <div class="crop"><img src="img/screens/02-your-normal.webp" alt="Your normal: you usually go about once a day, mostly in the morning, mostly type 4." width="720" height="1564" loading="lazy"></div></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="features">
-    <div class="wrap">
-      <div class="rows">
-        <div class="row">
-          <div class="text">
-            <p class="overline">Log in one tap</p>
-            <h2>Bristol type in one tap. The rest if you like.</h2>
-            <p>One button saves the time. A details sheet follows, and every part of it is optional.</p>
-            <ul>
-              <li>Bristol type, up to two per visit</li>
-              <li>Nine colours, amount and time on the loo</li>
-              <li>Flags such as blood, pain, straining or urgency, and a note</li>
-              <li>A Home Screen widget: one tap opens Bloop and logs</li>
-            </ul>
-          </div>
-          <div class="shot"><img src="img/screen-3-details.jpg" alt="The details sheet straight after logging, with Type 4 picked, amount, flags, time on the loo and colour." width="860" height="1864" loading="lazy"></div>
-        </div>
-
-        <div class="row flip">
-          <div class="text">
-            <p class="overline">Your day, beside your log</p>
-            <h2>Water, food and sleep in ten seconds.</h2>
-            <p>A daily check-in with one tap per row, so you can see what goes with your good days and your bad ones.</p>
-            <ul>
-              <li>Water, meals and food, sleep, activity and stress</li>
-              <li>Medicines and, if you choose, your period</li>
-              <li>Each day shows its logs and its check-in side by side</li>
-            </ul>
-          </div>
-          <div class="shot"><img src="img/screen-4-checkin.jpg" alt="The daily check-in: four glasses of water, sleep, food chips and two meals noted." width="860" height="1864" loading="lazy"></div>
-        </div>
-
-        <div class="row">
-          <div class="text">
-            <h2>Spot what's changing, in plain words.</h2>
-            <p>Insights answer the question first, then show the chart. "Mostly steady, one longer gap" beats a wall of lines.</p>
-            <ul>
-              <li>Gaps between movements against your usual</li>
-              <li>Bristol types week by week, and the time of day you go</li>
-              <li>Patterns: what your food, water, sleep and stress line up with</li>
-              <li>From the last 14 days to all time</li>
-            </ul>
-          </div>
-          <div class="shot"><img src="img/screen-5-insights.jpg" alt="Insights for the last 30 days: Mostly steady, one longer gap, with a chart of gaps against your usual." width="860" height="1864" loading="lazy"></div>
-        </div>
-
-        <div class="row flip">
-          <div class="text">
-            <h2>A report your doctor can read.</h2>
-            <p>Doctors ask how often, what type and for how long. Bring the answer as a clean PDF, for any date range.</p>
-            <ul>
-              <li>Gaps, Bristol types, flags and daily check-ins</li>
-              <li>Every entry, listed in full</li>
-              <li>Your name on it if you want, printed on the PDF only</li>
-            </ul>
-          </div>
-          <div class="shot">
-            <img src="img/screen-6-report.jpg" alt="The doctor report screen: 30 days, what's in it, and a Make PDF report button." width="860" height="1864" loading="lazy">
-            <img class="milo" src="img/milo-clipboard.png" alt="" width="640" height="640" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="private">
-    <div class="wrap">
-      <img class="milo" src="img/milo-shield.png" alt="Milo, Bloop's gut buddy, holding a shield." width="640" height="640" loading="lazy">
+<section class="features" id="features">
+  <div class="wrap rows">
+    <div class="row">
       <div>
-        <p class="overline">Private by design</p>
-        <h2>It's your business. It stays that way.</h2>
-        <p>Bloop is a log, not a social network. There's nothing to sign up for and nothing to share unless you choose to.</p>
-        <div class="facts">
-          <div class="fact"><b>No account</b><span>Open it and log. No email, no sign-in.</span></div>
-          <div class="fact"><b>On your iPhone</b><span>Your log is kept on your phone, not on our servers.</span></div>
-          <div class="fact"><b>Discreet reminders</b><span>Notification text never mentions bowel movements.</span></div>
-          <div class="fact"><b>Yours to take</b><span>Backups and a CSV export, any time, even if your plan ends.</span></div>
-        </div>
+        <p class="kicker">Your day, beside your log</p>
+        <h2>Water, food, sleep and stress in ten seconds.</h2>
+        <p>A daily check-in with one tap per row, so you can see what goes with your good days and your bad ones.
+        It's the food diary for IBS that doesn't feel like homework.</p>
+        <ul class="ticks"><li>Water, meals and food tags like dairy, spicy, caffeine and alcohol</li>
+        <li>Sleep, activity, stress, medicines and, if you choose, your period</li>
+        <li>Each day shows its logs and its check-in side by side</li></ul>
       </div>
+      <div class="shot right"><div class="phone"><img src="img/screens/04-check-in.webp" width="720" height="1564" loading="lazy"
+        alt="The daily check-in: four glasses of water, sleep, food tags and two meals noted."></div>
+        <img class="milo" src="img/milo/loving.webp" alt="" width="480" height="480" loading="lazy"></div>
     </div>
-  </section>
-
-  <section id="pricing">
-    <div class="wrap">
-      <p class="overline">Pricing</p>
-      <h2>Free to log. Plus when you want more.</h2>
-      <p class="section-lead">Logging, history, check-ins, reminders and backups are free, for good. Bloop Plus adds Insights, the doctor report and Quick log, and your log stays yours whatever you choose.</p>
-      <div class="price">
-        <div class="card main">
-          <h3>Bloop</h3>
-          <p class="big">Free</p>
-          <ul>
-            <li>Log in one tap, with the Bristol type, colour and notes if you want them</li>
-            <li>Your usual, your history and a calendar of every day</li>
-            <li>The daily check-in and discreet reminders</li>
-            <li>The Home Screen widget, backups and CSV export</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Bloop Plus</h3>
-          <p class="big">$24.99 <small>a year</small></p>
-          <ul>
-            <li>Starts with 7 days free; Bloop sends one note the day before it ends</li>
-            <li>Or pay once: $49.99, yours for good</li>
-            <li>Insights, the doctor report and Quick log</li>
-            <li>Shared with your family through Family Sharing</li>
-          </ul>
-        </div>
+    <div class="row flip">
+      <div>
+        <p class="kicker">Insights</p>
+        <h2>Spot what's changing, in plain words.</h2>
+        <p>Every chart answers its question first. "Mostly steady, one longer gap" says more than a wall of lines.</p>
+        <ul class="ticks"><li>Gaps between movements against your usual</li>
+        <li>Bristol types week by week, and the time of day you go</li>
+        <li>Patterns: what your food, water, sleep and stress line up with</li></ul>
       </div>
+      <div class="shot"><div class="phone"><img src="img/screens/05-insights.webp" width="720" height="1564" loading="lazy"
+        alt="Insights for the last 30 days: mostly steady, one longer gap, with a chart of gaps against your usual."></div>
+        <img class="milo" src="img/milo/thinking.webp" alt="" width="480" height="480" loading="lazy"></div>
     </div>
-  </section>
-
-  <section id="faq">
-    <div class="wrap">
-      <p class="overline">Questions</p>
-      <h2>Good to know.</h2>
-      <details><summary>Is Bloop free?</summary><p>Yes. Logging, history, the daily check-in, reminders and backups are free. Bloop Plus adds Insights, the doctor report and Quick log: start the yearly plan with 7 days free, then $24.99 a year, or pay once, $49.99. The day before the free week ends, Bloop sends one note. Cancel any time in Settings → Apple ID → Subscriptions.</p></details>
-      <details><summary>I used Bloop before. Do I have to pay?</summary><p>No. Logging, history, check-ins, reminders and backups are free for everyone. If you already bought Bloop Plus, restore it from Settings on a new phone.</p></details>
-      <details><summary>What happens to my log if my plan ends?</summary><p>Nothing. It stays on your phone and logging stays free. You can always export it as a backup or a spreadsheet, or delete it.</p></details>
-      <details><summary>Do I need an account?</summary><p>No. There's no sign-in. Your log stays on your iPhone. To move phones, save a backup file in Settings and restore it on the new one.</p></details>
-      <details><summary>Who can see my logs?</summary><p>Only you, on your phone. Nothing is shared unless you export a CSV or make a doctor report and send it yourself.</p></details>
-      <details><summary>Does Bloop collect anything?</summary><p>Anonymous usage stats and crash reports, so we can see which features get used and fix bugs: which screens open and which buttons get tapped, never what you log. They aren't linked to you, and you can turn them off in Settings. The <a href="privacy.html">privacy policy</a> has the details.</p></details>
-      <details><summary>What does "usual for you" mean?</summary><p>Bloop works out your typical gap between movements from your own logs (or from what you tell it on the first day) and shows the time since your last one next to it. If it's been much longer than usual, Today says so.</p></details>
-      <details><summary>Is it useful for IBS or constipation?</summary><p>Many people use a log like this for IBS, IBD, constipation, a new medicine or before a doctor's appointment. Bloop keeps the record; it doesn't diagnose or give medical advice.</p></details>
-      <details><summary>Who is Milo?</summary><p>Milo is Bloop's gut buddy. He explains what's normal when you start, reads your log back to you in plain words, and has opinions about your logging. He runs entirely on your phone; there's no AI chat.</p></details>
-    </div>
-  </section>
-
-  <section class="closing">
-    <div class="wrap">
-      <img class="milo" src="img/milo-wink.png" alt="" width="640" height="640" loading="lazy">
-      <h2>One tap. Your normal.</h2>
-      <p>Free on iPhone. No ads, no account.</p>
-      <div class="store-row">
-        <a class="appstore" href="https://apps.apple.com/app/id6826648632" aria-label="Download Bloop on the App Store">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.65-.39 6.57 1.1 8.72.73 1.05 1.6 2.23 2.73 2.19 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.49zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.56-1.23z"/></svg>
-          <span><small>Download on the</small><b>App Store</b></span>
-        </a>
+    <div class="row">
+      <div>
+        <p class="kicker">For your appointment</p>
+        <h2>A report your doctor can read in a minute.</h2>
+        <p>Doctors ask how often, what type and since when. Bring the answer as a clean PDF for any date range,
+        instead of guessing from memory.</p>
+        <ul class="ticks"><li>Frequency, gaps, Bristol types, colors and flags</li>
+        <li>Daily check-ins and every entry, listed in full</li>
+        <li>Your name printed on the PDF only if you want it</li></ul>
       </div>
+      <div class="shot right"><div class="phone"><img src="img/screens/08-doctor-report.webp" width="720" height="1564" loading="lazy"
+        alt="The doctor report: 34 movements logged in 30 days, a PDF preview and a Make PDF report button."></div>
+        <img class="milo" src="img/milo/clipboard.webp" alt="" width="480" height="480" loading="lazy"></div>
     </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 1213 Studios</span>
-    <nav>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="mailto:japanjoshi1234@gmail.com?subject=Bloop">Contact</a>
-    </nav>
-    <p class="note">Bloop is a record-keeping tool. It isn't a medical device and doesn't give medical advice. If you notice blood, ongoing pain or a lasting change in your bowel habits, talk to your doctor.</p>
   </div>
-</footer>
+</section>
 
+<section class="bristol" id="bristol">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">The Bristol stool chart</p><h2>Seven types. Tap one.</h2>
+      <p class="lead">Doctors everywhere describe poop with the Bristol scale, because a number means the same thing to
+      everyone. Bloop puts it one tap after every log.</p></div>
+    <ul class="scale" aria-label="Bristol stool types"><li><button type="button" data-t="1" aria-pressed="false"><svg viewBox="0 0 120 64" aria-hidden="true"><g fill="#8A5A33" stroke="#5E3B1F" stroke-width="2"><circle cx="20" cy="38" r="9"/><circle cx="42" cy="30" r="8"/><circle cx="63" cy="39" r="10"/><circle cx="85" cy="30" r="8"/><circle cx="104" cy="39" r="7"/></g></svg><span class="num">Type 1</span><span class="nm">Hard lumps</span></button></li><li><button type="button" data-t="2" aria-pressed="false"><svg viewBox="0 0 120 64" aria-hidden="true"><g fill="#8A5A33" stroke="#5E3B1F" stroke-width="2"><circle cx="24" cy="34" r="12"/><circle cx="44" cy="31" r="13"/><circle cx="64" cy="35" r="12"/><circle cx="83" cy="31" r="13"/><circle cx="100" cy="34" r="11"/></g><path d="M24 30h76" stroke="#A9764A" stroke-width="5" stroke-linecap="round" opacity=".6"/></svg><span class="num">Type 2</span><span class="nm">Lumpy log</span></button></li><li><button type="button" data-t="3" aria-pressed="false"><svg viewBox="0 0 120 64" aria-hidden="true"><rect x="12" y="20" width="96" height="28" rx="14" fill="#8A5A33" stroke="#5E3B1F" stroke-width="2"/><path d="M34 21l3 8M52 47l2-7M66 21l-2 9M84 47l3-8M96 22l-3 6" stroke="#5E3B1F" stroke-width="2.4" stroke-linecap="round"/><path d="M24 27h70" stroke="#A9764A" stroke-width="4" stroke-linecap="round" opacity=".55"/></svg><span class="num">Type 3</span><span class="nm">Cracked log</span></button></li><li><button type="button" data-t="4" aria-pressed="true"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M14 42C34 18 56 50 78 30s26 4 30 0" fill="none" stroke="#5E3B1F" stroke-width="24" stroke-linecap="round"/><path d="M14 42C34 18 56 50 78 30s26 4 30 0" fill="none" stroke="#8A5A33" stroke-width="20" stroke-linecap="round"/><path d="M20 36C36 20 54 44 76 26" fill="none" stroke="#A9764A" stroke-width="5" stroke-linecap="round" opacity=".6"/></svg><span class="num">Type 4</span><span class="nm">Smooth log</span></button></li><li><button type="button" data-t="5" aria-pressed="false"><svg viewBox="0 0 120 64" aria-hidden="true"><g fill="#A9764A" stroke="#8A5A33" stroke-width="2"><ellipse cx="25" cy="38" rx="15" ry="11"/><ellipse cx="60" cy="32" rx="16" ry="12"/><ellipse cx="95" cy="39" rx="14" ry="10"/></g></svg><span class="num">Type 5</span><span class="nm">Soft blobs</span></button></li><li><button type="button" data-t="6" aria-pressed="false"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M14 40c2-9 10-8 13-13 5-7 13-3 17-6 6-4 13 0 17-2 7-3 13 2 18 0 8-2 13 4 18 6 6 2 9 8 8 13-1 6-8 8-14 8-6 0-9 3-16 2-7-1-10 2-17 1-8-1-11 2-18 0-7-1-11 1-17-1-6-2-10-3-9-8z" fill="#A9764A" stroke="#8A5A33" stroke-width="2" stroke-dasharray="4 3"/></svg><span class="num">Type 6</span><span class="nm">Mushy</span></button></li><li><button type="button" data-t="7" aria-pressed="false"><svg viewBox="0 0 120 64" aria-hidden="true"><ellipse cx="60" cy="40" rx="50" ry="13" fill="#C49A6C" opacity=".75"/><ellipse cx="60" cy="40" rx="50" ry="13" fill="none" stroke="#8A5A33" stroke-width="2"/><path d="M30 38c8-3 16-3 24 0M66 42c8-3 16-3 24 0" stroke="#E2C29C" stroke-width="3" stroke-linecap="round" fill="none"/></svg><span class="num">Type 7</span><span class="nm">Liquid</span></button></li></ul>
+    <div class="zone" aria-hidden="true"><span class="hard">Hard, slow</span><span class="ideal">Easiest to pass</span><span class="loose">Soft to watery</span></div>
+    <div class="readout" aria-live="polite">
+      <img src="img/milo/clipboard.webp" alt="" width="480" height="480" loading="lazy">
+      <div><h3 id="ro-h">Type 4: Smooth log</h3><p id="ro-p">Smooth and soft, like a snake. The easiest to pass. The type most people see most often.</p></div>
+      <a class="btn gold" href="guides/bristol-stool-chart.html">Read the full chart</a>
+    </div>
+    <script type="application/json" id="bristol-data">{"1": {"name": "Hard lumps", "looks": "Separate hard lumps, like nuts", "means": "Spent a long time in the bowel. Often goes with constipation."}, "2": {"name": "Lumpy log", "looks": "Sausage-shaped but lumpy", "means": "Still slow and hard to pass. Also a sign of constipation."}, "3": {"name": "Cracked log", "looks": "A sausage with cracks on the surface", "means": "Easy to pass. One of the two types doctors call ideal."}, "4": {"name": "Smooth log", "looks": "Smooth and soft, like a snake", "means": "The easiest to pass. The type most people see most often."}, "5": {"name": "Soft blobs", "looks": "Soft blobs with clear-cut edges", "means": "Passes easily. Common now and then; lots of them leans loose."}, "6": {"name": "Mushy", "looks": "Fluffy pieces with ragged edges", "means": "Moving through quickly. Often part of diarrhea."}, "7": {"name": "Liquid", "looks": "Watery, with no solid pieces", "means": "Diarrhea. Drink fluids; see a doctor if it lasts over a week."}}</script>
+  </div>
+</section>
+
+<section class="private" id="privacy">
+  <div class="wrap">
+    <img class="milo-big" src="img/milo/shield.webp" alt="Milo, Bloop's gut buddy, holding a shield." width="480" height="480" loading="lazy">
+    <div>
+      <p class="kicker">Private by design</p>
+      <h2>It's your business. It stays that way.</h2>
+      <p class="lead" style="margin-top:18px">Bloop is a log, not a social network. There's nothing to sign up for, and what you log never leaves your phone unless you send it.</p>
+      <div class="facts">
+        <div class="fact"><b>No account</b><span>Open it and log. No email, no sign-in, no profile.</span></div>
+        <div class="fact"><b>On your iPhone</b><span>Your log lives on your phone, not on our servers.</span></div>
+        <div class="fact"><b>Discreet reminders</b><span>Notification text never mentions bowel movements.</span></div>
+        <div class="fact"><b>Yours to take</b><span>Backups and a CSV export any time, even if your plan ends.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">Pricing</p><h2>Try it all free for a week.</h2>
+      <p class="lead">Bloop is made by one independent developer, with no ads and no data selling. Your support keeps it that way.</p></div>
+    <div class="plans">
+      <div class="plan main"><span class="tag">Most flexible</span><h3>Weekly</h3>
+        <p class="amount">Free <small>for 7 days</small></p><p class="then">then $4.99 a week in the US. Cancel any time.</p>
+        <ul class="ticks"><li>Every feature, from day one</li><li>A reminder the day before your free week ends</li><li>Cancel in Settings → your name → Subscriptions</li></ul></div>
+      <div class="plan"><span class="tag">Pay once</span><h3>Lifetime</h3>
+        <p class="amount">$14.99 <small>once</small></p><p class="then">in the US. No subscription, yours for good.</p>
+        <ul class="ticks"><li>Every feature, forever</li><li>Shared with your family through Family Sharing</li><li>Restore on a new phone with the same Apple ID</li></ul></div>
+    </div>
+    <p class="fine">Prices are shown in your own currency in the app before you confirm, and are lower in many countries.
+    Payment is charged to your Apple ID. Your log stays on your phone whatever you choose, and you can export or delete it any time.</p>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">Milo's gut guides</p><h2>Plain answers to the questions you'd rather not google.</h2>
+      <p class="lead">Short, calm guides written from NHS and US National Institutes of Health information.</p></div>
+    <div class="cards"><a class="card" href="guides/bristol-stool-chart.html"><img src="img/milo/clipboard.webp" alt="" width="480" height="480" loading="lazy"><div><b>The Bristol stool chart: what your poop type says</b><span>Seven types of poop, and what each one says about your gut</span><em>7 min read</em></div></a><a class="card" href="guides/how-often-should-you-poop.html"><img src="img/milo/thinking.webp" alt="" width="480" height="480" loading="lazy"><div><b>How often should you poop?</b><span>Three a day or three a week can both be normal. Here&#x27;s why</span><em>5 min read</em></div></a><a class="card" href="guides/poop-color-chart.html"><img src="img/milo/surprised.webp" alt="" width="480" height="480" loading="lazy"><div><b>Poop color chart: what each stool color means</b><span>Green, yellow, black, red or pale: food, or a sign to check?</span><em>7 min read</em></div></a><a class="card" href="guides/when-to-see-a-doctor-about-poop.html"><img src="img/milo/worried.webp" alt="" width="480" height="480" loading="lazy"><div><b>When to see a doctor about your poop</b><span>The poop red flags worth a call, and which ones can&#x27;t wait</span><em>6 min read</em></div></a><a class="card" href="guides/constipation-relief.html"><img src="img/milo/thinking.webp" alt="" width="480" height="480" loading="lazy"><div><b>Constipation relief: what helps, and when to get help</b><span>Fiber, water, timing and posture: what actually helps</span><em>6 min read</em></div></a><a class="card" href="guides/diarrhea-what-to-do.html"><img src="img/milo/sad.webp" alt="" width="480" height="480" loading="lazy"><div><b>Diarrhea: what to do, how long it lasts, and when to worry</b><span>How to stay hydrated, what to eat, and when to get help</span><em>6 min read</em></div></a></div>
+    <p style="margin:28px 0 0"><a class="btn gold" href="guides/">See all guides</a></p>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">Questions</p><h2>Good to know.</h2></div>
+    <div class="faq-list"><details><summary>What is the best app to track bowel movements?</summary><p>Look for one that&#x27;s quick enough to use every time, records the Bristol type, and keeps your data private. Bloop logs in one tap, learns your usual gap, adds Bristol type, color and symptoms if you want them, and makes a PDF for your doctor. It has no ads and no account.</p></details><details><summary>How much does Bloop cost?</summary><p>Bloop starts with a free week. After that it&#x27;s a weekly plan, or a one-time Lifetime unlock you pay for once. In the US that&#x27;s $4.99 a week or $14.99 once. Prices are shown in your own currency before you buy and are lower in many countries. Cancel any time in Settings → your name → Subscriptions.</p></details><details><summary>Is my poop log private?</summary><p>Yes. There&#x27;s no account and no sign-in, and your log is stored on your iPhone, not on our servers. Nothing is shared unless you export a CSV or send a doctor report yourself. Reminder texts never mention bowel movements.</p></details><details><summary>Can Bloop help with IBS or constipation?</summary><p>Many people use Bloop to track IBS, IBD, constipation, diarrhea or a new medicine. The daily check-in records food, water, sleep and stress next to your logs, and Insights shows what tends to go with your good and bad days. Bloop keeps the record; it doesn&#x27;t diagnose or give medical advice.</p></details><details><summary>Does Bloop use the Bristol stool chart?</summary><p>Yes. After each log you can pick a Bristol type from 1 to 7 (up to two per visit), with simple pictures and names, plus color, amount, time on the toilet and flags such as blood, mucus, pain or urgency.</p></details><details><summary>What happens to my log if I stop paying?</summary><p>It stays on your phone. You can always export it as a backup file or a spreadsheet, or delete it.</p></details><details><summary>Who is Milo?</summary><p>Milo is Bloop&#x27;s gut buddy. He explains what&#x27;s normal when you start, reads your log back to you in plain words and offers short gut guides. He runs entirely on your phone; there&#x27;s no AI chat and nothing you log leaves your iPhone.</p></details></div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <img src="img/milo/wink.webp" alt="" width="480" height="480" loading="lazy">
+    <h2>One tap. Your normal.</h2>
+    <p>Bloop for iPhone. Free for a week, no ads, no account.</p>
+    <div class="cta-row"><a class="appstore" href="https://apps.apple.com/app/bloop-poop-tracker-ibs-log/id6826648632" data-where="closing" aria-label="Download Bloop on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.72-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.65-.39 6.57 1.1 8.72.73 1.05 1.6 2.23 2.73 2.19 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.49zM14.2 6.13c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.56-1.23z"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="./"><img src="img/icon.png" alt="" width="36" height="36">Bloop</a>
+<p style="margin:0;max-width:30em">A private poop tracker and bowel movement log for iPhone. One tap to log, your normal at a glance,
+and a report your doctor can read. No ads, no account.</p></div>
+<div><h4>Gut guides</h4><ul><li><a href="guides/bristol-stool-chart.html">Seven types of poop, and what each one says about your gut</a></li><li><a href="guides/how-often-should-you-poop.html">How often should you poop?</a></li><li><a href="guides/poop-color-chart.html">Green, yellow, black, red or pale: food, or a sign to check?</a></li><li><a href="guides/when-to-see-a-doctor-about-poop.html">When to see a doctor about your poop</a></li><li><a href="guides/constipation-relief.html">Fiber, water, timing and posture: what actually helps</a></li><li><a href="guides/diarrhea-what-to-do.html">How to stay hydrated, what to eat, and when to get help</a></li><li><a href="guides/ibs-food-diary.html">Find your own IBS triggers by tracking, not guessing</a></li><li><a href="guides/">All guides</a></li></ul></div>
+<div><h4>Bloop</h4><ul><li><a href="https://apps.apple.com/app/bloop-poop-tracker-ibs-log/id6826648632">Download on the App Store</a></li><li><a href="support.html">Help and support</a></li>
+<li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of use</a></li>
+<li><a href="mailto:japanjoshi1234@gmail.com?subject=Bloop">Email us</a></li></ul></div>
+</div>
+<p class="note">© 2026 1213 Studios. Bloop is a record-keeping tool. It isn't a medical device and doesn't give medical advice.
+If you notice blood, ongoing pain or a lasting change in your bowel habits, talk to your doctor.</p>
+</div></footer>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
