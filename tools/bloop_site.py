@@ -393,7 +393,7 @@ def home(guides) -> str:
 POSE = {"bristol-stool-chart": "clipboard", "how-often-should-you-poop": "thinking", "poop-color-chart": "surprised",
         "when-to-see-a-doctor-about-poop": "worried", "constipation-relief": "thinking", "diarrhea-what-to-do": "sad",
         "ibs-food-diary": "loving", "stress-and-your-gut": "sleepy", "gastroenterologist-appointment": "clipboard",
-        "holiday-constipation": "celebrating"}
+        "holiday-constipation": "celebrating", "kiwi-for-constipation": "happy"}
 CTA = {
     "bristol-stool-chart": "Pick your Bristol type in one tap after each log, and see your usual type over weeks.",
     "how-often-should-you-poop": "Bloop learns your usual gap from a handful of logs and shows each day against it.",
@@ -405,6 +405,7 @@ CTA = {
     "stress-and-your-gut": "Rate stress from 1 to 5 in the daily check-in and see whether tense days tend to line up with what follows.",
     "gastroenterologist-appointment": "Log for two weeks, then make a PDF report for any date range to bring along.",
     "holiday-constipation": "Keep your log going on the road, and spot when you're drifting from your usual.",
+    "kiwi-for-constipation": "Log each poop and its type for a week or two before you change what you eat, and keep going after, so you can see any change against your own usual.",
 }
 
 
@@ -452,7 +453,7 @@ def guide_page(g, guides) -> str:
 <div class="art-head"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Bloop</a> › <a href="./">Gut guides</a> › {e(g["h1"])}</nav>
   <h1>{e(g["h1"])}</h1>
-  <div class="meta"><img src="../img/milo/{pose}.webp" alt="" width="480" height="480"><span>By the Bloop team, from NHS, NIH and other cited sources · <a href="how-we-write.html">How we write</a></span>
+  <div class="meta"><img src="../img/milo/{pose}.webp" alt="" width="480" height="480"><span>By the Bloop team, from {g.get("from", "NHS, NIH and other cited sources")} · <a href="how-we-write.html">How we write</a></span>
     <span>Updated {date.fromisoformat(TODAY).strftime("%-d %B %Y")}</span><span>{g["minutes"]} min read</span></div>
   <div class="answer"><b>The short answer</b>{e(g["answer"])}</div>
   {f'<nav class="toc" aria-label="On this page"><b>On this page</b><ol>{"".join(toc)}</ol></nav>' if len(toc) > 3 else ""}

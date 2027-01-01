@@ -525,7 +525,7 @@ GUIDES = [
 <li>Potatoes with the skins on.</li>
 </ul>
 <p>Add fiber a little at a time over a week or two. Adding a lot at once can cause gas and bloating.</p>
-<p>The research on fiber is more mixed than the usual advice suggests. A 2025 guideline from the British Dietetic Association found too little evidence to recommend a general high-fiber diet for long-term constipation. It did find support, for specific outcomes, for a few foods and supplements: kiwi fruit, prunes, psyllium, rye bread and high-mineral water.</p>""",
+<p>The research on fiber is more mixed than the usual advice suggests. A 2025 guideline from the British Dietetic Association found too little evidence to recommend a general high-fiber diet for long-term constipation. It did find support, for specific outcomes, for a few foods and supplements: kiwi fruit, prunes, psyllium, rye bread and high-mineral water. Our guide to <a href="kiwi-for-constipation.html">kiwi for constipation</a> looks at what the kiwi trials found.</p>""",
             },
             {
                 "h2": '2. Drink more fluids',
@@ -614,7 +614,7 @@ GUIDES = [
             {"name": 'Cleveland Clinic: Gastrocolic reflex', "url": 'https://my.clevelandclinic.org/health/body/gastrocolic-reflex'},
             {"name": 'Dimidi E, van der Schoot A, Barrett K, et al. British Dietetic Association guidelines for the dietary management of chronic constipation in adults. J Hum Nutr Diet. 2025;38(5):e70133. doi:10.1111/jhn.70133', "url": 'https://doi.org/10.1111/jhn.70133'},
         ],
-        "related": ['bristol-stool-chart', 'holiday-constipation', 'how-often-should-you-poop'],
+        "related": ['kiwi-for-constipation', 'holiday-constipation', 'bristol-stool-chart'],
     },
     {
         'slug': 'diarrhea-what-to-do',
@@ -1202,5 +1202,100 @@ GUIDES = [
             {"name": 'Cleveland Clinic: Gastrocolic reflex', "url": 'https://my.clevelandclinic.org/health/body/gastrocolic-reflex'},
         ],
         "related": ['constipation-relief', 'how-often-should-you-poop', 'diarrhea-what-to-do'],
+    },
+    {
+        "slug": "kiwi-for-constipation",
+        "from": "the British Dietetic Association, published trials and other cited sources",
+        "title": "Kiwi for Constipation: What the Research Says",
+        "description": "Does kiwi help with constipation? What the 2025 British Dietetic Association guideline and the trials found, skin or no skin, who should be careful, and how to see if it helps you.",
+        "h1": "Kiwi for constipation: what the research says",
+        "short": "What the trials found, skin or no skin, and who should be careful",
+        "minutes": 6,
+        "answer": "Kiwifruit may help with long-term constipation. The British Dietetic Association's 2025 guidelines suggest whole kiwifruit as one option, based on small trials. In those trials, people who ate kiwi every day for four weeks went slightly more often, about as well as with psyllium, a fiber supplement, and with fewer side effects. The evidence is low-certainty, and some trials were funded by a kiwifruit company. Check with your doctor or a dietitian if you have a health condition.",
+        "card_at": 6,
+        "sections": [
+            {"h2": 'What the guidelines say', "html": """<p>In 2025 the British Dietetic Association (BDA), the UK's professional body for dietitians, published its first guidelines on diet for chronic constipation in adults. Kiwifruit is one of a handful of foods and supplements it suggests for specific outcomes, along with psyllium, rye bread and high-mineral water.</p>
+<p>The details matter. In the studies the BDA reviewed, whole kiwifruit was compared with psyllium, a fiber supplement doctors often suggest. Kiwi:</p>
+<ul>
+<li>helped about as many people as psyllium did</li>
+<li>led to slightly more bowel movements a week</li>
+<li>didn't make poop softer than psyllium did</li>
+<li>made no difference to straining</li>
+</ul>
+<p>The BDA rated the evidence as low or very low certainty, and made its kiwi advice a "qualified" one: it may suit some people, not everyone.</p>"""},
+            {"h2": 'What the trials looked like', "html": """<p>In the main trials, people ate kiwifruit every day for four weeks, usually the flesh without the skin.</p>
+<ul>
+<li><strong>A US trial (2021)</strong> of 79 adults with chronic constipation compared green kiwi, prunes and psyllium. On the main measure, results were similar for all three. Kiwi had the fewest side effects, and fewer people were unhappy with it.</li>
+<li><strong>A trial in New Zealand, Italy and Japan (2023)</strong> of 184 people, including some with IBS with constipation, compared green kiwi with psyllium. People went slightly more often on kiwi. It was funded by Zespri, a kiwifruit company.</li>
+<li><strong>A small New Zealand trial (2019)</strong> of 32 women with mild constipation tested gold kiwifruit. It was co-funded by Zespri and the New Zealand government.</li>
+</ul>
+<p>People in these trials knew what they were eating, which can affect how they report symptoms. A 2022 review of the research called the evidence "low certainty" and said larger, better trials are needed.</p>"""},
+            {"h2": 'Why kiwi might help', "html": """<p>Kiwi fiber swells and holds a lot of water, which may make poop softer and easier to pass. Scientists are also studying an enzyme in kiwi called actinidin, but it isn't clear whether it plays a part.</p>
+<p>Capsules and powders made from kiwi aren't the same as the fruit. The BDA found they didn't help how often people went or what their poop was like.</p>"""},
+            {"h2": 'Skin or no skin?', "html": """<p>The trials mostly used kiwi without the skin, and that's what the BDA suggests. The skin adds extra fiber, which might help, but it hasn't been tested for constipation and may bring more bloating or gas.</p>"""},
+            {"h2": 'Who should be careful', "html": """<ul>
+<li><strong>Kiwi allergy.</strong> Kiwi is one of the most common foods behind pollen food syndrome, where fresh fruit makes your mouth or throat itch. It can also react with a latex allergy. Reactions are usually mild but can rarely be serious. Don't eat kiwi if it gives you symptoms.</li>
+<li><strong>Kidney disease.</strong> Kiwi is fairly high in potassium. If you have kidney disease or have been told to limit potassium, check with your kidney team first.</li>
+<li><strong>IBS or another gut condition.</strong> Check with your doctor or a dietitian before changing what you eat, especially if you're already following advice from them.</li>
+</ul>
+<p>We don't give amounts on this site. If you'd like to try kiwi, ask your doctor, pharmacist or a dietitian what's sensible for you.</p>"""},
+            {"h2": 'How to tell if it helps you', "html": """<ol>
+<li><strong>Start with your usual.</strong> Log each poop and its <a href="bristol-stool-chart.html">Bristol type</a> for a week or two before you change anything.</li>
+<li><strong>Change one thing at a time.</strong> If you add kiwi and more water and a walk all at once, you won't know what helped.</li>
+<li><strong>Give it four weeks.</strong> That's how long the trials ran. A day or two tells you very little.</li>
+<li><strong>Compare against your own usual,</strong> not a textbook number: how often you go, your usual type, and how much you strain.</li>
+</ol>
+<p>On paper, our free <a href="../printables/bowel-movement-log.html">bowel movement log</a> fits two weeks on one page. For other things that help, see <a href="constipation-relief.html">constipation relief</a>.</p>"""},
+            {"h2": 'When to see a doctor', "html": """<p>Kiwi is a food, not a treatment for a health problem. Long-lasting constipation can sometimes lead to fecal impaction, where hard poop builds up in the rectum. A sign of this can be watery poop leaking around the blockage. That needs treatment from a health professional.</p>
+<p><strong>See a doctor soon (make an appointment) if:</strong></p>
+<ul>
+<li>a change in your bowel habits (looser, harder, more often or less often) lasts more than 3 weeks</li>
+<li>you see blood in your poop or on the toilet paper</li>
+<li>you've lost weight without trying, or feel unusually tired or short of breath (possible signs of anemia)</li>
+<li>belly pain or bloating keeps coming back, or you can feel a lump in your belly</li>
+<li>bowel cancer runs in your family, or you're over 50 and your bowel habits have changed</li>
+<li>your symptoms wake you up at night</li>
+<li>constipation isn't improving with self-care or a pharmacy treatment, or it keeps coming back</li>
+<li>you take a medicine that causes constipation, such as opioids</li>
+<li>watery poop is leaking around hard poop you can't pass, a possible sign of fecal impaction</li>
+</ul>
+<p>Don't wait 3 weeks for blood, weight loss, a lump or pain that won't go away.</p>
+<p><strong>Get seen the same day (an urgent appointment, urgent care, or an advice line such as NHS 111) if:</strong></p>
+<ul>
+<li>your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don't usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.</li>
+<li>your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark</li>
+<li>you have bloody diarrhea</li>
+<li>constipation comes with a fever, vomiting or lower back pain, or you can't pass gas</li>
+</ul>
+<p><strong>Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if:</strong></p>
+<ul>
+<li>you're passing a lot of blood or clots, or the bleeding won't stop</li>
+<li>you have sudden, severe belly pain</li>
+<li>you're vomiting blood, or something that looks like coffee grounds</li>
+<li>you feel faint, confused or very drowsy</li>
+</ul>
+<p>For adults. For babies and children, or if you're pregnant, ask your doctor or midwife.</p>
+<p>See our full list of <a href="when-to-see-a-doctor-about-poop.html">poop warning signs</a>.</p>"""},
+        ],
+        "faqs": [
+            {"q": 'Do kiwis help with constipation?', "a": "They may help a little. In small trials, people who ate kiwifruit every day for four weeks went slightly more often, about as well as with psyllium and with fewer side effects. The British Dietetic Association's 2025 guidelines suggest whole kiwi as one option, but the evidence is low-certainty."},
+            {"q": 'How many kiwis should I eat for constipation?', "a": "We don't give amounts. The trials used a set number every day for four weeks. Ask your doctor, pharmacist or a dietitian what's sensible for you, especially if you have kidney disease or another health condition."},
+            {"q": 'Should I eat the kiwi skin?', "a": "The trials mostly used kiwi without the skin, and that's what the British Dietetic Association suggests. The skin adds fiber but hasn't been tested for constipation and may cause more bloating or gas."},
+            {"q": 'How long does kiwi take to work for constipation?', "a": "The trials ran for four weeks, so give any change at least that long before deciding. If your constipation lasts, comes with blood or weight loss, or isn't getting better, see a doctor."},
+            {"q": 'Are gold kiwis as good as green?', "a": "Most of the research used green kiwifruit. One small trial of 32 women tested gold kiwifruit, so there's less to go on."},
+            {"q": 'Kiwi or prunes for constipation?', "a": "A 2021 US trial compared kiwi, prunes and psyllium and found similar results, with the fewest side effects on kiwi. Either can be worth trying. Check with your doctor or a dietitian if you have IBS or a health condition."},
+        ],
+        "sources": [
+            {"name": 'Dimidi E, van der Schoot A, Barrett K, et al. British Dietetic Association guidelines for the dietary management of chronic constipation in adults. J Hum Nutr Diet. 2025;38(5):e70133. doi:10.1111/jhn.70133', "url": 'https://doi.org/10.1111/jhn.70133'},
+            {"name": "BDA: The BDA's first evidence-based dietary guidelines for chronic constipation are now available (2025)", "url": 'https://www.bda.uk.com/resource/the-bda-s-first-evidence-based-dietary-guidelines-for-chronic-constipation-are-now-available.html'},
+            {"name": 'Chey SW, Chey WD, Jackson K, Eswaran S. Exploratory comparative effectiveness trial of green kiwifruit, psyllium, or prunes in US patients with chronic constipation. Am J Gastroenterol. 2021;116(6):1304-1312. doi:10.14309/ajg.0000000000001149', "url": 'https://doi.org/10.14309/ajg.0000000000001149'},
+            {"name": 'Gearry R, Fukudo S, Barbara G, et al. Consumption of 2 green kiwifruits daily improves constipation and abdominal comfort: results of an international multicenter randomized controlled trial. Am J Gastroenterol. 2023;118(6):1058-1068. doi:10.14309/ajg.0000000000002124', "url": 'https://doi.org/10.14309/ajg.0000000000002124'},
+            {"name": 'Eady SL, Wallace AJ, Butts CA, et al. The effect of "Zesy002" kiwifruit (Actinidia chinensis var. chinensis) on gut health function: a randomised cross-over clinical trial. J Nutr Sci. 2019;8:e18. doi:10.1017/jns.2019.14', "url": 'https://doi.org/10.1017/jns.2019.14'},
+            {"name": 'Eltorki M, Leong R, Ratcliffe EM. Kiwifruit and kiwifruit extracts for treatment of constipation: a systematic review and meta-analysis. Can J Gastroenterol Hepatol. 2022;2022:7596920. doi:10.1155/2022/7596920', "url": 'https://doi.org/10.1155/2022/7596920'},
+            {"name": 'Allergy UK: Oral allergy syndrome (pollen food syndrome) factsheet', "url": 'https://www.allergyuk.org/resources/oral-allergy-syndrome-pollen-food-syndrome-factsheet/'},
+            {"name": 'National Kidney Foundation: Potassium and your CKD diet', "url": 'https://www.kidney.org/kidney-topics/potassium-your-ckd-diet'},
+            {"name": 'NHS: Constipation', "url": 'https://www.nhs.uk/conditions/constipation/'},
+        ],
+        "related": ['constipation-relief', 'bristol-stool-chart', 'how-often-should-you-poop'],
     },
 ]

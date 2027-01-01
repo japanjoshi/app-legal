@@ -40,6 +40,7 @@ Features:
 - [Stress and IBS: How the Gut-Brain Connection Works](https://japanjoshi.github.io/app-legal/poop_logger/guides/stress-and-your-gut.html): Stress and IBS are closely linked through the gut-brain connection. Learn why nerves send you running, how stress affects digestion, and what helps.
 - [Preparing for a Gastroenterologist Appointment](https://japanjoshi.github.io/app-legal/poop_logger/guides/gastroenterologist-appointment.html): Preparing for a gastroenterologist appointment: the questions a GI doctor will ask, what to track for two weeks before, what to bring and ask.
 - [Constipation While Traveling: Holiday Tips That Help](https://japanjoshi.github.io/app-legal/poop_logger/guides/holiday-constipation.html): Constipation while traveling or over the holidays is common. Why rich food, flights and late nights slow your gut, and simple tips that help.
+- [Kiwi for Constipation: What the Research Says](https://japanjoshi.github.io/app-legal/poop_logger/guides/kiwi-for-constipation.html): Does kiwi help with constipation? What the 2025 British Dietetic Association guideline and the trials found, skin or no skin, who should be careful, and how to see if it helps you.
 
 ## FAQ
 
