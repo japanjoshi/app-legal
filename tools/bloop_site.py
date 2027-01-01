@@ -10,7 +10,8 @@ BASE = "https://japanjoshi.github.io/app-legal/poop_logger/"
 APP = "https://apps.apple.com/app/bloop-poop-tracker-ibs-log/id6826648632"
 APP_ID = "6826648632"
 NAME = "Bloop: Poop Tracker & IBS Log"
-TODAY = date.today().isoformat()
+# The date content last changed. Set it by hand when guide text changes, so dateModified stays honest.
+TODAY = "2027-01-01"
 PUBLISHED = "2026-12-27"
 EMAIL = "japanjoshi1234@gmail.com"
 e = html.escape
@@ -37,7 +38,7 @@ BRISTOL = [
     (1, "Hard lumps", "Separate hard lumps, like nuts", "Spent a long time in the bowel. Often goes with constipation.", "hard",
      f'<g fill="{P}" stroke="{PD}" stroke-width="2"><circle cx="20" cy="38" r="9"/><circle cx="42" cy="30" r="8"/>'
      f'<circle cx="63" cy="39" r="10"/><circle cx="85" cy="30" r="8"/><circle cx="104" cy="39" r="7"/></g>'),
-    (2, "Lumpy log", "Sausage-shaped but lumpy", "Still slow and hard to pass. Also a sign of constipation.", "hard",
+    (2, "Lumpy log", "Sausage-shaped but lumpy", "Still slow and hard to pass. Also often goes with constipation.", "hard",
      f'<g fill="{P}" stroke="{PD}" stroke-width="2"><circle cx="24" cy="34" r="12"/><circle cx="44" cy="31" r="13"/>'
      f'<circle cx="64" cy="35" r="12"/><circle cx="83" cy="31" r="13"/><circle cx="100" cy="34" r="11"/></g>'
      f'<path d="M24 30h76" stroke="{PL}" stroke-width="5" stroke-linecap="round" opacity=".6"/>'),
@@ -45,7 +46,7 @@ BRISTOL = [
      f'<rect x="12" y="20" width="96" height="28" rx="14" fill="{P}" stroke="{PD}" stroke-width="2"/>'
      f'<path d="M34 21l3 8M52 47l2-7M66 21l-2 9M84 47l3-8M96 22l-3 6" stroke="{PD}" stroke-width="2.4" stroke-linecap="round"/>'
      f'<path d="M24 27h70" stroke="{PL}" stroke-width="4" stroke-linecap="round" opacity=".55"/>'),
-    (4, "Smooth log", "Smooth and soft, like a snake", "The easiest to pass. The type most people see most often.", "ideal",
+    (4, "Smooth log", "Smooth and soft, like a snake", "The easiest to pass. A common type.", "ideal",
      f'<path d="M14 42C34 18 56 50 78 30s26 4 30 0" fill="none" stroke="{PD}" stroke-width="24" stroke-linecap="round"/>'
      f'<path d="M14 42C34 18 56 50 78 30s26 4 30 0" fill="none" stroke="{P}" stroke-width="20" stroke-linecap="round"/>'
      f'<path d="M20 36C36 20 54 44 76 26" fill="none" stroke="{PL}" stroke-width="5" stroke-linecap="round" opacity=".6"/>'),
@@ -56,7 +57,7 @@ BRISTOL = [
      f'<path d="M14 40c2-9 10-8 13-13 5-7 13-3 17-6 6-4 13 0 17-2 7-3 13 2 18 0 8-2 13 4 18 6 6 2 9 8 8 13-1 6-8 '
      f'8-14 8-6 0-9 3-16 2-7-1-10 2-17 1-8-1-11 2-18 0-7-1-11 1-17-1-6-2-10-3-9-8z" fill="{PL}" stroke="{P}" '
      f'stroke-width="2" stroke-dasharray="4 3"/>'),
-    (7, "Liquid", "Watery, with no solid pieces", "Diarrhea. Drink fluids; see a doctor if it lasts over a week.", "loose",
+    (7, "Liquid", "Watery, with no solid pieces", "Often goes with diarrhea. Drink fluids; see a doctor if it lasts over a week.", "loose",
      f'<ellipse cx="60" cy="40" rx="50" ry="13" fill="#C49A6C" opacity=".75"/><ellipse cx="60" cy="40" rx="50" ry="13" '
      f'fill="none" stroke="{P}" stroke-width="2"/><path d="M30 38c8-3 16-3 24 0M66 42c8-3 16-3 24 0" stroke="#E2C29C" '
      f'stroke-width="3" stroke-linecap="round" fill="none"/>'),
@@ -83,11 +84,11 @@ def bristol_chart() -> str:
 
 COLORS = [
     ("Brown, any shade", "#7B4A26", "ideal", "Normal", "Bile and digestion give poop its color. Light to dark brown is all usual."),
-    ("Green", "#5F7A2C", "food", "Usually food", "Leafy greens, green coloring, iron, or food moving through quickly."),
+    ("Green", "#5F7A2C", "food", "Usually food", "Leafy greens, green coloring, or food moving through quickly."),
     ("Yellow and greasy", "#CFAE3E", "doctor", "Worth a check", "Can mean fat isn't being absorbed. Tell a doctor if it keeps happening."),
-    ("Black", "#211C18", "doctor", "Check the cause", "Iron tablets, bismuth and licorice can do it. Black and tarry with no reason: see a doctor now."),
+    ("Black", "#211C18", "doctor", "Check the cause", "Iron tablets, bismuth and licorice can darken it. Black and tarry with no reason: get seen the same day."),
     ("Red or maroon", "#A8342A", "doctor", "Check the cause", "Beets and red coloring can tint it. Blood is always worth telling a doctor about."),
-    ("Pale, white or clay", "#DCCFB4", "doctor", "Worth a check", "Can mean bile isn't reaching the gut, especially with yellow skin or eyes."),
+    ("Pale, white or clay", "#DCCFB4", "doctor", "Worth a check", "Can mean bile isn't reaching the gut. With yellow skin or eyes, get seen the same day."),
 ]
 
 
@@ -137,6 +138,7 @@ def head(title, desc, path, image="img/og.png", ld=(), kind="website", noindex=F
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{up}assets/site.css">
+<script src="{up}assets/analytics.js"></script>
 {lds}
 </head>
 <body>
@@ -223,7 +225,7 @@ HOME_FAQ = [
      "Yes. There's no account and no sign-in, and your log is stored on your iPhone, not on our servers. Nothing is "
      "shared unless you export a CSV or send a doctor report yourself. Reminder texts never mention bowel movements."),
     ("Can Bloop help with IBS or constipation?",
-     "Many people use Bloop to track IBS, IBD, constipation, diarrhea or a new medicine. The daily check-in records food, "
+     "People use Bloop to track IBS, IBD, constipation, diarrhea or a new medicine. The daily check-in records food, "
      "water, sleep and stress next to your logs, and Insights shows what tends to go with your good and bad days. Bloop "
      "keeps the record; it doesn't diagnose or give medical advice."),
     ("Does Bloop use the Bristol stool chart?",
@@ -336,13 +338,13 @@ def home(guides) -> str:
 <section class="bristol" id="bristol">
   <div class="wrap">
     <div class="sec-head"><p class="kicker">The Bristol stool chart</p><h2>Seven types. Tap one.</h2>
-      <p class="lead">Doctors everywhere describe poop with the Bristol scale, because a number means the same thing to
+      <p class="lead">Doctors around the world use the Bristol scale, because a number means the same thing to
       everyone. Bloop puts it one tap after every log.</p></div>
     <ul class="scale" aria-label="Bristol stool types">{scale}</ul>
     <div class="zone" aria-hidden="true"><span class="hard">Hard, slow</span><span class="ideal">Easiest to pass</span><span class="loose">Soft to watery</span></div>
     <div class="readout" aria-live="polite">
       <img src="img/milo/clipboard.webp" alt="" width="480" height="480" loading="lazy">
-      <div><h3 id="ro-h">Type 4: Smooth log</h3><p id="ro-p">Smooth and soft, like a snake. The easiest to pass. The type most people see most often.</p></div>
+      <div><h3 id="ro-h">Type 4: Smooth log</h3><p id="ro-p">Smooth and soft, like a snake. The easiest to pass. A common type.</p></div>
       <a class="btn gold" href="guides/bristol-stool-chart.html">Read the full chart</a>
     </div>
     <script type="application/json" id="bristol-data">{readouts}</script>
@@ -386,7 +388,7 @@ def home(guides) -> str:
 <section id="guides">
   <div class="wrap">
     <div class="sec-head"><p class="kicker">Milo's gut guides</p><h2>Plain answers to the questions you'd rather not google.</h2>
-      <p class="lead">Short, calm guides written from NHS and US National Institutes of Health information.</p></div>
+      <p class="lead">Short, calm guides written from NHS, US National Institutes of Health and other cited sources.</p></div>
     <div class="cards">{cards}</div>
     <p style="margin:28px 0 0"><a class="btn gold" href="guides/">See all guides</a></p>
   </div>
@@ -421,10 +423,10 @@ CTA = {
     "how-often-should-you-poop": "Bloop learns your usual gap from a handful of logs and shows each day against it.",
     "poop-color-chart": "Note the color in one tap, so you won't have to remember it when a doctor asks.",
     "when-to-see-a-doctor-about-poop": "Bring dates, not guesses: Bloop's doctor report puts frequency, types and flags on one page.",
-    "constipation-relief": "Track water, fiber and movement next to your logs, and see what actually helps you.",
+    "constipation-relief": "Track water, fiber and movement next to your logs, and see what tends to line up with your better days.",
     "diarrhea-what-to-do": "Log each visit and the check-in, so you know exactly how long it's lasted.",
     "ibs-food-diary": "Tag meals and foods in ten seconds a day. Insights compares the days after each one with the days without.",
-    "stress-and-your-gut": "Rate stress from 1 to 5 in the daily check-in and see whether tense days change what follows.",
+    "stress-and-your-gut": "Rate stress from 1 to 5 in the daily check-in and see whether tense days tend to line up with what follows.",
     "gastroenterologist-appointment": "Log for two weeks, then make a PDF report for any date range to bring along.",
     "holiday-constipation": "Keep your log going on the road, and spot when you're drifting from your usual.",
 }
@@ -448,13 +450,13 @@ def guide_page(g, guides) -> str:
         body = s["html"].replace("{{bristol_chart}}", bristol_chart()).replace("{{color_chart}}", color_chart())
         body = re.sub(r"(<table.*?</table>)", r'<div class="tablewrap">\1</div>', body, flags=re.S)
         if s.get("h2"):
-            sid = slugify(s["h2"])
+            sid = s.get("id") or slugify(s["h2"])
             toc.append(f'<li><a href="#{sid}">{e(s["h2"])}</a></li>')
             secs.append(f'<h2 id="{sid}">{e(s["h2"])}</h2>{body}')
         else:
             secs.append(body)
     if len(secs) > 2:
-        secs.insert(min(3, len(secs)), app_card(g))
+        secs.insert(g.get("card_at", min(3, len(secs))), app_card(g))
     else:
         secs.append(app_card(g))
     faqs = [(f["q"], f["a"]) for f in g["faqs"]]
@@ -473,7 +475,7 @@ def guide_page(g, guides) -> str:
 <div class="art-head"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Bloop</a> › <a href="./">Gut guides</a> › {e(g["h1"])}</nav>
   <h1>{e(g["h1"])}</h1>
-  <div class="meta"><img src="../img/milo/{pose}.webp" alt="" width="480" height="480"><span>By the Bloop team, from NHS and NIH sources</span>
+  <div class="meta"><img src="../img/milo/{pose}.webp" alt="" width="480" height="480"><span>By the Bloop team, from NHS, NIH and other cited sources</span>
     <span>Updated {date.fromisoformat(TODAY).strftime("%-d %B %Y")}</span><span>{g["minutes"]} min read</span></div>
   <div class="answer"><b>The short answer</b>{e(g["answer"])}</div>
   {f'<nav class="toc" aria-label="On this page"><b>On this page</b><ol>{"".join(toc)}</ol></nav>' if len(toc) > 3 else ""}
@@ -483,8 +485,8 @@ def guide_page(g, guides) -> str:
 <h2 id="questions">Common questions</h2>
 <div class="faq-list">{faq_html}</div>
 <div class="sources"><b>Sources</b><ol>{src}</ol>
-<p class="disclaimer">General information, not medical advice. If something worries you, or you notice blood, black poop,
-weight loss or a change that lasts three weeks or more, talk to a doctor.</p></div>
+<p class="disclaimer">General information, not medical advice, for adults. If something worries you, or you notice blood,
+weight loss or a change that lasts three weeks or more, talk to a doctor. Black, tarry poop needs same-day advice.</p></div>
 </div></article>
 <section class="related"><div class="wrap"><div class="sec-head"><h2>Keep reading</h2></div>
 <div class="cards">{"".join(guide_card(x, up) for x in rel)}</div></div></section>
@@ -510,8 +512,7 @@ def guides_index(guides) -> str:
 <div class="art-head"><div class="wrap" style="width:var(--page)">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Bloop</a> › Gut guides</nav>
   <h1>Milo's gut guides</h1>
-  <p class="lead">Calm, plain answers about poop and your gut, written from NHS and US National Institutes of Health
-  information. General information, never a diagnosis.</p>
+  <p class="lead">Calm, plain answers about poop and your gut, written from NHS, US National Institutes of Health and other cited sources. General information, never a diagnosis.</p>
 </div></div>
 <section style="padding-top:40px"><div class="wrap"><div class="cards">{"".join(guide_card(g, up) for g in guides)}</div></div></section>
 </main>
@@ -593,7 +594,7 @@ def llms_intro() -> str:
 - Platform: iPhone and iPad (iOS), English
 - Developer: 1213 Studios, a one-person studio. Support: {EMAIL}
 - Price: free download with a free week, then a weekly plan or a one-time Lifetime unlock ($4.99 a week or $14.99 once in the US; local prices are lower in many countries).
-- Privacy: no account or sign-in; what you log is stored on the iPhone and is shared only when the user exports it or sends a report. Anonymous usage stats only.
+- Privacy: no account or sign-in; what you log is stored on the iPhone and is shared only when the user exports it or sends a report. The app sends anonymous usage stats (which screens and buttons are used, never what is logged), and users can turn them off.
 - Milo, the in-app gut buddy, is rules-based and runs on the phone. There is no AI chat.
 - Bloop keeps a record; it does not diagnose or give medical advice.
 

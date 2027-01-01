@@ -6,7 +6,7 @@
 - Platform: iPhone and iPad (iOS), English
 - Developer: 1213 Studios, a one-person studio. Support: japanjoshi1234@gmail.com
 - Price: free download with a free week, then a weekly plan or a one-time Lifetime unlock ($4.99 a week or $14.99 once in the US; local prices are lower in many countries).
-- Privacy: no account or sign-in; what you log is stored on the iPhone and is shared only when the user exports it or sends a report. Anonymous usage stats only.
+- Privacy: no account or sign-in; what you log is stored on the iPhone and is shared only when the user exports it or sends a report. The app sends anonymous usage stats (which screens and buttons are used, never what is logged), and users can turn them off.
 - Milo, the in-app gut buddy, is rules-based and runs on the phone. There is no AI chat.
 - Bloop keeps a record; it does not diagnose or give medical advice.
 
@@ -32,7 +32,7 @@ Source page: https://japanjoshi.github.io/app-legal/poop_logger/guides/bristol-s
 
 ## What the Bristol stool chart is
 
-The Bristol stool chart is a simple picture scale that doctors use to describe poop. It was published in 1997 by Stephen Lewis and Kenneth Heaton, two doctors in Bristol, England, and it is now used by gastroenterologists, family doctors and nurses around the world.
+The Bristol stool chart is a simple picture scale that doctors use to describe poop. It was developed by Ken Heaton and colleagues in Bristol, England, and validated in 1997 by Stephen Lewis and Kenneth Heaton. It is now used by gastroenterologists, family doctors and nurses around the world.
 
 The reason it caught on is simple. Words like "normal," "loose" or "a bit hard" mean different things to different people. A number does not. If you tell a doctor you have mostly had type 2 for a month, they know exactly what you mean.
 
@@ -41,24 +41,24 @@ The chart has seven types. Lower numbers are harder and drier. Higher numbers ar
 ## The 7 types at a glance
 
 - Type 1 (Hard lumps): Separate hard lumps, like nuts. Spent a long time in the bowel. Often goes with constipation.
-- Type 2 (Lumpy log): Sausage-shaped but lumpy. Still slow and hard to pass. Also a sign of constipation.
+- Type 2 (Lumpy log): Sausage-shaped but lumpy. Still slow and hard to pass. Also often goes with constipation.
 - Type 3 (Cracked log): A sausage with cracks on the surface. Easy to pass. One of the two types doctors call ideal.
-- Type 4 (Smooth log): Smooth and soft, like a snake. The easiest to pass. The type most people see most often.
+- Type 4 (Smooth log): Smooth and soft, like a snake. The easiest to pass. A common type.
 - Type 5 (Soft blobs): Soft blobs with clear-cut edges. Passes easily. Common now and then; lots of them leans loose.
 - Type 6 (Mushy): Fluffy pieces with ragged edges. Moving through quickly. Often part of diarrhea.
-- Type 7 (Liquid): Watery, with no solid pieces. Diarrhea. Drink fluids; see a doctor if it lasts over a week.
+- Type 7 (Liquid): Watery, with no solid pieces. Often goes with diarrhea. Drink fluids; see a doctor if it lasts over a week.
 
 ## Each type, and what it suggests
 
 | Type | Looks like | What it suggests |
 | --- | --- | --- |
-| Type 1 | Separate hard lumps, like nuts or pebbles. Hard to pass. | Constipation. Poop has spent a long time in the bowel. |
-| Type 2 | Sausage-shaped but lumpy and firm. | Constipation, a little less severe than type 1. |
+| Type 1 | Separate hard lumps, like nuts or pebbles. Hard to pass. | Often goes with constipation. Poop has spent a long time in the bowel. |
+| Type 2 | Sausage-shaped but lumpy and firm. | Often goes with constipation, usually a little milder than type 1. |
 | Type 3 | Sausage-shaped with cracks on the surface. | The healthy range. Easy to pass. |
 | Type 4 | Smooth and soft, like a sausage or snake. | The healthy range. Easy to pass. |
 | Type 5 | Soft blobs with clear-cut edges. Passes easily. | On the soft side. Common now and then. Many in a row lean toward diarrhea. |
-| Type 6 | Fluffy, mushy pieces with ragged edges. | Diarrhea. Poop is moving through quickly. |
-| Type 7 | Watery, with no solid pieces. Entirely liquid. | Diarrhea. Keep drinking fluids, and watch how long it lasts. |
+| Type 6 | Fluffy, mushy pieces with ragged edges. | Often goes with diarrhea. Poop is moving through quickly. |
+| Type 7 | Watery, with no solid pieces. Entirely liquid. | Often goes with diarrhea. Keep drinking fluids, and watch how long it lasts. |
 
 ## Types 1 and 2: hard and slow
 
@@ -70,7 +70,7 @@ Common reasons include not enough fiber or fluid, sitting still for long stretch
 
 ## Types 3 and 4: the ones to aim for
 
-Types 3 and 4 are soft enough to pass without straining but formed enough to hold together. They are the types most people see most of the time, and they are what doctors usually think of as the healthy middle of the scale.
+Types 3 and 4 are soft enough to pass without straining but formed enough to hold together. They are common types, and they are what doctors usually think of as the healthy middle of the scale.
 
 You do not need a perfect type 4 every time. Bodies vary from day to day with food, sleep, exercise and stress. The occasional harder or softer one is normal. What matters more is your usual pattern and whether it changes.
 
@@ -88,7 +88,7 @@ Most diarrhea in adults clears up on its own within a week. If you are having lo
 
 ## Why the shape of your poop says more than you might think
 
-The chart is not just about looks. In the original 1997 study, Lewis and Heaton measured how long it took food to travel through the gut in 66 volunteers, using small markers that show up on an X-ray. They found that stool form matched that transit time more closely than how often people went to the bathroom, or how much they passed.
+The chart is not just about looks. In their 1997 validation study, Lewis and Heaton measured how long it took food to travel through the gut in 66 volunteers, using small markers that show up on an X-ray. They found that stool form matched that transit time more closely than how often people went to the bathroom, or how much they passed.
 
 When volunteers took a medicine that speeds the gut up, their poop moved up the scale. When they took one that slows it down, it moved down. That is why doctors still use the chart today: the type is a quick, no-equipment window into how fast things are moving inside.
 
@@ -110,19 +110,53 @@ Bloop makes this quick. You log a visit with one tap, and you can add the Bristo
 
 ## When to see a doctor
 
-Most changes in poop come from food, stress, travel or a stomach bug, and settle on their own. Talk to a doctor if you notice:
+Most changes in poop come from food, stress, travel or a stomach bug, and settle on their own. These are the signs worth acting on.
 
-- Blood in your poop, or black, tar-like poop.
+**See a doctor soon (make an appointment) if:**
 
-- A change in your usual type or how often you go that lasts three weeks or more, such as poop that stays much softer or harder than normal.
+- a change in your bowel habits (looser, harder, more often or less often) lasts more than 3 weeks
 
-- Diarrhea (types 6 and 7) that lasts more than about a week, or keeps coming back.
+- you see blood in your poop or on the toilet paper
 
-- Hard poop (types 1 and 2) that does not improve with more fiber, fluid and movement.
+- you've lost weight without trying, or feel unusually tired or short of breath (possible signs of anemia)
 
-- Weight loss you cannot explain, or tummy pain or a lump that does not go away.
+- belly pain or bloating keeps coming back, or you can feel a lump in your belly
 
-Get help the same day if there is a lot of blood, severe tummy pain, or signs of dehydration such as very little pee and feeling dizzy. Our guide to [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) lists the warning signs in full.
+- bowel cancer runs in your family, or you're over 50 and your bowel habits have changed
+
+- your symptoms wake you up at night
+
+- diarrhea (types 6 and 7) lasts more than about a week, or keeps coming back
+
+- hard poop (types 1 and 2) doesn't improve with more fiber, fluid and movement
+
+Don't wait 3 weeks for blood, weight loss, a lump or pain that won't go away.
+
+**Get seen the same day (an urgent appointment, urgent care, or an advice line such as NHS 111) if:**
+
+- your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don't usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
+
+- your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark
+
+- you have bloody diarrhea
+
+- constipation comes with a fever, vomiting or lower back pain, or you can't pass gas
+
+- you have diarrhea with signs of dehydration, such as peeing very little and feeling dizzy
+
+**Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if:**
+
+- you're passing a lot of blood or clots, or the bleeding won't stop
+
+- you have sudden, severe belly pain
+
+- you're vomiting blood, or something that looks like coffee grounds
+
+- you feel faint, confused or very drowsy
+
+For adults. For babies and children, or if you're pregnant, ask your doctor or midwife.
+
+Our guide to [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) lists the warning signs in full.
 
 ## FAQ
 
@@ -130,17 +164,18 @@ Get help the same day if there is a lot of blood, severe tummy pain, or signs of
 
 **Is type 5 poop normal?** A type 5 now and then is common, especially after a rich meal. If most of your poop is type 5 or softer for weeks, mention it to a doctor.
 
-**What does type 1 poop mean?** Type 1 is separate hard lumps. It usually means poop has spent a long time in the bowel and is a common sign of constipation. More fiber, fluid and movement often help.
+**What does type 1 poop mean?** Type 1 is separate hard lumps. It usually means poop has spent a long time in the bowel and is a common sign of constipation. More fiber, fluid and movement often help, and a doctor or dietitian can help if it keeps happening.
 
-**What does type 6 or 7 poop mean?** Types 6 and 7 are mushy to watery and mean diarrhea. Keep drinking fluids, and see a doctor if it lasts more than about a week or comes with blood, severe pain or signs of dehydration.
+**What does type 6 or 7 poop mean?** Types 6 and 7 are mushy to watery and usually mean diarrhea. Keep drinking fluids, and see a doctor if it lasts more than about a week. Get seen the same day if there is blood in it or you have signs of dehydration, and get emergency help for sudden, severe belly pain.
 
-**Why is it called the Bristol stool chart?** It was developed by doctors in Bristol, England, and published by Lewis and Heaton in 1997. It is also called the Bristol stool scale or Bristol stool form scale.
+**Why is it called the Bristol stool chart?** It was developed by Ken Heaton and colleagues in Bristol, England, and validated in 1997 by Lewis and Heaton. It is also called the Bristol stool scale or Bristol stool form scale.
 
 **Is it normal for my poop type to change from day to day?** Yes. Food, fluids, sleep, exercise and stress all shift it a little. A change that lasts three weeks or more is the kind worth talking to a doctor about.
 
 ## Sources
 
-- [Lewis SJ, Heaton KW. Stool form scale as a useful guide to intestinal transit time. Scand J Gastroenterol. 1997;32(9):920-924](https://pubmed.ncbi.nlm.nih.gov/9299672/)
+- [O'Donnell LJ, Virjee J, Heaton KW. Detection of pseudodiarrhoea by simple clinical assessment of intestinal transit rate. BMJ. 1990;300:439-440. doi:10.1136/bmj.300.6722.439](https://doi.org/10.1136/bmj.300.6722.439)
+- [Lewis SJ, Heaton KW. Stool form scale as a useful guide to intestinal transit time. Scand J Gastroenterol. 1997;32(9):920-924. doi:10.3109/00365529709011203](https://pubmed.ncbi.nlm.nih.gov/9299672/)
 - [Cleveland Clinic: Bristol Stool Chart](https://my.clevelandclinic.org/health/diagnostics/bristol-stool-chart)
 - [NHS: Constipation](https://www.nhs.uk/conditions/constipation/)
 - [NHS: Diarrhoea and vomiting](https://www.nhs.uk/conditions/diarrhoea-and-vomiting/)
@@ -194,13 +229,13 @@ Three soft, formed bowel movements a day can be perfectly normal. Three watery o
 
 Your bathroom rhythm is shaped by many everyday things:
 
-- **Fiber.** Fruit, vegetables, whole grains, beans and oats add bulk and help poop move. Adults are generally advised to get 22 to 34 grams of fiber a day, depending on age and sex.
+- **Fiber.** Fruit, vegetables, whole grains, beans and oats add bulk and help poop move. Most adults eat less fiber than health guidelines suggest. If you want to eat more, add it slowly, and if you have a health condition, are pregnant, or have IBS, check with your doctor or a dietitian before making big changes to what you eat.
 
 - **Fluids.** Drinking enough helps fiber do its job and keeps poop soft.
 
 - **Movement.** Regular activity, even a daily walk, helps keep things moving.
 
-- **Meals.** Eating triggers the gastrocolic reflex, a signal from the stomach to the colon to make room. It is one reason many people go after breakfast.
+- **Meals.** Eating triggers the gastrocolic reflex, a signal from the stomach to the colon to make room. It is one reason many people go after meals, often breakfast.
 
 - **Routine and travel.** Changes in sleep, meal times and surroundings can slow things down.
 
@@ -218,21 +253,53 @@ Bloop does the math for you. After a handful of one-tap logs, it learns your usu
 
 ## When to see a doctor
 
-A change from your usual is the signal to pay attention to, not the number itself. Talk to a doctor if:
+A change from your usual is the signal to pay attention to, not the number itself. These are the signs worth acting on.
 
-- You notice a change in how often you go, or how your poop looks, that lasts three weeks or more.
+**See a doctor soon (make an appointment) if:**
 
-- Your poop is softer, thinner or looser than normal for three weeks.
+- a change in your bowel habits (looser, harder, more often or less often) lasts more than 3 weeks
 
-- You see blood in your poop, or it is black or tar-like.
+- you see blood in your poop or on the toilet paper
 
-- You are losing weight without trying, or feel unusually tired.
+- you've lost weight without trying, or feel unusually tired or short of breath (possible signs of anemia)
 
-- You have tummy pain, bloating or a lump that does not go away.
+- belly pain or bloating keeps coming back, or you can feel a lump in your belly
 
-- Constipation does not improve with self-care, or keeps coming back.
+- bowel cancer runs in your family, or you're over 50 and your bowel habits have changed
 
-Get help right away for heavy bleeding, severe tummy pain, or diarrhea with signs of dehydration. Our guide to [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) has the full list.
+- your symptoms wake you up at night
+
+- your poop is softer, thinner or looser than normal for 3 weeks
+
+- constipation doesn't improve with self-care, or keeps coming back
+
+Don't wait 3 weeks for blood, weight loss, a lump or pain that won't go away.
+
+**Get seen the same day (an urgent appointment, urgent care, or an advice line such as NHS 111) if:**
+
+- your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don't usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
+
+- your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark
+
+- you have bloody diarrhea
+
+- constipation comes with a fever, vomiting or lower back pain, or you can't pass gas
+
+- you have diarrhea with signs of dehydration, such as peeing very little and feeling dizzy
+
+**Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if:**
+
+- you're passing a lot of blood or clots, or the bleeding won't stop
+
+- you have sudden, severe belly pain
+
+- you're vomiting blood, or something that looks like coffee grounds
+
+- you feel faint, confused or very drowsy
+
+For adults. For babies and children, or if you're pregnant, ask your doctor or midwife.
+
+Our guide to [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) has the full list.
 
 ## FAQ
 
@@ -242,9 +309,9 @@ Get help right away for heavy bleeding, severe tummy pain, or diarrhea with sign
 
 **Is pooping three times a day normal?** It can be. Up to three times a day is within the normal range if the poop is formed. Three or more loose, watery stools a day counts as diarrhea.
 
-**Why do I always poop after eating?** Eating triggers the gastrocolic reflex, a signal from your stomach that tells your colon to move things along. It is normal and is one reason many people go after breakfast.
+**Why do I always poop after eating?** Eating triggers the gastrocolic reflex, a signal from your stomach that tells your colon to move things along. It is normal and is one reason many people go after meals, often breakfast.
 
-**When should I worry about a change in bowel habits?** Talk to a doctor if a change in how often you go, or how your poop looks, lasts three weeks or more, or if you notice blood, black poop, weight loss or ongoing tummy pain.
+**When should I worry about a change in bowel habits?** Talk to a doctor if a change in how often you go, or how your poop looks, lasts three weeks or more. Do not wait three weeks for blood, weight loss, a lump or pain that will not go away. Black, tarry poop needs same-day advice.
 
 ## Sources
 
@@ -263,22 +330,22 @@ _This guide is general information, not medical advice. See a doctor about anyth
 
 Source page: https://japanjoshi.github.io/app-legal/poop_logger/guides/poop-color-chart.html
 
-**Short answer:** Any shade of brown is normal; the color comes from bile. Green, yellow and red are often down to food, but black, tar-like poop, red blood, or very pale, clay-colored poop can be signs of a problem and are worth telling a doctor about.
+**Short answer:** Any shade of brown is normal; the color comes from bile. Green, yellow and red are often down to food, but black, tar-like poop, red blood, or very pale, clay-colored poop can be signs of a problem and are worth telling a doctor about. Black, tarry poop with no food or medicine to explain it needs same-day advice.
 
 ## Why poop is brown
 
-Brown, in any shade from light tan to dark chocolate, is the normal color for adult poop. The color comes mostly from bile, a fluid your liver makes to help digest fat. Bile salts give poop its brown color, and the exact shade changes as food moves through your gut and bacteria break things down.
+Brown, in any shade from light tan to dark chocolate, is the normal color for adult poop. The color comes mostly from bile, a fluid your liver makes to help digest fat. A pigment in bile is changed by gut bacteria into the brown that colors poop, and the exact shade shifts as food moves through your gut.
 
 Because of that, poop color is a mix of what you ate, how fast it moved through, and how much bile reached it. Most color changes come from food or drink and fade within a day or two once that food has passed. A color that sticks around, or comes with other symptoms, is the kind worth checking.
 
 ## Stool colors at a glance
 
 - Brown, any shade: Normal. Bile and digestion give poop its color. Light to dark brown is all usual.
-- Green: Usually food. Leafy greens, green coloring, iron, or food moving through quickly.
+- Green: Usually food. Leafy greens, green coloring, or food moving through quickly.
 - Yellow and greasy: Worth a check. Can mean fat isn't being absorbed. Tell a doctor if it keeps happening.
-- Black: Check the cause. Iron tablets, bismuth and licorice can do it. Black and tarry with no reason: see a doctor now.
+- Black: Check the cause. Iron tablets, bismuth and licorice can darken it. Black and tarry with no reason: get seen the same day.
 - Red or maroon: Check the cause. Beets and red coloring can tint it. Blood is always worth telling a doctor about.
-- Pale, white or clay: Worth a check. Can mean bile isn't reaching the gut, especially with yellow skin or eyes.
+- Pale, white or clay: Worth a check. Can mean bile isn't reaching the gut. With yellow skin or eyes, get seen the same day.
 
 ## Poop color chart: causes and when to see a doctor
 
@@ -287,9 +354,9 @@ Because of that, poop color is a mix of what you ate, how fast it moved through,
 | Brown (any shade) | Normal. Comes from bile. | No need, unless the shape or frequency changes for weeks. |
 | Green | Leafy greens like spinach or kale, green food coloring, or food moving through quickly, as in diarrhea. | If it lasts more than a few days with no food reason, or comes with diarrhea, fever or pain. |
 | Yellow | Carrots, sweet potatoes or fatty food. Yellow, greasy, very smelly poop that is hard to flush can mean fat is not being absorbed. | If yellow, greasy poop keeps happening. |
-| Black | Iron tablets, bismuth medicines (such as Pepto-Bismol), black licorice, blueberries. | Black, sticky, tar-like poop with no such reason can mean bleeding higher up in the gut. Contact a doctor promptly. |
-| Red | Beets, red food coloring, cranberries, tomato juice or soup. | Blood on or in your poop is always worth telling a doctor about. Heavy bleeding needs urgent care. |
-| Pale, white or clay | Can mean bile is not reaching the gut. Some anti-diarrhea medicines can also lighten it. | Tell a doctor, especially if your skin or the whites of your eyes look yellow, or your pee is dark. |
+| Black | Iron tablets, bismuth medicines (such as Pepto-Bismol), activated charcoal, black licorice, blueberries. | Black, sticky, tar-like poop with no such reason can mean bleeding higher up in the gut. Get seen the same day. |
+| Red | Beets, red food coloring, cranberries, tomato juice or soup. | Blood on or in your poop is always worth telling a doctor about. Dark red poop needs same-day advice, and heavy bleeding needs emergency care. |
+| Pale, white or clay | Can mean bile is not reaching the gut. Some anti-diarrhea medicines can also lighten it. | Get seen the same day if your skin or the whites of your eyes look yellow, or your pee is dark. Otherwise, tell a doctor if it lasts more than a day or two. |
 
 ## Green poop
 
@@ -317,9 +384,13 @@ Black poop has a few harmless causes:
 
 - Bismuth medicines, such as Pepto-Bismol.
 
-- Black licorice, blueberries or blood sausage.
+- Activated charcoal.
 
-Without one of those reasons, black, sticky, tar-like poop can be a sign of bleeding higher up in the gut, such as the stomach. Blood turns dark as it is digested on the way through. This needs a doctor promptly. Ask for an urgent appointment, or get emergency care if you also feel dizzy or faint or are vomiting blood.
+- Black licorice or blueberries.
+
+Iron tablets and bismuth can darken poop, but they don't usually make it sticky or tarry. Without one of those reasons, black, sticky, tar-like poop can be a sign of bleeding higher up in the gut, such as the stomach. Blood turns dark as it is digested on the way through. Get seen the same day: ask for an urgent appointment, go to urgent care, or call an advice line such as NHS 111. If you take iron and your poop is tarry, get same-day advice too.
+
+Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if you are vomiting blood or something that looks like coffee grounds, or you feel faint, confused or very drowsy.
 
 ## Red poop
 
@@ -327,13 +398,13 @@ Red can come from food: beets, cranberries, tomato juice or soup, and red food c
 
 Red can also mean blood. Bright red blood usually comes from low down in the bowel or the bottom, often from hemorrhoids (piles) or a small tear called an anal fissure. These are common and not usually serious, but blood in your poop is always worth telling a doctor about, because it can sometimes be a sign of something that needs treatment, including bowel cancer.
 
-Call 911 or go to the emergency room if bleeding does not stop, or if there is a lot of blood or large clots.
+Dark red poop needs same-day advice. Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if bleeding does not stop, or if there is a lot of blood or large clots.
 
 ## Pale, white or clay-colored poop
 
 Very pale, white, gray or clay-colored poop can mean bile is not reaching your gut. That can happen with liver problems, a blocked bile duct, gallstones or problems with the pancreas. Some anti-diarrhea medicines can also make poop lighter.
 
-Tell a doctor about pale poop, especially if it lasts more than a day or two, or if your skin or the whites of your eyes look yellow (jaundice), your pee is dark, or you have tummy pain.
+If your poop is pale and your skin or the whites of your eyes look yellow (jaundice), or your pee is dark, get seen the same day. Otherwise, tell a doctor if pale poop lasts more than a day or two, or comes with tummy pain.
 
 ## How long a color change should last
 
@@ -351,33 +422,67 @@ In Bloop, color is an optional tap on any log, alongside the [Bristol type](http
 
 ## When to see a doctor
 
-Most color changes come from food and fade within a day or two. Talk to a doctor if:
+Most color changes come from food and fade within a day or two. These are the signs worth acting on.
 
-- You see blood on or in your poop, or on the toilet paper, and it keeps coming back.
+**See a doctor soon (make an appointment) if:**
 
-- Your poop is black and tar-like with no iron, bismuth or food to explain it.
+- a change in your bowel habits (looser, harder, more often or less often) lasts more than 3 weeks
 
-- Your poop is pale, white or clay-colored, especially with yellow skin or eyes.
+- you see blood in your poop or on the toilet paper
 
-- Yellow, greasy, foul-smelling poop keeps happening.
+- you've lost weight without trying, or feel unusually tired or short of breath (possible signs of anemia)
 
-- Any unusual color lasts more than a few days, or comes with fever, pain, diarrhea or weight loss.
+- belly pain or bloating keeps coming back, or you can feel a lump in your belly
 
-Get urgent help for black or dark red poop, bloody diarrhea, or heavy bleeding. See [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) for all the warning signs.
+- bowel cancer runs in your family, or you're over 50 and your bowel habits have changed
+
+- your symptoms wake you up at night
+
+- any unusual color lasts more than a few days or keeps changing, with no food or medicine to explain it, or comes with a fever, pain or diarrhea
+
+- yellow, greasy, foul-smelling poop keeps happening
+
+- your poop is pale, white or clay-colored for more than a day or two, even if your skin and eyes look normal
+
+Don't wait 3 weeks for blood, weight loss, a lump or pain that won't go away.
+
+**Get seen the same day (an urgent appointment, urgent care, or an advice line such as NHS 111) if:**
+
+- your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don't usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
+
+- your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark
+
+- you have bloody diarrhea
+
+- constipation comes with a fever, vomiting or lower back pain, or you can't pass gas
+
+**Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if:**
+
+- you're passing a lot of blood or clots, or the bleeding won't stop
+
+- you have sudden, severe belly pain
+
+- you're vomiting blood, or something that looks like coffee grounds
+
+- you feel faint, confused or very drowsy
+
+For adults. For babies and children, or if you're pregnant, ask your doctor or midwife.
+
+See [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) for all the warning signs.
 
 ## FAQ
 
-**What color poop is bad?** Black and tar-like, red with blood, or very pale and clay-colored poop can be signs of a problem and should be checked by a doctor. Brown, and often green, are normal.
+**What color poop is bad?** Black and tar-like, red with blood, or very pale and clay-colored poop can be signs of a problem and should be checked by a doctor. Black, tarry poop with no food or medicine to explain it needs same-day advice. Brown, and often green, are normal.
 
 **Why is my poop green?** Usually because of leafy greens, green food coloring, or food moving through quickly, as with diarrhea. If it lasts more than a few days with no food reason, mention it to a doctor.
 
-**What does black poop mean?** Iron tablets, bismuth medicines and black licorice can turn poop black. Black, sticky, tar-like poop without one of those reasons can mean bleeding higher in the gut and needs a doctor promptly.
+**What does black poop mean?** Iron tablets, bismuth medicines and black licorice can turn poop black, though iron and bismuth do not usually make it sticky or tarry. Black, sticky, tar-like poop without one of those reasons can mean bleeding higher in the gut. Get seen the same day.
 
 **What does yellow poop mean?** Yellow can come from foods like carrots or a fatty meal. Yellow, greasy, very smelly poop that is hard to flush can mean fat is not being absorbed, so tell a doctor if it keeps happening.
 
 **Can beets make your poop red?** Yes. Beets, cranberries, tomato juice and red food coloring can all tint poop red. If you have not eaten any of these, red could be blood and is worth checking with a doctor.
 
-**When should I worry about pale poop?** Pale, white or clay-colored poop can mean bile is not reaching the gut. Tell a doctor, especially if it lasts more than a day or two or your skin or eyes look yellow.
+**When should I worry about pale poop?** Pale, white or clay-colored poop can mean bile is not reaching the gut. If your skin or the whites of your eyes look yellow, or your pee is dark, get seen the same day. Otherwise, tell a doctor if it lasts more than a day or two.
 
 ## Sources
 
@@ -395,7 +500,7 @@ _This guide is general information, not medical advice. See a doctor about anyth
 
 Source page: https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html
 
-**Short answer:** See a doctor if you have blood in your stool or from your bottom, black or tar-like poop, a change in your usual bowel habits that lasts three weeks or more, weight loss you can't explain, or tummy pain that won't go away. Get urgent help for heavy bleeding, black or dark red poop, bloody diarrhea, or severe pain.
+**Short answer:** See a doctor if you have blood in your stool or from your bottom, a change in your usual bowel habits that lasts more than three weeks, weight loss you can't explain, or tummy pain that keeps coming back. Get seen the same day for black, tar-like or dark red poop, bloody diarrhea, or pale poop with yellow skin or eyes. Call 911 (US), 999 (UK), 112 (EU) or your local emergency number for heavy bleeding, sudden severe tummy pain or vomiting blood.
 
 ## Most changes pass on their own
 
@@ -403,55 +508,59 @@ Poop changes all the time. A rich dinner, a stressful week, a long flight or a s
 
 A few signs are different. They are not a reason to panic, because many have simple, treatable causes. But they are worth a doctor's look, because they can sometimes point to something that needs care, and catching it early makes a difference. This guide lists those signs calmly, in order of how quickly you should act.
 
-## Talk to a doctor if you have any of these
+## See a doctor soon if you have any of these
 
-Make an appointment with your doctor if you notice:
+Make an appointment with your doctor if:
 
-- **Blood in your poop or from your bottom.** This includes blood on the toilet paper or in the bowl, especially if it keeps coming back or has lasted three weeks.
+- **A change in your bowel habits lasts more than 3 weeks.** For example, poop that stays looser, harder, softer or thinner than normal, or going more often or less often.
 
-- **Black or dark, tar-like poop** that is not explained by iron tablets, bismuth medicines such as Pepto-Bismol, or black licorice.
+- **You see blood in your poop or on the toilet paper.** This includes blood in the bowl or from your bottom.
 
-- **A change in your usual bowel habits that lasts three weeks or more.** For example, going much more or less often, or poop that stays softer, thinner, looser or harder than normal.
+- **You&#x27;ve lost weight without trying, or feel unusually tired or short of breath.** These can be signs of anemia from slow blood loss.
 
-- **Weight loss you cannot explain.**
+- **Belly pain or bloating keeps coming back, or you can feel a lump in your belly.**
 
-- **Tummy pain or a lump** in your tummy that does not go away.
+- **Bowel cancer runs in your family, or you&#x27;re over 50 and your bowel habits have changed.**
 
-- **Feeling very tired or short of breath** for no clear reason, which can be a sign of anemia from slow blood loss.
+- **Your symptoms wake you up at night.**
 
-- **A frequent feeling that you need to poop,** even right after you have been.
+- **You often feel you need to poop,** even right after you have been.
 
-- **Pale, white or clay-colored poop,** especially with yellow skin or eyes.
+Don&#x27;t wait 3 weeks for blood, weight loss, a lump or pain that won&#x27;t go away.
 
 These symptoms are often caused by common conditions, such as hemorrhoids or irritable bowel syndrome. They still deserve a check, and doctors are used to talking about them. There is no need to feel embarrassed.
 
-## Get help the same day if
+## Get seen the same day if
 
-Ask for an urgent appointment, use an urgent care center, or call your doctor's after-hours line if you have:
+Ask for an urgent appointment, go to urgent care, or call an advice line such as NHS 111 or your doctor&#x27;s after-hours line if:
 
-- Black or dark red poop.
+- Your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don&#x27;t usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
 
-- Bloody diarrhea.
+- Your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark.
 
-- Diarrhea with signs of dehydration, such as extreme thirst, peeing much less than usual, dark pee, or feeling dizzy or lightheaded.
+- You have bloody diarrhea.
 
-- Diarrhea that comes with a high fever, or six or more loose stools in a day.
+- Constipation comes with a fever, vomiting or lower back pain, or you can&#x27;t pass gas.
 
-- Severe pain in your tummy or bottom.
+- You have diarrhea with signs of dehydration, such as extreme thirst, peeing much less than usual, dark pee, or feeling dizzy or lightheaded.
 
-- You cannot pass poop or gas and you are being sick.
+- You have diarrhea with a high fever, or six or more loose stools in a day.
 
-## Call 911 or go to the emergency room if
+- You have severe pain in your tummy or bottom.
 
-- Bleeding from your bottom does not stop.
+## Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if
 
-- There is a lot of blood, or large clots, when you poop.
+- You&#x27;re passing a lot of blood or clots, or the bleeding won&#x27;t stop.
 
-- You are vomiting blood, or vomit that looks like coffee grounds.
+- You have sudden, severe belly pain.
 
-- You feel faint, confused, or very dizzy alongside bleeding.
+- You&#x27;re vomiting blood, or something that looks like coffee grounds.
 
-Do not drive yourself. Ask someone to take you, or call for an ambulance.
+- You feel faint, confused or very drowsy.
+
+You can also go straight to the emergency room (A&E in the UK). Do not drive yourself. Ask someone to take you, or call for an ambulance.
+
+For adults. For babies and children, or if you&#x27;re pregnant, ask your doctor or midwife.
 
 ## Blood in stool: what the color can tell you
 
@@ -459,13 +568,15 @@ Where blood comes from often shows in its color:
 
 - **Bright red blood** usually comes from low down, near the bottom. It often shows on toilet paper or as streaks on the outside of poop. Common causes are hemorrhoids (piles) and small tears called anal fissures, which often follow constipation.
 
-- **Dark red or black, tar-like poop** can mean bleeding higher up, in the stomach or upper gut. Blood turns dark as it is digested on the way down. This needs a doctor urgently.
+- **Dark red or black, tar-like poop** can mean bleeding higher up, in the stomach or upper gut. Blood turns dark as it is digested on the way down. This needs same-day medical advice, unless a food or medicine explains it.
 
 Some blood-thinning medicines raise the risk of bleeding in the gut, as do anti-inflammatory painkillers such as ibuprofen or naproxen. Do not stop a prescribed medicine on your own, but do tell your doctor about any bleeding. For more on what different shades mean, see our [poop color chart](https://japanjoshi.github.io/app-legal/poop_logger/guides/poop-color-chart.html).
 
-## Why three weeks is the number to remember
+## Why three weeks, and when not to wait
 
-Short changes are usually down to food, stress, travel or a bug. A change that lasts three weeks or more is less likely to be a passing blip, which is why the NHS uses it as the point to see a doctor for changes like softer, looser or thinner poop, or blood that keeps showing up.
+Short changes are usually down to food, stress, travel or a bug. A change in your bowel habits that lasts more than three weeks is less likely to be a passing blip, which is why the NHS uses three weeks as a guide for changes like softer, looser or thinner poop.
+
+Three weeks is for changes in your habits only. Don&#x27;t wait 3 weeks for blood, weight loss, a lump or pain that won&#x27;t go away, and get seen the same day for the signs listed above.
 
 The tricky part is knowing when the change started. Memory blurs fast. "A few weeks" can mean ten days or two months. Noting the date when you first notice something unusual gives you, and your doctor, a firm answer. If you are not sure what your usual pattern is, our guide on [how often you should poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/how-often-should-you-poop.html) explains the normal range.
 
@@ -495,15 +606,15 @@ This guide is general information, not a diagnosis. If something about your body
 
 ## FAQ
 
-**When should I worry about blood in my stool?** Always mention blood in your stool to a doctor, especially if it keeps coming back or has lasted three weeks. Get urgent help for black or dark red poop, bloody diarrhea, or heavy bleeding.
+**When should I worry about blood in my stool?** Always mention blood in your stool to a doctor, and don't wait three weeks to do it. Get seen the same day for black, tarry or dark red poop, or bloody diarrhea. Call 911 (US), 999 (UK), 112 (EU) or your local emergency number for heavy bleeding or bleeding that won't stop.
 
 **Is bright red blood in stool serious?** Bright red blood often comes from hemorrhoids or a small tear near the bottom, which are common and treatable. It can sometimes be a sign of something more serious, so it is still worth getting checked.
 
-**Should I go to the ER for blood in my stool?** Go to the emergency room or call 911 if bleeding does not stop, there is a lot of blood or large clots, or you feel faint or dizzy. Otherwise, contact your doctor for an appointment.
+**Should I go to the ER for blood in my stool?** Go to the emergency room, or call 911 (US), 999 (UK), 112 (EU) or your local emergency number, if bleeding does not stop, there is a lot of blood or large clots, or you feel faint or confused. For black, tarry or dark red poop, or bloody diarrhea, get seen the same day. Otherwise, contact your doctor for an appointment.
 
-**What does black, tarry stool mean?** Black, sticky, tar-like stool can mean bleeding in the upper gut, unless you take iron, bismuth medicines or ate black licorice. Contact a doctor promptly.
+**What does black, tarry stool mean?** Black, sticky, tar-like stool can mean bleeding in the upper gut. Iron tablets, bismuth (Pepto-Bismol) and black licorice can darken poop, but iron and bismuth don't usually make it sticky or tarry. If no food or medicine explains it, or you take iron and your poop is tarry, get seen the same day.
 
-**How long should a change in bowel habits last before I see a doctor?** A change that lasts three weeks or more, such as looser, softer or thinner poop, or going much more or less often, is worth a visit. See a doctor sooner for blood, black poop or severe pain.
+**How long should a change in bowel habits last before I see a doctor?** A change that lasts more than three weeks, such as looser, softer or thinner poop, or going much more or less often, is worth a visit. Don't wait three weeks for blood, weight loss, a lump or pain that won't go away, and get seen the same day for black or tarry poop.
 
 ## Sources
 
@@ -512,6 +623,9 @@ This guide is general information, not a diagnosis. If something about your body
 - [MedlinePlus: Black or tarry stools](https://medlineplus.gov/ency/article/003130.htm)
 - [NIDDK: Symptoms and causes of diarrhea](https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes)
 - [NIDDK: Diagnosis of irritable bowel syndrome](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/diagnosis)
+- [NHS: Jaundice](https://www.nhs.uk/conditions/jaundice/)
+- [NIDDK: Symptoms and causes of constipation](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes)
+- [NICE NG12: Suspected cancer: recognition and referral](https://www.nice.org.uk/guidance/ng12)
 
 _This guide is general information, not medical advice. See a doctor about anything that worries you._
 
@@ -549,7 +663,7 @@ It is also more common during pregnancy, after giving birth, and in older adults
 
 ## 1. Add fiber, slowly
 
-Fiber adds bulk and helps poop hold water, so it is softer and easier to pass. In the US, adults are advised to get about 22 to 34 grams a day depending on age and sex, and in the UK the target is 30 grams. Most adults fall well short: the NHS says the average adult eats about 20 grams.
+Fiber adds bulk and helps poop hold water, so it is softer and easier to pass. Most adults eat less fiber than health guidelines suggest, and the NHS and NIDDK both advise adding more, a little at a time.
 
 Good sources include:
 
@@ -567,9 +681,13 @@ Good sources include:
 
 Add fiber a little at a time over a week or two. Adding a lot at once can cause gas and bloating.
 
+The research on fiber is more mixed than the usual advice suggests. A 2025 guideline from the British Dietetic Association found too little evidence to recommend a general high-fiber diet for long-term constipation. It did find support, for specific outcomes, for a few foods and supplements: kiwi fruit, prunes, psyllium, rye bread and high-mineral water.
+
 ## 2. Drink more fluids
 
 Fiber needs water to work. Drinking plenty helps keep poop soft, and it matters most as you add fiber. Water, clear soups and other drinks all count. Alcohol tends to dry you out, so cut back on it while you are constipated.
+
+If you have a health condition, are pregnant, or have IBS, check with your doctor or a dietitian before making big changes to what you eat.
 
 ## 3. Move every day
 
@@ -599,37 +717,69 @@ If diet and lifestyle changes have not helped, a pharmacist can recommend a laxa
 
 Changes to diet and routine can take a few days, or a few weeks, to make a difference, so give them time.
 
-## Find out what works for you
+## Find your own patterns
 
-Everyone's gut responds a little differently. Keeping track of what you eat and drink alongside your bathroom visits shows what actually helps you, instead of guessing.
+Everyone's gut responds a little differently. Keeping track of what you eat and drink alongside your bathroom visits shows what tends to line up with your better days, instead of guessing.
 
-Bloop's daily check-in lets you note water, meals, food tags, activity, sleep and stress in a few taps. Once you have enough days, Insights compares the days after each habit with the days without it, so you can see whether that extra glass of water or morning walk is making a difference.
+Bloop's daily check-in lets you note water, meals, food tags, activity, sleep and stress in a few taps. Once you have enough days, Insights compares the days after each habit with the days without it, so you can see what tends to line up with your better days. It shows patterns, not proof that one habit caused a change.
 
 ## When to see a doctor
 
-See a doctor if:
+Long-lasting constipation can sometimes lead to fecal impaction, where hard poop builds up in the rectum. A sign of this can be watery poop leaking around the blockage. That needs treatment from a health professional.
 
-- Constipation is not improving with self-care or a pharmacy treatment, or it keeps coming back.
+**See a doctor soon (make an appointment) if:**
 
-- You have blood in your poop or bleeding from your bottom.
+- a change in your bowel habits (looser, harder, more often or less often) lasts more than 3 weeks
 
-- You are losing weight without trying, or feel tired all the time.
+- you see blood in your poop or on the toilet paper
 
-- You have constant or severe tummy pain, or you are regularly bloated.
+- you've lost weight without trying, or feel unusually tired or short of breath (possible signs of anemia)
 
-- Your bowel habits have suddenly changed, or the change has lasted three weeks or more.
+- belly pain or bloating keeps coming back, or you can feel a lump in your belly
 
-- You take a medicine that causes constipation, such as opioids.
+- bowel cancer runs in your family, or you're over 50 and your bowel habits have changed
 
-Long-lasting constipation can sometimes lead to fecal impaction, where hard poop builds up in the rectum. A sign of this can be watery poop leaking around the blockage. That needs treatment from a health professional. Get urgent help if you cannot pass poop or gas and you are being sick. See our full list of [poop warning signs](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html).
+- your symptoms wake you up at night
+
+- constipation isn't improving with self-care or a pharmacy treatment, or it keeps coming back
+
+- you take a medicine that causes constipation, such as opioids
+
+- watery poop is leaking around hard poop you can't pass, a possible sign of fecal impaction
+
+Don't wait 3 weeks for blood, weight loss, a lump or pain that won't go away.
+
+**Get seen the same day (an urgent appointment, urgent care, or an advice line such as NHS 111) if:**
+
+- your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don't usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
+
+- your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark
+
+- you have bloody diarrhea
+
+- constipation comes with a fever, vomiting or lower back pain, or you can't pass gas
+
+**Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if:**
+
+- you're passing a lot of blood or clots, or the bleeding won't stop
+
+- you have sudden, severe belly pain
+
+- you're vomiting blood, or something that looks like coffee grounds
+
+- you feel faint, confused or very drowsy
+
+For adults. For babies and children, or if you're pregnant, ask your doctor or midwife.
+
+See our full list of [poop warning signs](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html).
 
 ## FAQ
 
 **How can I relieve constipation fast?** Drink more fluids, get moving, and give yourself unhurried time on the toilet after a meal with your feet on a low stool. If that does not work, a pharmacist can suggest a laxative, which usually works within about three days.
 
-**What foods help with constipation?** High-fiber foods such as fruit (apples, pears, prunes, raspberries), vegetables, oats, whole grains, beans, lentils and linseeds. Add them gradually and drink more as you do.
+**What foods help with constipation?** High-fiber foods such as fruit (apples, pears, prunes, raspberries), vegetables, oats, whole grains, beans, lentils and linseeds. Some foods, such as kiwi fruit and prunes, have been tested in trials. Add them gradually and drink more as you do, and check with your doctor or a dietitian first if you have IBS or a health condition.
 
-**How long is too long to be constipated?** See a doctor if constipation does not improve with self-care or pharmacy treatment, keeps coming back, or comes with blood, weight loss or ongoing pain.
+**How long is too long to be constipated?** See a doctor if constipation does not improve with self-care or pharmacy treatment, keeps coming back, or comes with blood, weight loss or ongoing pain. Get seen the same day if it comes with a fever, vomiting or lower back pain, or you cannot pass gas.
 
 **Does drinking water help constipation?** Yes. Fluids help keep poop soft and help fiber work. It matters most when you are adding more fiber to your diet.
 
@@ -643,6 +793,7 @@ Long-lasting constipation can sometimes lead to fecal impaction, where hard poop
 - [NIDDK: Symptoms and causes of constipation](https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes)
 - [NHS: How to get more fibre into your diet](https://www.nhs.uk/live-well/eat-well/digestive-health/how-to-get-more-fibre-into-your-diet/)
 - [Cleveland Clinic: Gastrocolic reflex](https://my.clevelandclinic.org/health/body/gastrocolic-reflex)
+- [Dimidi E, van der Schoot A, Barrett K, et al. British Dietetic Association guidelines for the dietary management of chronic constipation in adults. J Hum Nutr Diet. 2025;38(5):e70133. doi:10.1111/jhn.70133](https://doi.org/10.1111/jhn.70133)
 
 _This guide is general information, not medical advice. See a doctor about anything that worries you._
 
@@ -652,7 +803,7 @@ _This guide is general information, not medical advice. See a doctor about anyth
 
 Source page: https://japanjoshi.github.io/app-legal/poop_logger/guides/diarrhea-what-to-do.html
 
-**Short answer:** Most diarrhea in adults gets better on its own within 5 to 7 days. The main thing to do is keep drinking: small, frequent sips of water or an oral rehydration solution. Eat when you feel able, and see a doctor if it lasts more than a week or comes with blood, black poop, high fever, severe pain or signs of dehydration.
+**Short answer:** Most diarrhea in adults gets better on its own within 5 to 7 days. The main thing to do is keep drinking: small, frequent sips of water or an oral rehydration solution. Eat when you feel able, and see a doctor if it lasts more than a week. Get seen the same day if it comes with blood, black or tarry poop, a high fever, severe pain or signs of dehydration.
 
 ## What counts as diarrhea
 
@@ -701,6 +852,8 @@ NIDDK suggests avoiding a few things while you have acute diarrhea, because they
 
 - Sugar-free gum and candy, which contain sugar alcohols.
 
+If diarrhea keeps coming back, talk to a doctor before cutting foods out.
+
 ## Common causes
 
 Most short bouts of diarrhea come from:
@@ -731,33 +884,59 @@ With Bloop you can log each visit with one tap, mark the Bristol type, and flag 
 
 ## When to see a doctor
 
-Talk to a doctor if:
+See a doctor soon (make an appointment) if:
 
 - Diarrhea lasts more than 7 days, or keeps coming back.
 
-- You see blood in your poop, or your poop is black.
+- You see blood in your poop or on the toilet paper.
 
-- You are losing weight without trying.
+- You&#x27;ve lost weight without trying, or feel unusually tired or short of breath (possible signs of anemia).
+
+- Belly pain or bloating keeps coming back, or you can feel a lump in your belly.
+
+- Bowel cancer runs in your family, or you&#x27;re over 50 and your bowel habits have changed.
+
+- Diarrhea or other symptoms wake you up at night.
 
 - You are older or have a weakened immune system and are worried.
 
+Also tell your doctor if you&#x27;ve recently taken antibiotics or stayed in a hospital, if you&#x27;ve recently traveled abroad, or if inflammatory bowel disease (IBD) or celiac disease runs in your family.
+
 US guidance from NIDDK is more cautious and suggests talking with a doctor if diarrhea lasts more than 2 days. If you are unsure, call your doctor's office and ask.
 
-Get help the same day if you have:
+Get seen the same day (an urgent appointment, urgent care, or an advice line such as NHS 111) if:
 
-- Signs of dehydration: extreme thirst or a dry mouth, peeing much less than usual, dark pee, or feeling tired, dizzy or lightheaded.
+- You have signs of dehydration: extreme thirst or a dry mouth, peeing much less than usual, dark pee, or feeling tired, dizzy or lightheaded.
 
-- Six or more loose stools in a day.
+- You have six or more loose stools in a day.
 
-- A high fever.
+- You have a high fever.
 
-- Severe pain in your tummy or bottom.
+- You have severe pain in your tummy or bottom.
 
-- Bloody diarrhea, or black, tarry poop.
+- You have bloody diarrhea.
+
+- Your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don&#x27;t usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
+
+- Your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark.
 
 - You cannot keep any fluids down.
 
-Call 911 or go to the emergency room if you are vomiting blood, have a sudden severe tummy ache, are confused, or have pale, blue or gray lips or skin. Get advice sooner for babies, young children, older adults and anyone with a weakened immune system. See our full list of [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html).
+Call 911 (US), 999 (UK), 112 (EU) or your local emergency number, or go to the emergency room, if:
+
+- You&#x27;re passing a lot of blood or clots, or the bleeding won&#x27;t stop.
+
+- You have sudden, severe belly pain.
+
+- You&#x27;re vomiting blood, or something that looks like coffee grounds.
+
+- You feel faint, confused or very drowsy.
+
+- You have blue, gray, pale or blotchy skin, lips or tongue. On brown or black skin, this may be easier to see on the palms of the hands or the soles of the feet.
+
+Get advice sooner for babies, young children, older adults and anyone with a weakened immune system. See our full list of [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html).
+
+For adults. For babies and children, or if you&#x27;re pregnant, ask your doctor or midwife.
 
 ## FAQ
 
@@ -767,7 +946,7 @@ Call 911 or go to the emergency room if you are vomiting blood, have a sudden se
 
 **What should I eat when I have diarrhea?** Eat when you feel able, starting with plain, simple meals. Avoid fatty, fried and very sweet foods, dairy with lactose, and sugar-free candy until you feel better.
 
-**When is diarrhea an emergency?** Get urgent help for signs of dehydration, bloody or black poop, a high fever, severe pain, or if you cannot keep fluids down. Call 911 if you are vomiting blood or feel confused.
+**When is diarrhea an emergency?** Get seen the same day for signs of dehydration, bloody diarrhea, black or tarry poop, a high fever, severe pain, or if you cannot keep fluids down. Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if you are vomiting blood, have sudden severe belly pain, or feel faint or confused.
 
 **Should I stop diarrhea or let it run its course?** Most diarrhea clears on its own, and staying hydrated is the priority. A pharmacist can tell you whether an anti-diarrhea medicine is suitable for you.
 
@@ -778,6 +957,8 @@ Call 911 or go to the emergency room if you are vomiting blood, have a sudden se
 - [NIDDK: Symptoms and causes of diarrhea](https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes)
 - [NIDDK: Eating, diet and nutrition for diarrhea](https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/eating-diet-nutrition)
 - [Cleveland Clinic: Bristol Stool Chart](https://my.clevelandclinic.org/health/diagnostics/bristol-stool-chart)
+- [NHS: Symptoms of bowel cancer](https://www.nhs.uk/conditions/bowel-cancer/symptoms/)
+- [NICE NG12: Suspected cancer: recognition and referral](https://www.nice.org.uk/guidance/ng12)
 
 _This guide is general information, not medical advice. See a doctor about anything that worries you._
 
@@ -819,13 +1000,13 @@ For people with sensitive guts, these are the usual suspects:
 
 - **Spicy food.**
 
-- **Caffeine.** The NHS suggests no more than three cups of tea, coffee or other caffeinated drinks a day for people with IBS.
+- **Caffeine.** The NHS suggests cutting down on tea, coffee and other caffeinated drinks if you have IBS.
 
 - **Alcohol and fizzy drinks.**
 
 - **Dairy,** for people who do not digest lactose well.
 
-- **Some fruit.** The NHS suggests keeping to three portions of fresh fruit a day.
+- **Some fruit.** The NHS suggests not eating too much fresh fruit in one day. A dietitian can help you find your amount.
 
 - **Hard-to-digest foods** such as beans, cabbage and onions, which can cause gas and bloating.
 
@@ -835,23 +1016,23 @@ Eating habits matter too. Skipping or delaying meals, and eating very fast, can 
 
 ## Lactose: not always all or nothing
 
-Lactose is the natural sugar in milk. If you do not digest it well, symptoms such as bloating, gas, tummy pain and diarrhea can start anywhere from a few minutes to a few hours after eating it.
+Lactose is the natural sugar in milk. If you do not digest it well, symptoms such as bloating, gas, tummy pain and diarrhea usually start within a few hours of eating it, according to NIDDK.
 
-Lactose is not spread evenly across dairy foods. According to NIDDK, yogurt and hard cheeses like cheddar or Swiss are lower in lactose than other milk products, and many people who react to milk find them easier. Research also suggests many people can manage about 12 grams of lactose, the amount in roughly a cup of milk, with mild symptoms or none. A diary helps you find your own limit instead of giving up dairy completely.
+Lactose is not spread evenly across dairy foods. According to NIDDK, yogurt and hard cheeses like cheddar or Swiss are lower in lactose than other milk products, and many people who react to milk find them easier. Many people who react to milk can still have some dairy. A diary, and a doctor or dietitian, can help you find your own amount, instead of giving up dairy completely.
 
 ## FODMAPs and the low-FODMAP diet
 
 FODMAPs (fermentable oligosaccharides, disaccharides, monosaccharides and polyols) are types of carbohydrate that the gut does not absorb well. They are found in foods such as onion, garlic, wheat, beans, some fruit and some dairy. In people with IBS they can cause gas, bloating and changes in poop.
 
-The low-FODMAP diet is not meant to be followed forever. Monash University in Australia, a leading center for FODMAP research, describes it in stages:
+The low-FODMAP diet is a short-term approach, not meant for life. Researchers who study FODMAPs, and dietitians who use the approach, describe it in stages. A 2022 review from the American Gastroenterological Association sets out three:
 
-- **Restriction.** High-FODMAP foods are swapped out for a short period, usually 2 to 6 weeks.
+- **Restriction.** High-FODMAP foods are swapped out for a short time, usually a few weeks.
 
-- **Reintroduction.** Foods are gradually added back to see which ones you react to.
+- **Reintroduction.** Foods are added back one group at a time to see which ones you react to.
 
-The goal is to end up eating as wide a range of foods as you can, limiting only the ones that clearly bother you.
+- **Personalization.** You settle into a long-term way of eating that brings back as many foods as you can, limiting only the ones that clearly bother you.
 
-Monash advises doing it with a qualified dietitian, and NIDDK lists it as a diet doctors may recommend for IBS. A food diary is the backbone of the reintroduction stage, because it is how you tell which foods cause symptoms.
+UK and US gut guidelines, from NICE, the British Society of Gastroenterology and the American College of Gastroenterology, advise doing it with a dietitian trained in it. UK guidelines treat it as a next step when first-line diet advice has not helped. NIDDK says a doctor may suggest it. A food diary is the backbone of the reintroduction stage, because it is how you see which foods tend to line up with symptoms.
 
 ## How to read your diary
 
@@ -869,27 +1050,55 @@ Bloop can do this comparison for you. In the daily check-in, you tag foods such 
 
 ## Before you cut out a food group
 
-Talk to a doctor or dietitian before cutting out a whole food group, such as dairy or wheat. Cutting too much can make it harder to get enough nutrients, and some conditions, such as celiac disease, need testing while you are still eating the food in question.
+Talk to a doctor or dietitian before cutting out a whole food group, such as dairy or wheat. Cutting too much can make it harder to get enough nutrients, and some conditions need testing first. Celiac disease can only be tested for reliably while you still have gluten in your diet, so ask about testing before you cut it out.
 
 Two weeks of diary entries gives your doctor or dietitian something solid to look at. Bloop's doctor report PDF adds your bowel movement frequency, types and flags on one page. See [preparing for a gastroenterologist appointment](https://japanjoshi.github.io/app-legal/poop_logger/guides/gastroenterologist-appointment.html) for what else to bring.
 
 ## When to see a doctor
 
-See a doctor if you think you have IBS and your symptoms have lasted more than four weeks, or if diet changes and pharmacy medicines are not helping. A doctor can check for IBS and rule out other conditions.
+A doctor can check for IBS and rule out other conditions. See a doctor soon (make an appointment) if:
 
-Get medical advice promptly if you have:
+- You think you have IBS and your symptoms have lasted more than four weeks, or diet changes and pharmacy medicines are not helping.
 
-- Bleeding from your bottom or bloody diarrhea.
+- A change in your bowel habits (looser, harder, more often or less often) lasts more than 3 weeks.
 
-- Black, tarry poop.
+- Belly pain or bloating keeps coming back.
+
+- Bowel cancer runs in your family, or you&#x27;re over 50 and your bowel habits have changed.
+
+- Your symptoms wake you up at night.
+
+Don&#x27;t wait 3 weeks for blood, weight loss, a lump or pain that won&#x27;t go away.
+
+Get seen the same day (ask for an urgent GP appointment or call NHS 111 in the UK, or use urgent care or your doctor&#x27;s same-day line) if you have:
+
+- Bleeding from your bottom, blood in your poop, or bloody diarrhea.
 
 - Weight loss you cannot explain.
 
 - A hard lump or swelling in your tummy.
 
-- Shortness of breath, a racing heart, or unusually pale skin, which can be signs of anemia.
+- Shortness of breath, a racing heart (palpitations), or unusually pale skin, which can be signs of anemia.
+
+- Your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don&#x27;t usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
+
+- Your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark.
+
+- Constipation comes with a fever, vomiting or lower back pain, or you can&#x27;t pass gas.
+
+Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if:
+
+- You&#x27;re passing a lot of blood or clots, or the bleeding won&#x27;t stop.
+
+- You have sudden, severe belly pain.
+
+- You&#x27;re vomiting blood, or something that looks like coffee grounds.
+
+- You feel faint, confused or very drowsy.
 
 These signs can point to something other than IBS. Our guide to [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) lists all the warning signs.
+
+For adults. For babies and children, or if you&#x27;re pregnant, ask your doctor or midwife.
 
 ## FAQ
 
@@ -899,17 +1108,26 @@ These signs can point to something other than IBS. Our guide to [when to see a d
 
 **How long should I keep an IBS food diary?** Two weeks is usually enough to start seeing patterns, and it gives a doctor or dietitian a clear picture. Keep going longer if you are testing foods one at a time.
 
-**How long after eating do IBS symptoms start?** It varies. Some reactions, such as to lactose, can start within minutes to a few hours, while others show up later or the next day. That is why it helps to compare each food with the following day.
+**How long after eating do IBS symptoms start?** It varies. Some reactions, such as to lactose, usually start within a few hours, while others show up later or the next day. That is why it helps to compare each food with the following day.
 
-**Should I try the low-FODMAP diet on my own?** Monash University, which developed it, advises doing it with a qualified dietitian. It is meant to be a short restriction of 2 to 6 weeks followed by adding foods back, not a diet for life.
+**Should I try the low-FODMAP diet on my own?** Guidelines advise doing it with a dietitian who knows the approach. It is a short cut-back for a few weeks, then foods come back one at a time. It is not meant for life.
 
 ## Sources
 
 - [NHS: IBS diet, lifestyle and medicines](https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/diet-lifestyle-and-medicines/)
 - [NHS: Symptoms of irritable bowel syndrome (IBS)](https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/)
-- [Monash University: About FODMAPs and IBS](https://www.monashfodmap.com/about-fodmap-and-ibs/)
+- [NIDDK: Eating, diet and nutrition for irritable bowel syndrome](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/eating-diet-nutrition)
+- [NIDDK: Treatment for irritable bowel syndrome](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/treatment)
 - [NIDDK: Eating, diet and nutrition for lactose intolerance](https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/eating-diet-nutrition)
-- [NIDDK: Symptoms and causes of irritable bowel syndrome](https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/symptoms-causes)
+- [NIDDK: Symptoms and causes of lactose intolerance](https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/symptoms-causes)
+- [NICE CG61: Irritable bowel syndrome in adults: diagnosis and management (recommendation 1.2.1.8)](https://www.nice.org.uk/guidance/cg61)
+- [Vasant DH et al. British Society of Gastroenterology guidelines on the management of irritable bowel syndrome. Gut, 2021](https://doi.org/10.1136/gutjnl-2021-324598)
+- [Lacy BE et al. ACG Clinical Guideline: Management of Irritable Bowel Syndrome. American Journal of Gastroenterology, 2021](https://doi.org/10.14309/ajg.0000000000001036)
+- [Chey WD et al. AGA Clinical Practice Update on the Role of Diet in Irritable Bowel Syndrome: Expert Review. Gastroenterology, 2022](https://doi.org/10.1053/j.gastro.2021.12.248)
+- [Varney J et al. FODMAPs: food composition, defining cutoff values and international application. Journal of Gastroenterology and Hepatology, 2017](https://doi.org/10.1111/jgh.13698)
+- [NICE NG20: Coeliac disease: recognition, assessment and management](https://www.nice.org.uk/guidance/ng20)
+- [NHS: Symptoms of bowel cancer](https://www.nhs.uk/conditions/bowel-cancer/symptoms/)
+- [NICE NG12: Suspected cancer: recognition and referral](https://www.nice.org.uk/guidance/ng12)
 
 _This guide is general information, not medical advice. See a doctor about anything that worries you._
 
@@ -943,7 +1161,7 @@ When you feel calm and safe, the opposite "rest and digest" system takes over an
 
 ## Stress and IBS
 
-Irritable bowel syndrome is now described by doctors as a disorder of gut-brain interaction. NIDDK explains that IBS involves problems with how the brain and gut work together. That does not mean IBS is "all in your head." The symptoms are real and physical. It means the communication between gut and brain is part of the picture.
+Irritable bowel syndrome is now described by doctors as a disorder of gut-brain interaction, including in the 2021 UK guidelines from the British Society of Gastroenterology. NIDDK explains that IBS involves problems with how the brain and gut work together. That does not mean IBS is "all in your head." The symptoms are real and physical. It means the communication between gut and brain is part of the picture.
 
 The NHS lists stress and anxiety among the triggers for IBS flare-ups. NIDDK also notes that anxiety and depression are more common in people with IBS, and Cleveland Clinic describes a significant overlap between gut-brain disorders and anxiety. The link can run in a loop: gut symptoms cause worry, and worry makes gut symptoms worse.
 
@@ -973,31 +1191,61 @@ For IBS, some psychological treatments target the gut-brain link directly. NIDDK
 
 - **Relaxation training,** which teaches you to relax your muscles and reduce stress.
 
+Newer gut guidelines support them too. The British Society of Gastroenterology (2021) and the American College of Gastroenterology (2021) both include gut-directed psychological therapies, such as CBT and gut-directed hypnotherapy, as options for IBS.
+
 These are not a sign that your symptoms are imaginary. They work on the nerve signals between gut and brain. If stress clearly sets off your symptoms, ask your doctor whether one of them could help you.
 
 ## See the link in your own record
 
 It is easy to suspect stress is behind a flare, but hard to know for sure. Tracking it alongside your bathroom visits turns a hunch into something you can see.
 
-In Bloop's daily check-in, stress is one tap on a scale from 1 to 5, next to sleep, water, activity and food tags. Once there are enough days, Insights shows whether tense days change what follows, such as more visits or looser types on the [Bristol stool chart](https://japanjoshi.github.io/app-legal/poop_logger/guides/bristol-stool-chart.html).
+In Bloop's daily check-in, stress is one tap on a scale from 1 to 5, next to sleep, water, activity and food tags. Once there are enough days, Insights shows whether tense days tend to line up with changes in what follows, such as more visits or looser types on the [Bristol stool chart](https://japanjoshi.github.io/app-legal/poop_logger/guides/bristol-stool-chart.html).
 
 ## When to see a doctor
 
-Stress can explain a lot of gut symptoms, but it should not be assumed to be the cause of everything. See a doctor if:
+Stress can explain a lot of gut symptoms, but it should not be assumed to be the cause of everything. See a doctor soon (make an appointment) if:
 
 - Gut symptoms such as cramps, bloating, diarrhea or constipation have lasted more than four weeks.
 
-- A change in your bowel habits has lasted three weeks or more.
+- A change in your bowel habits (looser, harder, more often or less often) lasts more than 3 weeks.
 
-- You notice blood in your poop, or black, tarry poop.
+- You see blood in your poop or on the toilet paper.
 
-- You are losing weight without trying.
+- You&#x27;ve lost weight without trying, or feel unusually tired or short of breath (possible signs of anemia).
 
-- You have pain or a lump in your tummy that does not go away.
+- Belly pain or bloating keeps coming back, or you can feel a lump in your belly.
+
+- Bowel cancer runs in your family, or you&#x27;re over 50 and your bowel habits have changed.
+
+- Your symptoms wake you up at night.
 
 - Stress, anxiety or low mood is affecting your daily life. Your doctor can help with that too.
 
+Don&#x27;t wait 3 weeks for blood, weight loss, a lump or pain that won&#x27;t go away.
+
+Get seen the same day (an urgent appointment, urgent care, or an advice line such as NHS 111) if:
+
+- Your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don&#x27;t usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
+
+- Your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark.
+
+- You have bloody diarrhea.
+
+- Constipation comes with a fever, vomiting or lower back pain, or you can&#x27;t pass gas.
+
+Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if:
+
+- You&#x27;re passing a lot of blood or clots, or the bleeding won&#x27;t stop.
+
+- You have sudden, severe belly pain.
+
+- You&#x27;re vomiting blood, or something that looks like coffee grounds.
+
+- You feel faint, confused or very drowsy.
+
 See our full list of [poop warning signs](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html).
+
+For adults. For babies and children, or if you&#x27;re pregnant, ask your doctor or midwife.
 
 ## FAQ
 
@@ -1019,6 +1267,11 @@ See our full list of [poop warning signs](https://japanjoshi.github.io/app-legal
 - [NHS: Symptoms of irritable bowel syndrome (IBS)](https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/)
 - [NHS: IBS diet, lifestyle and medicines](https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/diet-lifestyle-and-medicines/)
 - [NIDDK: Your digestive system and how it works](https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works)
+- [NHS: Constipation](https://www.nhs.uk/conditions/constipation/)
+- [Vasant DH et al. British Society of Gastroenterology guidelines on the management of irritable bowel syndrome. Gut, 2021](https://doi.org/10.1136/gutjnl-2021-324598)
+- [Lacy BE et al. ACG Clinical Guideline: Management of Irritable Bowel Syndrome. American Journal of Gastroenterology, 2021](https://doi.org/10.14309/ajg.0000000000001036)
+- [NHS: Symptoms of bowel cancer](https://www.nhs.uk/conditions/bowel-cancer/symptoms/)
+- [NICE NG12: Suspected cancer: recognition and referral](https://www.nice.org.uk/guidance/ng12)
 
 _This guide is general information, not medical advice. See a doctor about anything that worries you._
 
@@ -1136,7 +1389,7 @@ If your symptoms change while you are waiting for your appointment, do not sit o
 
 - Vomiting with no poop or gas passing.
 
-Call 911 if bleeding does not stop or you feel faint. See [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) for the full list.
+Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if bleeding does not stop or you feel faint. See [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) for the full list.
 
 ## FAQ
 
@@ -1202,7 +1455,7 @@ You do not need to skip the celebrations. Small swaps add up:
 
 - **Go easy on very fatty foods** where you can. Cleveland Clinic suggests limiting things like chips, pizza, cheese and candy when you are prone to travel constipation.
 
-If you are adding a lot more fiber than usual, add it gradually and drink more with it, or gas and bloating can follow.
+If you are adding a lot more fiber than usual, add it gradually and drink more with it, or gas and bloating can follow. If you have IBS or a health condition, check with your doctor or a dietitian before adding a lot more fiber.
 
 ## On the move
 
@@ -1234,21 +1487,49 @@ Your log stays on your phone, with no account needed, so it works the same where
 
 ## When to see a doctor
 
-Holiday changes usually pass once your routine returns. Talk to a doctor, holidays or not, if you have:
+Holiday changes usually pass once your routine returns. Holidays or not, these are the signs worth acting on.
 
-- Blood in your poop, or black, tar-like poop.
+**See a doctor soon (make an appointment) if:**
 
-- Bad tummy pain, or pain that does not go away.
+- a change in your bowel habits (looser, harder, more often or less often) lasts more than 3 weeks
 
-- Constipation that does not improve after a couple of weeks, or keeps coming back.
+- you see blood in your poop or on the toilet paper
 
-- Constipation with nausea or vomiting.
+- you've lost weight without trying, or feel unusually tired or short of breath (possible signs of anemia)
 
-- A change in your bowel habits that lasts three weeks or more.
+- belly pain or bloating keeps coming back, or you can feel a lump in your belly
 
-- Weight loss you cannot explain.
+- bowel cancer runs in your family, or you're over 50 and your bowel habits have changed
 
-Get urgent help if you cannot pass poop or gas and are being sick, or if there is heavy bleeding. See [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) for all the warning signs.
+- your symptoms wake you up at night
+
+- constipation doesn't improve after a couple of weeks, or keeps coming back
+
+Don't wait 3 weeks for blood, weight loss, a lump or pain that won't go away.
+
+**Get seen the same day (an urgent appointment, urgent care, or an advice line such as NHS 111) if:**
+
+- your poop is black and sticky or tar-like, or dark red, and no food or medicine explains it. Iron tablets and bismuth (Pepto-Bismol) can darken poop, but they don't usually make it sticky or tarry. If you take iron and your poop is tarry, or you feel dizzy or faint, get same-day advice.
+
+- your poop is pale or clay-colored and your skin or the whites of your eyes look yellow, or your pee is dark
+
+- you have bloody diarrhea
+
+- constipation comes with a fever, vomiting or lower back pain, or you can't pass gas
+
+**Call 911 (US), 999 (UK), 112 (EU) or your local emergency number if:**
+
+- you're passing a lot of blood or clots, or the bleeding won't stop
+
+- you have sudden, severe belly pain
+
+- you're vomiting blood, or something that looks like coffee grounds
+
+- you feel faint, confused or very drowsy
+
+For adults. For babies and children, or if you're pregnant, ask your doctor or midwife.
+
+See [when to see a doctor about poop](https://japanjoshi.github.io/app-legal/poop_logger/guides/when-to-see-a-doctor-about-poop.html) for all the warning signs.
 
 ## FAQ
 
@@ -1256,7 +1537,7 @@ Get urgent help if you cannot pass poop or gas and are being sick, or if there i
 
 **How do you relieve constipation while traveling?** Drink more water, eat fruit, vegetables and whole grains where you can, walk around during long journeys, keep to your usual morning routine, and go when you feel the urge.
 
-**How long does travel constipation last?** It often settles within a couple of days, or once you are home and back in your routine. See a doctor if it lasts more than a couple of weeks or comes with blood, vomiting or severe pain.
+**How long does travel constipation last?** It often settles within a couple of days, or once you are home and back in your routine. See a doctor if it lasts more than a couple of weeks or comes with blood. Get seen the same day if it comes with a fever, vomiting or lower back pain, or you cannot pass gas, and get emergency help for sudden, severe belly pain.
 
 **Can holiday food cause constipation?** Yes. Rich, fatty food, less fiber, less water, more alcohol and more sitting can all slow your gut down. For some people, rich food and alcohol cause looser poop instead.
 
