@@ -26,7 +26,8 @@ GUIDES = [
             },
             {
                 "h2": 'The 7 types at a glance',
-                "html": """{{bristol_chart}}""",
+                "html": """{{bristol_chart}}
+{{bristol_printable}}""",
             },
             {
                 "h2": 'Each type, and what it suggests',

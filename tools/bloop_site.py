@@ -27,8 +27,8 @@ CHECK = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 
 
 def badge(where: str) -> str:
-    return (f'<a class="appstore" href="{APP}" data-where="{where}" aria-label="Download Bloop on the App Store">{APPLE}'
-            '<span><small>Download on the</small><b>App Store</b></span></a>')
+    return (f'<a class="appstore" href="{APP}" data-where="{where}">{APPLE}'
+            '<span><small>Download on the</small> <b>App Store</b></span></a>')
 
 
 # ---------------------------------------------------------------------------------------------------------- Bristol
@@ -92,6 +92,16 @@ COLORS = [
 ]
 
 
+def bristol_printable(up: str = "../") -> str:
+    """The printable chart: an image search engines can show, and the PDFs (built by bloop_printables.py)."""
+    p = f"{up}printables/bristol-stool-chart"
+    return (f'<figure class="printable"><a href="{p}-letter.pdf"><img src="{p}.webp" width="1224" height="1584" loading="lazy" '
+            'alt="Printable Bristol stool chart: the 7 types of poop from type 1, separate hard lumps, to type 7, watery, '
+            'with when to see a doctor."></a><figcaption><b>Printable Bristol stool chart</b>One page to keep by the loo or '
+            f'take to an appointment. <a href="{p}-letter.pdf">US Letter PDF</a> · <a href="{p}-a4.pdf">A4 PDF</a>. '
+            'Free, no email needed.</figcaption></figure>')
+
+
 def color_chart() -> str:
     out = []
     for name, hexv, cls, word, text in COLORS:
@@ -134,9 +144,7 @@ def head(title, desc, path, image="img/og.png", ld=(), kind="website", noindex=F
 <meta name="twitter:image" content="{img}">
 <link rel="icon" href="{up}img/favicon.png">
 <link rel="apple-touch-icon" href="{up}img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="{up}assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}assets/site.css">
 <script src="{up}assets/analytics.js"></script>
 {lds}
@@ -151,9 +159,10 @@ def header(up: str, active: str = "") -> str:
         cur = ' aria-current="page"' if key == active else ""
         return f'<a href="{up}{href}"{cur}>{label}</a>'
     return f"""<header class="bar"><div class="wrap">
-<a class="brand" href="{up}./"><img src="{up}img/icon.png" alt="" width="36" height="36">Bloop</a>
-<nav aria-label="Main">{a("./#features", "Features", "features")}{a("guides/", "Gut guides", "guides")}{a("./#pricing", "Pricing", "pricing")}{a("support.html", "Help", "help")}
-<a class="btn gold" href="{APP}">Get the app</a></nav>
+<a class="brand" href="{up}./"><img src="{up}img/icon-72.webp" alt="" width="36" height="36">Bloop</a>
+<nav aria-label="Main">{a("./#how", "How it works", "how")}{a("guides/", "Gut guides", "guides")}{a("./#pricing", "Pricing", "pricing")}{a("support.html", "Help", "help")}
+<details class="menu"><summary>Menu</summary><div>{a("./#how", "How it works", "m-how")}{a("guides/", "Gut guides", "m-guides")}{a("./#pricing", "Pricing", "m-pricing")}{a("support.html", "Help", "m-help")}</div></details>
+<a class="btn gold" href="{APP}" data-where="header">Get the app</a></nav>
 </div></header>
 """
 
@@ -163,11 +172,11 @@ def footer(up: str, guides) -> str:
                     for g in guides[:7])
     return f"""<footer><div class="wrap">
 <div class="cols">
-<div><a class="brand" href="{up}./"><img src="{up}img/icon.png" alt="" width="36" height="36">Bloop</a>
+<div><a class="brand" href="{up}./"><img src="{up}img/icon-72.webp" alt="" width="36" height="36">Bloop</a>
 <p style="margin:0;max-width:30em">A private poop tracker and bowel movement log for iPhone. One tap to log, your normal at a glance,
 and a report your doctor can read. No ads, no account.</p></div>
-<div><h4>Gut guides</h4><ul>{links}<li><a href="{up}guides/">All guides</a></li></ul></div>
-<div><h4>Bloop</h4><ul><li><a href="{APP}">Download on the App Store</a></li><li><a href="{up}support.html">Help and support</a></li>
+<div><h2 class="fh">Gut guides</h2><ul>{links}<li><a href="{up}guides/">All guides</a></li><li><a href="{up}guides/how-we-write.html">How we write them</a></li></ul></div>
+<div><h2 class="fh">Bloop</h2><ul><li><a href="{APP}">Download on the App Store</a></li><li><a href="{up}support.html">Help and support</a></li>
 <li><a href="{up}privacy.html">Privacy policy</a></li><li><a href="{up}terms.html">Terms of use</a></li>
 <li><a href="mailto:{EMAIL}?subject=Bloop">Email us</a></li></ul></div>
 </div>
@@ -218,8 +227,9 @@ HOME_FAQ = [
      "logs in one tap, learns your usual gap, adds Bristol type, color and symptoms if you want them, and makes a PDF "
      "for your doctor. It has no ads and no account."),
     ("How much does Bloop cost?",
-     "Bloop starts with a free week. After that it's a weekly plan, or a one-time Lifetime unlock you pay for once. In "
-     "the US that's $4.99 a week or $14.99 once. Prices are shown in your own currency before you buy and are lower in "
+     "Bloop starts with a free week of every feature: it's the weekly plan's free trial, and Bloop reminds you the "
+     "day before it ends. After that it's the weekly plan, or a one-time unlock you pay for once. In the US that's "
+     "$4.99 a week or $14.99 once. Prices are shown in your own currency before you buy and are lower in "
      "many countries. Cancel any time in Settings → your name → Subscriptions."),
     ("Is my poop log private?",
      "Yes. There's no account and no sign-in, and your log is stored on your iPhone, not on our servers. Nothing is "
@@ -228,6 +238,8 @@ HOME_FAQ = [
      "People use Bloop to track IBS, IBD, constipation, diarrhea or a new medicine. The daily check-in records food, "
      "water, sleep and stress next to your logs, and Insights shows what tends to go with your good and bad days. Bloop "
      "keeps the record; it doesn't diagnose or give medical advice."),
+    ("Is Bloop on Android?",
+     "Not yet. Bloop is for iPhone and iPad for now."),
     ("Does Bloop use the Bristol stool chart?",
      "Yes. After each log you can pick a Bristol type from 1 to 7 (up to two per visit), with simple pictures and names, "
      "plus color, amount, time on the toilet and flags such as blood, mucus, pain or urgency."),
@@ -239,32 +251,36 @@ HOME_FAQ = [
 ]
 
 
+WORRIES = [  # (emoji, what brought them, guide slug)
+    ("🎨", "My poop changed color", "poop-color-chart"),
+    ("🧱", "I'm constipated", "constipation-relief"),
+    ("💧", "I have diarrhea", "diarrhea-what-to-do"),
+    ("🍽️", "Finding my IBS triggers", "ibs-food-diary"),
+    ("😬", "Stress goes to my gut", "stress-and-your-gut"),
+    ("🩺", "I'm seeing a doctor soon", "gastroenterologist-appointment"),
+]
+
+
 def home(guides) -> str:
     up = ""
     ld = [APP_LD, {"@context": "https://schema.org", "@type": "WebSite", "@id": BASE + "#site", "name": "Bloop", "url": BASE,
                    "publisher": ORG}, faq_ld(HOME_FAQ)]
-    scale = "".join(
-        f'<li><button type="button" data-t="{t}" aria-pressed="{"true" if t == 4 else "false"}">{bristol_svg(t)}'
-        f'<span class="num">Type {t}</span><span class="nm">{e(nm)}</span></button></li>'
-        for t, nm, *_ in BRISTOL)
-    readouts = json.dumps({str(t): {"name": nm, "looks": looks, "means": means} for t, nm, looks, means, *_ in BRISTOL})
-    cards = "".join(guide_card(g, up) for g in guides[:6])
+    by = {g["slug"]: g for g in guides}
+    worries = "".join(f'<a class="worry" href="guides/{slug}.html"><span aria-hidden="true">{icon}</span><b>{e(text)}</b>'
+                      f'<small>{e(by[slug]["short"])}</small></a>' for icon, text, slug in WORRIES)
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in HOME_FAQ)
     return head("Bloop: Poop Tracker App & Bowel Movement Log for iPhone",
-                "Log a poop in one tap and see what's normal for you. Track Bristol type, color and IBS symptoms, then "
-                "share a report with your doctor. Private, no ads.", "", ld=ld) + header(up) + f"""
+                "The private poop tracker that spots what's changed. Log in one tap, track Bristol type, color and IBS "
+                "symptoms, and share a report with your doctor. No account, no ads.", "", ld=ld) + header(up) + f"""
 <main id="main">
 <section class="hero">
   <div class="wrap">
     <div>
       <p class="kicker">Poop tracker and bowel movement log for iPhone</p>
-      <h1>Know what's normal <span>for you.</span></h1>
-      <p class="lead">Tap once when you go. Bloop learns your usual rhythm and shows, at a glance, whether today is on track.
-      Add the Bristol type, color and symptoms when they matter, and bring your doctor a clear report.</p>
-      <div class="cta-row">{badge("hero")}<span class="cta-note">Try every feature free for a week. No ads, no account.</span></div>
-      <ul class="trust">
-        <li>{CHECK}No account</li><li>{CHECK}Stays on your iPhone</li><li>{CHECK}No ads, ever</li><li>{CHECK}Doctor-ready PDF</li>
-      </ul>
+      <h1>The private poop tracker that spots what's changed.</h1>
+      <p class="lead">One tap when you go. Bloop learns your usual, tells you when something's different, and turns weeks
+      of logs into a one-page report for your doctor.</p>
+      <div class="cta-row">{badge("hero")}<span class="cta-note">Free for a week. No account, no ads.</span></div>
     </div>
     <div class="stage">
       <div class="phone"><img src="img/screens/01-today.webp" width="720" height="1564" fetchpriority="high"
@@ -273,19 +289,32 @@ def home(guides) -> str:
       <div class="bubble"><small>Milo</small>Right on your usual. Nice and regular.</div>
     </div>
   </div>
+  <div class="wrap"><ul class="trust">
+    <li>{CHECK}Stays on your iPhone</li><li>{CHECK}No account</li><li>{CHECK}No ads, ever</li><li>{CHECK}A report for your doctor</li>
+  </ul></div>
 </section>
 
 <section id="how">
   <div class="wrap">
-    <div class="sec-head"><p class="kicker">How it works</p><h2>Three taps to a record your doctor can use.</h2></div>
+    <div class="sec-head"><p class="kicker">How it works</p><h2>One tap, then Bloop does the noticing.</h2></div>
     <div class="steps">
-      <div class="step"><h3>Tap when you go</h3><p>One button saves the time. That's a complete log, done in a second.</p>
-        <div class="crop"><img src="img/screens/01-today.webp" alt="The Log a movement button on Today." width="720" height="1564" loading="lazy"></div></div>
-      <div class="step"><h3>Add detail if you like</h3><p>Bristol type, color, amount and flags like blood or pain. Every part is optional.</p>
+      <div class="step"><h3>Log it</h3><p>One tap saves the time. Add the Bristol type, color and how it felt only if you want to.</p>
         <div class="crop"><img src="img/screens/03-log-details.webp" alt="Picking Bristol type 4, smooth log, after logging." width="720" height="1564" loading="lazy"></div></div>
-      <div class="step"><h3>See your normal</h3><p>After a few logs Bloop knows your usual gap, time of day and type, in one sentence.</p>
+      <div class="step"><h3>See your normal</h3><p>After a few logs Bloop knows your usual gap, time of day and type, and shows what's shifted.</p>
         <div class="crop"><img src="img/screens/02-your-normal.webp" alt="Your normal: you usually go about once a day, mostly in the morning, mostly type 4." width="720" height="1564" loading="lazy"></div></div>
+      <div class="step"><h3>Share it</h3><p>Make a PDF for any date range: frequency, types, colors, flags and every entry.</p>
+        <div class="crop"><img src="img/screens/08-doctor-report.webp" alt="The doctor report: 34 movements logged in 30 days, a PDF preview and a Make PDF report button." width="720" height="1564" loading="lazy"></div></div>
     </div>
+  </div>
+</section>
+
+<section class="worries" id="guides">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">Milo's gut guides</p><h2>What brought you here?</h2>
+      <p class="lead">Short, calm guides written from NHS, US National Institutes of Health and other cited sources.</p></div>
+    <div class="worry-grid">{worries}</div>
+    <p class="more"><a href="guides/">All 10 guides, including the Bristol stool chart and when to see a doctor</a>
+    · <a href="guides/bristol-stool-chart.html#the-7-types-at-a-glance">Free printable Bristol chart</a></p>
   </div>
 </section>
 
@@ -293,61 +322,17 @@ def home(guides) -> str:
   <div class="wrap rows">
     <div class="row">
       <div>
-        <p class="kicker">Your day, beside your log</p>
-        <h2>Water, food, sleep and stress in ten seconds.</h2>
-        <p>A daily check-in with one tap per row, so you can see what goes with your good days and your bad ones.
-        It's the food diary for IBS that doesn't feel like homework.</p>
-        <ul class="ticks"><li>Water, meals and food tags like dairy, spicy, caffeine and alcohol</li>
-        <li>Sleep, activity, stress, medicines and, if you choose, your period</li>
-        <li>Each day shows its logs and its check-in side by side</li></ul>
-      </div>
-      <div class="shot right"><div class="phone"><img src="img/screens/04-check-in.webp" width="720" height="1564" loading="lazy"
-        alt="The daily check-in: four glasses of water, sleep, food tags and two meals noted."></div>
-        <img class="milo" src="img/milo/loving.webp" alt="" width="480" height="480" loading="lazy"></div>
-    </div>
-    <div class="row flip">
-      <div>
         <p class="kicker">Insights</p>
-        <h2>Spot what's changing, in plain words.</h2>
+        <h2>See what's changing, in plain words.</h2>
         <p>Every chart answers its question first. "Mostly steady, one longer gap" says more than a wall of lines.</p>
-        <ul class="ticks"><li>Gaps between movements against your usual</li>
-        <li>Bristol types week by week, and the time of day you go</li>
-        <li>Patterns: what your food, water, sleep and stress line up with</li></ul>
+        <ul class="ticks"><li>A 10-second daily check-in: water, food, sleep, stress and medicines</li>
+        <li>Patterns: what your good and bad days tend to line up with</li>
+        <li>A PDF report your doctor can read in a minute</li></ul>
       </div>
-      <div class="shot"><div class="phone"><img src="img/screens/05-insights.webp" width="720" height="1564" loading="lazy"
+      <div class="shot right"><div class="phone"><img src="img/screens/05-insights.webp" width="720" height="1564" loading="lazy"
         alt="Insights for the last 30 days: mostly steady, one longer gap, with a chart of gaps against your usual."></div>
-        <img class="milo" src="img/milo/thinking.webp" alt="" width="480" height="480" loading="lazy"></div>
-    </div>
-    <div class="row">
-      <div>
-        <p class="kicker">For your appointment</p>
-        <h2>A report your doctor can read in a minute.</h2>
-        <p>Doctors ask how often, what type and since when. Bring the answer as a clean PDF for any date range,
-        instead of guessing from memory.</p>
-        <ul class="ticks"><li>Frequency, gaps, Bristol types, colors and flags</li>
-        <li>Daily check-ins and every entry, listed in full</li>
-        <li>Your name printed on the PDF only if you want it</li></ul>
-      </div>
-      <div class="shot right"><div class="phone"><img src="img/screens/08-doctor-report.webp" width="720" height="1564" loading="lazy"
-        alt="The doctor report: 34 movements logged in 30 days, a PDF preview and a Make PDF report button."></div>
         <img class="milo" src="img/milo/clipboard.webp" alt="" width="480" height="480" loading="lazy"></div>
     </div>
-  </div>
-</section>
-
-<section class="bristol" id="bristol">
-  <div class="wrap">
-    <div class="sec-head"><p class="kicker">The Bristol stool chart</p><h2>Seven types. Tap one.</h2>
-      <p class="lead">Doctors around the world use the Bristol scale, because a number means the same thing to
-      everyone. Bloop puts it one tap after every log.</p></div>
-    <ul class="scale" aria-label="Bristol stool types">{scale}</ul>
-    <div class="zone" aria-hidden="true"><span class="hard">Hard, slow</span><span class="ideal">Easiest to pass</span><span class="loose">Soft to watery</span></div>
-    <div class="readout" aria-live="polite">
-      <img src="img/milo/clipboard.webp" alt="" width="480" height="480" loading="lazy">
-      <div><h3 id="ro-h">Type 4: Smooth log</h3><p id="ro-p">Smooth and soft, like a snake. The easiest to pass. A common type.</p></div>
-      <a class="btn gold" href="guides/bristol-stool-chart.html">Read the full chart</a>
-    </div>
-    <script type="application/json" id="bristol-data">{readouts}</script>
   </div>
 </section>
 
@@ -355,15 +340,9 @@ def home(guides) -> str:
   <div class="wrap">
     <img class="milo-big" src="img/milo/shield.webp" alt="Milo, Bloop's gut buddy, holding a shield." width="480" height="480" loading="lazy">
     <div>
-      <p class="kicker">Private by design</p>
-      <h2>It's your business. It stays that way.</h2>
-      <p class="lead" style="margin-top:18px">Bloop is a log, not a social network. There's nothing to sign up for, and what you log never leaves your phone unless you send it.</p>
-      <div class="facts">
-        <div class="fact"><b>No account</b><span>Open it and log. No email, no sign-in, no profile.</span></div>
-        <div class="fact"><b>On your iPhone</b><span>Your log lives on your phone, not on our servers.</span></div>
-        <div class="fact"><b>Discreet reminders</b><span>Notification text never mentions bowel movements.</span></div>
-        <div class="fact"><b>Yours to take</b><span>Backups and a CSV export any time, even if your plan ends.</span></div>
-      </div>
+      <h2>It's your business.</h2>
+      <p class="lead">Your log lives on your iPhone. No account to make, nothing sold, no ads, ever. Reminders never
+      mention bowel movements, and you can export or delete everything any time.</p>
     </div>
   </div>
 </section>
@@ -371,30 +350,24 @@ def home(guides) -> str:
 <section class="pricing" id="pricing">
   <div class="wrap">
     <div class="sec-head"><p class="kicker">Pricing</p><h2>Try it all free for a week.</h2>
-      <p class="lead">Bloop is made by one independent developer, with no ads and no data selling. Your support keeps it that way.</p></div>
+      <p class="lead">Every feature is included, whichever you choose. Bloop is made by one independent developer, with no
+      ads and no data selling.</p></div>
     <div class="plans">
-      <div class="plan main"><span class="tag">Most flexible</span><h3>Weekly</h3>
-        <p class="amount">Free <small>for 7 days</small></p><p class="then">then $4.99 a week in the US. Cancel any time.</p>
-        <ul class="ticks"><li>Every feature, from day one</li><li>A reminder the day before your free week ends</li><li>Cancel in Settings → your name → Subscriptions</li></ul></div>
-      <div class="plan"><span class="tag">Pay once</span><h3>Lifetime</h3>
-        <p class="amount">$14.99 <small>once</small></p><p class="then">in the US. No subscription, yours for good.</p>
-        <ul class="ticks"><li>Every feature, forever</li><li>Shared with your family through Family Sharing</li><li>Restore on a new phone with the same Apple ID</li></ul></div>
+      <div class="plan main"><h3>Weekly</h3>
+        <p class="amount">Free <small>for 7 days</small></p><p class="then">Then $4.99 a week in the US. Bloop reminds you
+        the day before your free week ends. Cancel any time.</p>
+        <a class="btn gold" href="{APP}" data-where="pricing-weekly">Download and start your free week</a></div>
+      <div class="plan"><h3>Pay once</h3>
+        <p class="amount">$14.99 <small>once</small></p><p class="then">In the US. No subscription: it's yours for good,
+        and you can restore it on a new phone.</p>
+        <a class="btn line" href="{APP}" data-where="pricing-once">Download Bloop</a></div>
     </div>
-    <p class="fine">Prices are shown in your own currency in the app before you confirm, and are lower in many countries.
-    Payment is charged to your Apple ID. Your log stays on your phone whatever you choose, and you can export or delete it any time.</p>
+    <p class="fine">You choose in the app after downloading. Prices show in your own currency before you confirm, and are
+    lower in many countries. Both are shared with your family through Family Sharing. Payment is charged to your Apple ID.</p>
   </div>
 </section>
 
-<section id="guides">
-  <div class="wrap">
-    <div class="sec-head"><p class="kicker">Milo's gut guides</p><h2>Plain answers to the questions you'd rather not google.</h2>
-      <p class="lead">Short, calm guides written from NHS, US National Institutes of Health and other cited sources.</p></div>
-    <div class="cards">{cards}</div>
-    <p style="margin:28px 0 0"><a class="btn gold" href="guides/">See all guides</a></p>
-  </div>
-</section>
-
-<section id="faq" style="background:#fff">
+<section id="faq">
   <div class="wrap">
     <div class="sec-head"><p class="kicker">Questions</p><h2>Good to know.</h2></div>
     <div class="faq-list">{faq}</div>
@@ -404,8 +377,8 @@ def home(guides) -> str:
 <section class="closing">
   <div class="wrap">
     <img src="img/milo/wink.webp" alt="" width="480" height="480" loading="lazy">
-    <h2>One tap. Your normal.</h2>
-    <p>Bloop for iPhone. Free for a week, no ads, no account.</p>
+    <h2>Know your normal by next week.</h2>
+    <p>Bloop for iPhone and iPad. Free for a week, no account, no ads.</p>
     <div class="cta-row">{badge("closing")}</div>
   </div>
 </section>
@@ -448,6 +421,7 @@ def guide_page(g, guides) -> str:
     secs, toc = [], []
     for s in g["sections"]:
         body = s["html"].replace("{{bristol_chart}}", bristol_chart()).replace("{{color_chart}}", color_chart())
+        body = body.replace("{{bristol_printable}}", bristol_printable())
         body = re.sub(r"(<table.*?</table>)", r'<div class="tablewrap">\1</div>', body, flags=re.S)
         if s.get("h2"):
             sid = s.get("id") or slugify(s["h2"])
@@ -475,7 +449,7 @@ def guide_page(g, guides) -> str:
 <div class="art-head"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Bloop</a> › <a href="./">Gut guides</a> › {e(g["h1"])}</nav>
   <h1>{e(g["h1"])}</h1>
-  <div class="meta"><img src="../img/milo/{pose}.webp" alt="" width="480" height="480"><span>By the Bloop team, from NHS, NIH and other cited sources</span>
+  <div class="meta"><img src="../img/milo/{pose}.webp" alt="" width="480" height="480"><span>By the Bloop team, from NHS, NIH and other cited sources · <a href="how-we-write.html">How we write</a></span>
     <span>Updated {date.fromisoformat(TODAY).strftime("%-d %B %Y")}</span><span>{g["minutes"]} min read</span></div>
   <div class="answer"><b>The short answer</b>{e(g["answer"])}</div>
   {f'<nav class="toc" aria-label="On this page"><b>On this page</b><ol>{"".join(toc)}</ol></nav>' if len(toc) > 3 else ""}
@@ -491,6 +465,57 @@ weight loss or a change that lasts three weeks or more, talk to a doctor. Black,
 <section class="related"><div class="wrap"><div class="sec-head"><h2>Keep reading</h2></div>
 <div class="cards">{"".join(guide_card(x, up) for x in rel)}</div></div></section>
 </main>
+""" + footer(up, guides)
+
+
+def how_we_write(guides) -> str:
+    up = "../"
+    path = "guides/how-we-write.html"
+    ld = [crumbs_ld([("Bloop", ""), ("Gut guides", "guides/"), ("How we write our guides", path)]),
+          {"@context": "https://schema.org", "@type": "AboutPage", "name": "How we write Bloop's gut guides",
+           "url": BASE + path, "publisher": ORG, "dateModified": TODAY}]
+    return head("How We Write Bloop's Gut Guides: Sources and Corrections",
+                "Who writes Bloop's gut guides, which sources we use, what we won't do, and how to report a mistake. "
+                "The guides are not reviewed by a clinician.", path, ld=ld) + header(up, "guides") + f"""
+<main id="main"><div class="plain"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../">Bloop</a> › <a href="./">Gut guides</a> › How we write</nav>
+<h1>How we write our gut guides</h1>
+<p>Updated {date.fromisoformat(TODAY).strftime("%-d %B %Y")}.</p>
+<h2>Who writes them</h2>
+<p>Bloop is made by 1213 Studios, a one-person studio. The guides are written by the same independent developer who
+makes the app. <b>They are not written or reviewed by a doctor, nurse or dietitian.</b> If a clinician ever reviews a
+guide, that guide will say so, with their name. We will never invent a reviewer or a credential.</p>
+<h2>Where the facts come from</h2>
+<p>Every guide lists its sources at the end, and every medical claim should trace back to one of them. We use, in this
+order:</p>
+<ol>
+<li>National health services and guideline bodies: the NHS and NICE in the UK, and the US National Institutes of
+Health (NIDDK and MedlinePlus).</li>
+<li>Guidelines from specialist societies, such as the British Society of Gastroenterology, the American College of
+Gastroenterology, the American Gastroenterological Association and the British Dietetic Association.</li>
+<li>Published research, cited with its journal and DOI, where a guideline doesn't cover the question.</li>
+<li>Hospital patient pages, such as Cleveland Clinic, for plain-language explanations.</li>
+</ol>
+<h2>What we won't do</h2>
+<ul>
+<li><b>No diagnosis.</b> The guides explain what's common and when to get help. They can't tell you what's wrong.</li>
+<li><b>No doses.</b> How much fiber, fluid or medicine is right for you is for you and your doctor, dietitian or
+pharmacist.</li>
+<li><b>Clear warning signs.</b> Every guide separates "see a doctor soon", "get seen the same day" and "call your
+emergency number", and we list the warning signs before anything about the app.</li>
+<li><b>No fear to sell the app.</b> Bloop is our own app, and the guides link to it. It keeps a record you can show a
+doctor. It doesn't diagnose, treat or prevent anything.</li>
+</ul>
+<h2>Who the guides are for</h2>
+<p>Adults. For babies and children, or if you're pregnant, ask your doctor, midwife or health visitor, because the
+warning signs are different.</p>
+<h2>Keeping them right</h2>
+<p>Each guide shows the date it last changed. We recheck the guides against their sources when guidelines change, and
+at least once a year. When we find or are told about a mistake, we fix it and update the date.</p>
+<p><b>Spotted something wrong?</b> Email <a href="mailto:{EMAIL}?subject=Bloop%20guide%20correction">{EMAIL}</a> with
+the page and what's wrong. We read every message.</p>
+<p class="disclaimer">General information, not medical advice. If something worries you, talk to a doctor.</p>
+</div></div></main>
 """ + footer(up, guides)
 
 
@@ -557,7 +582,7 @@ def fix_legal(name, body) -> str:
 # ------------------------------------------------------------------------------------------------------- sitemap etc
 def sitemap(guides) -> str:
     urls = [("", "1.0"), ("guides/", "0.8")] + [(f"guides/{g['slug']}.html", "0.7") for g in guides] + \
-           [("support.html", "0.4"), ("privacy.html", "0.2"), ("terms.html", "0.2")]
+           [("guides/how-we-write.html", "0.3"), ("support.html", "0.4"), ("privacy.html", "0.2"), ("terms.html", "0.2")]
     items = "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority></url>\n" for p, pr in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}</urlset>\n'
 
@@ -573,6 +598,7 @@ def md(html: str) -> str:
     t = re.sub(r"</(p|ul|ol|h3)>", "\n", t)
     t = re.sub(r"</?(table|thead|tbody)[^>]*>", "\n", t)
     t = t.replace("{{bristol_chart}}", "\n".join(f"- Type {n} ({name}): {looks}. {means}" for n, name, looks, means, *_ in BRISTOL))
+    t = t.replace("{{bristol_printable}}", f"Printable Bristol stool chart (one page, free): [US Letter PDF]({BASE}printables/bristol-stool-chart-letter.pdf), [A4 PDF]({BASE}printables/bristol-stool-chart-a4.pdf)")
     t = t.replace("{{color_chart}}", "\n".join(f"- {c}: {label}. {why}" for c, _h, _z, label, why in COLORS))
     t = re.sub(r"<tr[^>]*>\s*", "| ", t)
     t = re.sub(r"</t[dh]>\s*", " | ", t)
@@ -661,10 +687,11 @@ def main():
         ("terms", "Bloop Terms of Use", "The terms for using Bloop, the poop tracker and bowel movement log for iPhone, "
          "including purchases, the free week and cancelling.")]:
         (ROOT / f"{name}.html").write_text(legal(name, title, desc, GUIDES))
+    (ROOT / "guides" / "how-we-write.html").write_text(how_we_write(GUIDES))
     (ROOT / "sitemap.xml").write_text(sitemap(GUIDES))
     (ROOT / "llms.txt").write_text(llms_txt(GUIDES))
     (ROOT / "llms-full.txt").write_text(llms_full(GUIDES))
-    print("built", 3 + len(GUIDES) + 2, "pages into", ROOT)
+    print("built", 4 + len(GUIDES) + 2, "pages into", ROOT)
 
 
 if __name__ == "__main__":

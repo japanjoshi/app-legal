@@ -47,6 +47,7 @@ The chart has seven types. Lower numbers are harder and drier. Higher numbers ar
 - Type 5 (Soft blobs): Soft blobs with clear-cut edges. Passes easily. Common now and then; lots of them leans loose.
 - Type 6 (Mushy): Fluffy pieces with ragged edges. Moving through quickly. Often part of diarrhea.
 - Type 7 (Liquid): Watery, with no solid pieces. Often goes with diarrhea. Drink fluids; see a doctor if it lasts over a week.
+Printable Bristol stool chart (one page, free): [US Letter PDF](https://japanjoshi.github.io/app-legal/poop_logger/printables/bristol-stool-chart-letter.pdf), [A4 PDF](https://japanjoshi.github.io/app-legal/poop_logger/printables/bristol-stool-chart-a4.pdf)
 
 ## Each type, and what it suggests
 

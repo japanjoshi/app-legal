@@ -21,6 +21,10 @@
   --r-md: 20px;
   --r-sm: 12px;
 }
+@font-face {
+  font-family: "Figtree"; font-style: normal; font-weight: 300 900; font-display: swap;
+  src: url("fonts/figtree-latin.woff2") format("woff2");
+}
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
@@ -31,7 +35,9 @@ body {
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--green); text-underline-offset: .18em; }
 a:hover { color: var(--deep); }
-:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+:focus-visible { outline: 3px solid var(--deep); outline-offset: 3px; border-radius: 6px; }
+/* On the dark bands the deep-green ring would vanish: gold there (6.8:1 on deep). */
+.bristol :focus-visible, footer :focus-visible, .app-card :focus-visible, .consent :focus-visible { outline-color: var(--gold); }
 .wrap { width: var(--page); margin: 0 auto; }
 .skip { position: absolute; left: -999px; top: 8px; background: var(--gold); color: var(--deep); padding: 8px 14px; border-radius: 8px; z-index: 50; font-weight: 700; }
 .skip:focus { left: 8px; }
@@ -48,7 +54,16 @@ a:hover { color: var(--deep); }
 .btn.gold { background: var(--gold); color: var(--deep); }
 .btn.gold:hover { color: var(--deep); filter: brightness(1.04); }
 .bar nav .btn { color: var(--deep); }
-@media (max-width: 760px) { .bar nav a:not(.btn) { display: none; } }
+/* Phone menu: a <details>, so it works without JavaScript */
+.menu { display: none; position: relative; }
+.menu summary { list-style: none; cursor: pointer; font-weight: 700; font-size: 16px; color: var(--deep); padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; }
+.menu summary::-webkit-details-marker { display: none; }
+.menu summary::after { content: " ▾"; color: var(--green); }
+.menu[open] summary::after { content: " ▴"; }
+.menu div { position: absolute; right: 0; top: calc(100% + 8px); background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: 0 18px 40px rgba(27,77,36,.16); padding: 8px; display: grid; min-width: 200px; }
+.bar nav .menu div a { display: block; padding: 12px 14px; border-radius: 12px; }
+.menu div a:hover { background: var(--mint-2); }
+@media (max-width: 760px) { .bar nav > a:not(.btn) { display: none; } .menu { display: block; } .bar nav { gap: 10px; } }
 
 /* App Store badge */
 .appstore { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; background: #000; color: #fff; border-radius: 14px; padding: 11px 22px 11px 16px; transition: transform .15s ease; }
@@ -209,7 +224,7 @@ details p { color: var(--muted); margin: 0 0 22px; }
 /* Footer */
 footer { background: var(--night); color: #CFE8D3; padding: 56px 0 44px; font-size: 15px; }
 footer .cols { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 32px; }
-footer h4 { color: #fff; margin: 0 0 12px; font-size: 15px; }
+footer .fh { color: #fff; margin: 0 0 12px; font-size: 15px; letter-spacing: 0; line-height: 1.4; }
 footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 footer a { color: #CFE8D3; text-decoration: none; }
 footer a:hover { color: #fff; text-decoration: underline; }
@@ -295,3 +310,48 @@ footer .note { border-top: 1px solid rgba(207,232,211,.15); margin: 36px 0 0; pa
 .consent button[data-a="yes"] { background: var(--gold); border-color: var(--gold); color: var(--deep); }
 .linkish { font: inherit; color: var(--green); background: none; border: 0; padding: 0; text-decoration: underline;
   text-underline-offset: .18em; cursor: pointer; }
+
+/* Home: "What brought you here?" routes a worry to its guide */
+.worry-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.worry { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; align-items: start; background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); padding: 18px 20px; text-decoration: none; color: var(--ink); }
+.worry:hover { border-color: var(--green); color: var(--ink); }
+.worry span { grid-row: span 2; font-size: 28px; line-height: 1.1; }
+.worry b { color: var(--deep); font-size: 18px; line-height: 1.3; }
+.worry small { color: var(--muted); font-size: 15px; line-height: 1.4; }
+.worries .more { margin: 22px 0 0; font-weight: 600; }
+@media (max-width: 900px) { .worry-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .worry-grid { grid-template-columns: 1fr; gap: 10px; } .worry { padding: 14px 16px; } .worry small { display: none; } .worry span { grid-row: auto; font-size: 24px; } .worry { align-items: center; } }
+.btn.line { background: #fff; color: var(--deep); border: 2px solid var(--deep); }
+.btn.line:hover { background: var(--mint-2); color: var(--deep); }
+.plan .btn { margin-top: 6px; }
+.private .lead { margin-top: 14px; }
+/* Home on phones: product and call to action on the first screen, about 8 screens in all */
+@media (max-width: 760px) {
+  section { padding: 60px 0; }
+  .hero { padding-top: 28px; }
+  .hero h1 { font-size: clamp(34px, 9vw, 44px); line-height: 1.04; margin-bottom: 14px; }
+  .hero .lead { font-size: 18px; margin-bottom: 20px; }
+  .hero .wrap { gap: 26px; }
+  .hero .stage { width: min(290px, 74vw); padding-bottom: 0; }
+  .hero .phone { max-height: 330px; overflow: hidden; border-radius: 44px 44px 0 0; padding-bottom: 0; }
+  .hero .phone img { border-radius: 34px 34px 0 0; }
+  .hero .stage .bubble { bottom: 12%; font-size: 15px; padding: 10px 14px; }
+  .hero .trust { margin-top: 0; padding: 18px 0; border-top: 1px solid var(--line); font-size: 15px; gap: 8px 18px; }
+  .sec-head { margin-bottom: 28px; }
+  .step { padding: 22px 22px 0; }
+  .step p { margin: 6px 0 16px; }
+  .step .crop { aspect-ratio: 1 / .5; }
+  .features .shot { width: min(230px, 62vw); }
+  .features .shot .milo { width: 34%; right: -20%; }
+  .private .milo-big { width: min(150px, 40vw); }
+  .rows { gap: 60px; }
+  .plan { padding: 24px; }
+  .plan .amount { font-size: 44px; }
+}
+
+/* A printable: thumbnail and download links */
+.printable { display: grid; grid-template-columns: 150px 1fr; gap: 20px; align-items: center; margin: 26px 0 0; padding: 18px; border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; }
+.printable img { width: 150px; border-radius: 8px; border: 1px solid var(--line); }
+.printable figcaption { color: var(--muted); font-size: 17px; }
+.printable figcaption b { display: block; color: var(--deep); font-size: 19px; margin-bottom: 4px; }
+@media (max-width: 560px) { .printable { grid-template-columns: 96px 1fr; gap: 14px; padding: 14px; } .printable img { width: 96px; } .printable figcaption { font-size: 15px; } }

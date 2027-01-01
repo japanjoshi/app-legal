@@ -43,9 +43,10 @@ Features:
 ## FAQ
 
 - What is the best app to track bowel movements? Look for one that's quick enough to use every time, records the Bristol type, and keeps your data private. Bloop logs in one tap, learns your usual gap, adds Bristol type, color and symptoms if you want them, and makes a PDF for your doctor. It has no ads and no account.
-- How much does Bloop cost? Bloop starts with a free week. After that it's a weekly plan, or a one-time Lifetime unlock you pay for once. In the US that's $4.99 a week or $14.99 once. Prices are shown in your own currency before you buy and are lower in many countries. Cancel any time in Settings → your name → Subscriptions.
+- How much does Bloop cost? Bloop starts with a free week of every feature: it's the weekly plan's free trial, and Bloop reminds you the day before it ends. After that it's the weekly plan, or a one-time unlock you pay for once. In the US that's $4.99 a week or $14.99 once. Prices are shown in your own currency before you buy and are lower in many countries. Cancel any time in Settings → your name → Subscriptions.
 - Is my poop log private? Yes. There's no account and no sign-in, and your log is stored on your iPhone, not on our servers. Nothing is shared unless you export a CSV or send a doctor report yourself. Reminder texts never mention bowel movements.
 - Can Bloop help with IBS or constipation? People use Bloop to track IBS, IBD, constipation, diarrhea or a new medicine. The daily check-in records food, water, sleep and stress next to your logs, and Insights shows what tends to go with your good and bad days. Bloop keeps the record; it doesn't diagnose or give medical advice.
+- Is Bloop on Android? Not yet. Bloop is for iPhone and iPad for now.
 - Does Bloop use the Bristol stool chart? Yes. After each log you can pick a Bristol type from 1 to 7 (up to two per visit), with simple pictures and names, plus color, amount, time on the toilet and flags such as blood, mucus, pain or urgency.
 - What happens to my log if I stop paying? It stays on your phone. You can always export it as a backup file or a spreadsheet, or delete it.
 - Who is Milo? Milo is Bloop's gut buddy. He explains what's normal when you start, reads your log back to you in plain words and offers short gut guides. He runs entirely on your phone; there's no AI chat and nothing you log leaves your iPhone.
