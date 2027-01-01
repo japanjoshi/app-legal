@@ -187,7 +187,8 @@ GUIDES = [
                 "h2": 'How to find your own normal',
                 "html": """<p>Most people do not actually know their own pattern. Memory is unreliable, especially for something we try not to think about. A simple log for a couple of weeks gives you a clear answer.</p>
 <p>Note each visit, and if you like, add the type and anything unusual. Days with no bowel movement are worth noticing too, since they are part of the pattern.</p>
-<p>Bloop does the math for you. After a handful of one-tap logs, it learns your usual gap between visits, and the Today screen shows each day against it. That way you can tell the difference between a normal quiet day and a real change, without counting on your fingers.</p>""",
+<p>Bloop does the math for you. After a handful of one-tap logs, it learns your usual gap between visits, and the Today screen shows each day against it. That way you can tell the difference between a normal quiet day and a real change, without counting on your fingers.</p>
+<p>To do it on paper, print our free <a href="../printables/bowel-movement-log.html">bowel movement log</a>: two weeks on one page.</p>""",
             },
             {
                 "h2": 'When to see a doctor',
@@ -769,7 +770,8 @@ GUIDES = [
 <li><strong>Bowel movements.</strong> Each visit, with the <a href="bristol-stool-chart.html">Bristol stool type</a> so "loose" and "hard" mean the same thing every time.</li>
 <li><strong>Context.</strong> Stress, sleep, exercise, your period if you have one, and any medicines or supplements.</li>
 </ol>
-<p>Keep it short enough that you will actually do it. A quick note after each meal beats a detailed diary you give up on by day three.</p>""",
+<p>Keep it short enough that you will actually do it. A quick note after each meal beats a detailed diary you give up on by day three.</p>
+<p>Prefer paper? Print our free <a href="../printables/food-and-symptom-diary.html">food and symptom diary</a>: a week of daily pages, no email needed.</p>""",
             },
             {
                 "h2": 'Common IBS trigger foods',
@@ -1027,7 +1029,8 @@ GUIDES = [
 <li>Any blood, mucus, urgency, straining or pain.</li>
 </ul>
 <p>Days with no bowel movement are worth marking too. They are part of the pattern. If you suspect food or stress plays a part, add simple daily notes about meals, drinks, sleep and stress.</p>
-<p>Bloop is built for exactly this. Each visit is one tap, with optional Bristol type, color, flags and notes. The daily check-in covers water, meals, food tags, sleep, activity, stress and medicines.</p>""",
+<p>Bloop is built for exactly this. Each visit is one tap, with optional Bristol type, color, flags and notes. The daily check-in covers water, meals, food tags, sleep, activity, stress and medicines.</p>
+<p>On paper, our free <a href="../printables/bowel-movement-log.html">bowel movement log</a> fits two weeks on one page, and the <a href="../printables/food-and-symptom-diary.html">food and symptom diary</a> covers meals and symptoms.</p>""",
             },
             {
                 "h2": 'What to bring',

@@ -160,8 +160,8 @@ def header(up: str, active: str = "") -> str:
         return f'<a href="{up}{href}"{cur}>{label}</a>'
     return f"""<header class="bar"><div class="wrap">
 <a class="brand" href="{up}./"><img src="{up}img/icon-72.webp" alt="" width="36" height="36">Bloop</a>
-<nav aria-label="Main">{a("./#how", "How it works", "how")}{a("guides/", "Gut guides", "guides")}{a("./#pricing", "Pricing", "pricing")}{a("support.html", "Help", "help")}
-<details class="menu"><summary>Menu</summary><div>{a("./#how", "How it works", "m-how")}{a("guides/", "Gut guides", "m-guides")}{a("./#pricing", "Pricing", "m-pricing")}{a("support.html", "Help", "m-help")}</div></details>
+<nav aria-label="Main">{a("./#how", "How it works", "how")}{a("guides/", "Gut guides", "guides")}{a("printables/", "Printables", "printables")}{a("./#pricing", "Pricing", "pricing")}{a("support.html", "Help", "help")}
+<details class="menu"><summary>Menu</summary><div>{a("./#how", "How it works", "m-how")}{a("guides/", "Gut guides", "m-guides")}{a("printables/", "Printables", "m-printables")}{a("./#pricing", "Pricing", "m-pricing")}{a("support.html", "Help", "m-help")}</div></details>
 <a class="btn gold" href="{APP}" data-where="header">Get the app</a></nav>
 </div></header>
 """
@@ -176,6 +176,9 @@ def footer(up: str, guides) -> str:
 <p style="margin:0;max-width:30em">A private poop tracker and bowel movement log for iPhone. One tap to log, your normal at a glance,
 and a report your doctor can read. No ads, no account.</p></div>
 <div><h2 class="fh">Gut guides</h2><ul>{links}<li><a href="{up}guides/">All guides</a></li><li><a href="{up}guides/how-we-write.html">How we write them</a></li></ul></div>
+<div><h2 class="fh">Free printables</h2><ul><li><a href="{up}printables/food-and-symptom-diary.html">Food and symptom diary</a></li>
+<li><a href="{up}printables/bowel-movement-log.html">Bowel movement log</a></li>
+<li><a href="{up}guides/bristol-stool-chart.html#the-7-types-at-a-glance">Bristol stool chart</a></li></ul></div>
 <div><h2 class="fh">Bloop</h2><ul><li><a href="{APP}">Download on the App Store</a></li><li><a href="{up}support.html">Help and support</a></li>
 <li><a href="{up}privacy.html">Privacy policy</a></li><li><a href="{up}terms.html">Terms of use</a></li>
 <li><a href="mailto:{EMAIL}?subject=Bloop">Email us</a></li></ul></div>
@@ -314,7 +317,7 @@ def home(guides) -> str:
       <p class="lead">Short, calm guides written from NHS, US National Institutes of Health and other cited sources.</p></div>
     <div class="worry-grid">{worries}</div>
     <p class="more"><a href="guides/">All 10 guides, including the Bristol stool chart and when to see a doctor</a>
-    · <a href="guides/bristol-stool-chart.html#the-7-types-at-a-glance">Free printable Bristol chart</a></p>
+    · <a href="printables/">Free printables: food diary, bowel log and Bristol chart</a></p>
   </div>
 </section>
 
@@ -544,6 +547,101 @@ def guides_index(guides) -> str:
 """ + footer(up, guides)
 
 
+# ------------------------------------------------------------------------------------------------------- printables
+def downloads(slug: str, up: str, where: str) -> str:
+    p = f"{up}printables/{slug}"
+    return (f'<div class="dl"><a class="btn gold" href="{p}-letter.pdf" data-where="{where}-letter">Download PDF (US Letter)</a>'
+            f'<a class="btn line" href="{p}-a4.pdf" data-where="{where}-a4">Download PDF (A4)</a></div>')
+
+
+def printable_page(p, printables, guides) -> str:
+    up = "../"
+    path = f"printables/{p['slug']}.html"
+    faqs = [(f["q"], f["a"]) for f in p["faqs"]]
+    secs, toc = [], []
+    for s in p["sections"]:
+        sid = slugify(s["h2"])
+        toc.append(f'<li><a href="#{sid}">{e(s["h2"])}</a></li>')
+        secs.append(f'<h2 id="{sid}">{e(s["h2"])}</h2>{s["html"]}')
+    card = (f'<aside class="app-card"><div class="crop-sm"><img src="../img/screens/{p["cta_shot"]}.webp" alt="{e(p["cta_alt"])}" '
+            f'width="720" height="1564" loading="lazy"></div><div><h3>Rather log it on your phone?</h3><p>{e(p["cta"])}</p>'
+            f'{badge("printable-" + p["slug"])}</div></aside>')
+    secs.insert(2, card)  # after "how to use it", before the doctor and red-flag sections
+    faq_html = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in faqs)
+    src = "".join(f'<li><a href="{e(s["url"])}" rel="noopener">{e(s["name"])}</a></li>' for s in p["sources"])
+    others = [x for x in printables if x["slug"] != p["slug"]]
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": p["h1"], "description": p["description"],
+           "url": BASE + path, "dateModified": TODAY, "publisher": ORG, "isAccessibleForFree": True,
+           "primaryImageOfPage": BASE + f"printables/{p['slug']}.webp",
+           "hasPart": [{"@type": "DigitalDocument", "name": f"{p['card']} ({size})", "encodingFormat": "application/pdf",
+                        "url": BASE + f"printables/{p['slug']}-{k}.pdf"} for k, size in (("letter", "US Letter"), ("a4", "A4"))],
+           "citation": [s["url"] for s in p["sources"]]},
+          crumbs_ld([("Bloop", ""), ("Printables", "printables/"), (p["card"], path)]), faq_ld(faqs)]
+    return head(p["title"], p["description"], path, image=f"printables/{p['slug']}.webp", ld=ld) + header(up, "printables") + f"""
+<main id="main">
+<div class="art-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Bloop</a> › <a href="./">Printables</a> › {e(p["card"])}</nav>
+  <h1>{e(p["h1"])}</h1>
+  <div class="meta"><span>By the Bloop team · <a href="../guides/how-we-write.html">How we write</a></span>
+    <span>Updated {date.fromisoformat(TODAY).strftime("%-d %B %Y")}</span><span>{e(p["pages"])} · US Letter and A4 · no email</span></div>
+  {downloads(p["slug"], up, "printable-" + p["slug"] + "-top")}
+  <div class="answer"><b>The short answer</b>{e(p["answer"])}</div>
+  <figure class="preview"><a href="{p['slug']}-letter.pdf"><img src="{p['slug']}.webp" width="1224" height="1584" loading="lazy"
+    alt="{e(p['card'])} printable, page 1: {e(p['short'])}."></a>
+    <figcaption><p>Free to print and share. Print as many copies as you like.</p>{downloads(p["slug"], up, "printable-" + p["slug"])}</figcaption></figure>
+</div></div>
+<article class="art"><div class="wrap">
+{"".join(secs)}
+<h2 id="questions">Common questions</h2>
+<div class="faq-list">{faq_html}</div>
+<div class="sources"><b>Sources</b><ol>{src}</ol>
+<p class="disclaimer">General information, not medical advice, for adults. A diary or log keeps a record; it can't diagnose
+anything. If something worries you, talk to a doctor.</p></div>
+</div></article>
+<section class="related"><div class="wrap"><div class="sec-head"><h2>More free printables</h2></div>
+<div class="cards">{"".join(printable_card(x, up) for x in others)}{bristol_card(up)}</div></div></section>
+</main>
+""" + footer(up, guides)
+
+
+def printable_card(p, up) -> str:
+    return (f'<a class="card" href="{up}printables/{p["slug"]}.html"><img src="{up}printables/{p["slug"]}.webp" alt="" '
+            f'width="1224" height="1584" loading="lazy" class="sheet-thumb"><div><b>{e(p["card"])}</b><span>{e(p["short"])}</span>'
+            f'<em>Free PDF</em></div></a>')
+
+
+def bristol_card(up) -> str:
+    return (f'<a class="card" href="{up}guides/bristol-stool-chart.html#the-7-types-at-a-glance"><img src="{up}printables/'
+            'bristol-stool-chart.webp" alt="" width="1224" height="1584" loading="lazy" class="sheet-thumb"><div>'
+            '<b>Bristol stool chart</b><span>The 7 types of poop on one page, with when to see a doctor</span><em>Free PDF</em></div></a>')
+
+
+def printables_index(printables, guides) -> str:
+    up = "../"
+    path = "printables/"
+    ld = [crumbs_ld([("Bloop", ""), ("Printables", path)]),
+          {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Free printable gut health trackers",
+           "url": BASE + path, "hasPart": [{"@type": "WebPage", "name": p["h1"], "url": BASE + f"printables/{p['slug']}.html"}
+                                           for p in printables]}]
+    return head("Free Printable Poop, Bowel and Food Diaries (PDF) | Bloop",
+                "Free printable PDFs for tracking your gut: a food and symptom diary, a bowel movement log and a Bristol "
+                "stool chart. US Letter and A4, no email needed.", path, ld=ld) + header(up, "printables") + f"""
+<main id="main">
+<div class="art-head"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Bloop</a> › Printables</nav>
+  <h1>Free printables for your gut</h1>
+  <p class="lead">Paper trackers to print at home or take to an appointment. US Letter and A4 PDFs, free, with no email
+  or sign-up.</p>
+</div></div>
+<section style="padding-top:36px"><div class="wrap">
+<div class="cards">{"".join(printable_card(p, up) for p in printables)}{bristol_card(up)}</div>
+<p class="fine">General information for adults, not medical advice. A paper record can't diagnose anything: take it to
+your doctor or a dietitian.</p>
+</div></section>
+</main>
+""" + footer(up, guides)
+
+
 # ----------------------------------------------------------------------------------------------------- legal pages
 def legal(name, title, desc, guides) -> str:
     src = (ROOT / f"{name}.html").read_text()
@@ -580,8 +678,9 @@ def fix_legal(name, body) -> str:
 
 
 # ------------------------------------------------------------------------------------------------------- sitemap etc
-def sitemap(guides) -> str:
+def sitemap(guides, printables=()) -> str:
     urls = [("", "1.0"), ("guides/", "0.8")] + [(f"guides/{g['slug']}.html", "0.7") for g in guides] + \
+           [("printables/", "0.6")] + [(f"printables/{p['slug']}.html", "0.6") for p in printables] + \
            [("guides/how-we-write.html", "0.3"), ("support.html", "0.4"), ("privacy.html", "0.2"), ("terms.html", "0.2")]
     items = "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{TODAY}</lastmod><priority>{pr}</priority></url>\n" for p, pr in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}</urlset>\n'
@@ -638,6 +737,7 @@ def llms_txt(guides) -> str:
 - [Bloop home]({BASE}): what the app does, how it works, the Bristol chart, pricing and FAQ
 - [Gut guides]({BASE}guides/): plain-English guides on poop, sourced from the NHS, NIDDK, MedlinePlus and others
 - [Full text of every guide]({BASE}llms-full.txt): this file plus each guide in Markdown
+- [Free printables]({BASE}printables/): a food and symptom diary (7 daily pages) and a bowel movement log (two weeks per page), US Letter and A4 PDF, no email
 
 ## Guides
 
@@ -674,6 +774,7 @@ def llms_full(guides) -> str:
 def main():
     sys.path.insert(0, str(Path(__file__).parent))
     from bloop_guides import GUIDES
+    from bloop_printable_pages import PRINTABLES
     (ROOT / "guides").mkdir(exist_ok=True)
     (ROOT / "index.html").write_text(home(GUIDES))
     (ROOT / "guides" / "index.html").write_text(guides_index(GUIDES))
@@ -688,10 +789,14 @@ def main():
          "including purchases, the free week and cancelling.")]:
         (ROOT / f"{name}.html").write_text(legal(name, title, desc, GUIDES))
     (ROOT / "guides" / "how-we-write.html").write_text(how_we_write(GUIDES))
-    (ROOT / "sitemap.xml").write_text(sitemap(GUIDES))
+    (ROOT / "printables").mkdir(exist_ok=True)
+    (ROOT / "printables" / "index.html").write_text(printables_index(PRINTABLES, GUIDES))
+    for pr in PRINTABLES:
+        (ROOT / "printables" / f"{pr['slug']}.html").write_text(printable_page(pr, PRINTABLES, GUIDES))
+    (ROOT / "sitemap.xml").write_text(sitemap(GUIDES, PRINTABLES))
     (ROOT / "llms.txt").write_text(llms_txt(GUIDES))
     (ROOT / "llms-full.txt").write_text(llms_full(GUIDES))
-    print("built", 4 + len(GUIDES) + 2, "pages into", ROOT)
+    print("built", 5 + len(GUIDES) + 2 + len(PRINTABLES), "pages into", ROOT)
 
 
 if __name__ == "__main__":

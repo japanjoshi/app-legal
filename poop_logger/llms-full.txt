@@ -252,6 +252,8 @@ Note each visit, and if you like, add the type and anything unusual. Days with n
 
 Bloop does the math for you. After a handful of one-tap logs, it learns your usual gap between visits, and the Today screen shows each day against it. That way you can tell the difference between a normal quiet day and a real change, without counting on your fingers.
 
+To do it on paper, print our free [bowel movement log](https://japanjoshi.github.io/app-legal/poop_logger/guides/../printables/bowel-movement-log.html): two weeks on one page.
+
 ## When to see a doctor
 
 A change from your usual is the signal to pay attention to, not the number itself. These are the signs worth acting on.
@@ -993,6 +995,8 @@ A useful IBS symptom tracker covers four things each day:
 
 Keep it short enough that you will actually do it. A quick note after each meal beats a detailed diary you give up on by day three.
 
+Prefer paper? Print our free [food and symptom diary](https://japanjoshi.github.io/app-legal/poop_logger/guides/../printables/food-and-symptom-diary.html): a week of daily pages, no email needed.
+
 ## Common IBS trigger foods
 
 For people with sensitive guts, these are the usual suspects:
@@ -1329,6 +1333,8 @@ Logging every bowel movement for the two weeks before your appointment gives a c
 Days with no bowel movement are worth marking too. They are part of the pattern. If you suspect food or stress plays a part, add simple daily notes about meals, drinks, sleep and stress.
 
 Bloop is built for exactly this. Each visit is one tap, with optional Bristol type, color, flags and notes. The daily check-in covers water, meals, food tags, sleep, activity, stress and medicines.
+
+On paper, our free [bowel movement log](https://japanjoshi.github.io/app-legal/poop_logger/guides/../printables/bowel-movement-log.html) fits two weeks on one page, and the [food and symptom diary](https://japanjoshi.github.io/app-legal/poop_logger/guides/../printables/food-and-symptom-diary.html) covers meals and symptoms.
 
 ## What to bring
 

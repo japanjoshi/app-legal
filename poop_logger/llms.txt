@@ -26,6 +26,7 @@ Features:
 - [Bloop home](https://japanjoshi.github.io/app-legal/poop_logger/): what the app does, how it works, the Bristol chart, pricing and FAQ
 - [Gut guides](https://japanjoshi.github.io/app-legal/poop_logger/guides/): plain-English guides on poop, sourced from the NHS, NIDDK, MedlinePlus and others
 - [Full text of every guide](https://japanjoshi.github.io/app-legal/poop_logger/llms-full.txt): this file plus each guide in Markdown
+- [Free printables](https://japanjoshi.github.io/app-legal/poop_logger/printables/): a food and symptom diary (7 daily pages) and a bowel movement log (two weeks per page), US Letter and A4 PDF, no email
 
 ## Guides
 
